@@ -1,0 +1,6 @@
+{"fn":"width","args":[399.5],"ok":400,"post":true,"from":{"source":"inputs","line":1,"file":"inputs.jsonl"}}
+{"fn":"width","args":[-5],"ok":400,"post":true,"from":{"source":"inputs","line":2,"file":"inputs.jsonl"}}
+{"fn":"width","args":[1024.5],"ok":1025,"post":true,"from":{"source":"inputs","line":3,"file":"inputs.jsonl"}}
+{"fn":"height","args":[619],"ok":620,"post":true,"from":{"source":"inputs","line":4,"file":"inputs.jsonl"}}
+{"fn":"height","args":[620.49],"ok":620,"post":true,"from":{"source":"inputs","line":5,"file":"inputs.jsonl"}}
+{"fn":"height","args":[800.5],"ok":801,"post":true,"from":{"source":"inputs","line":6,"file":"inputs.jsonl"}}

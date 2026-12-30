@@ -1,0 +1,31 @@
+    Checking jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+warning: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied
+   --> src\ui.rs:725:49
+    |
+725 |                 icon!("MicOffLine", 18).opacity(0.3),
+    |                                                 ^^^ help: explicitly specify the type as `f32`: `0.3_f32`
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+    = note: `#[warn(float_literal_f32_fallback)]` (part of `#[warn(future_incompatible)]`) on by default
+
+warning: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied
+   --> src\ui.rs:727:49
+    |
+727 |                 icon!("CameraLine", 18).opacity(0.3),
+    |                                                 ^^^ help: explicitly specify the type as `f32`: `0.3_f32`
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+warning: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied
+   --> src\ui.rs:728:56
+    |
+728 |                 icon!("PanelComputerLine", 18).opacity(0.3),
+    |                                                        ^^^ help: explicitly specify the type as `f32`: `0.3_f32`
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+warning: `jarvis-probe` (bin "jarvis-probe") generated 3 warnings (run `cargo fix --bin "jarvis-probe" -p jarvis-probe` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 1.84s

@@ -1,0 +1,9 @@
+pilot26-dx12-1
+11 routes, first 3007.84 ms, callbacks 99.556%, max 67.821 ms
+callback budget or long gap
+pilot26-dx12-2
+11 routes, first 3008.89 ms, callbacks 99.712%, max 24.965 ms
+pass
+pilot26-dx12-3
+11 routes, first 3010.00 ms, callbacks 99.712%, max 25.196 ms
+pass

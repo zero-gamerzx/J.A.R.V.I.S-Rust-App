@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase 6A · J.A.R.V.I.S. screen review</title>
+<style>
+body{background:#071216;color:#f0fbf9;font:16px/1.5 Segoe UI,sans-serif;margin:2vw}
+nav{display:flex;flex-wrap:wrap;gap:16px} label{display:grid;gap:4px}
+select{font:inherit;background:#102627;color:white;padding:7px;border-radius:6px;border:1px solid #45756e}
+:focus-visible{outline:3px solid #75e9c1}a,output{color:#6fe3bf}output{display:block;margin:18px 0}
+main{display:grid;isolation:isolate;gap:1em;grid-template-columns:1fr 1fr}
+main:not(.pair){grid-template-columns:1fr}main:not(.pair) img{grid-area:1/1}
+.overlay img:last-child{opacity:0.5}.diff img:last-child{mix-blend-mode:difference}
+img{object-fit:contain;width:100%;max-height:75vh}
+</style>
+<h1>Phase 6A · Theme and scale review</h1>
+<nav><label>Screen<select id="page"></select></label>
+<label>Preset<select id="theme"><option>JARVIS Matrix</option><option>Sarvam AI</option><option>Midnight Frost</option></select></label>
+<label>Render size<select id="size"><option value="wide">Desktop</option><option value="fixture">1280 × 800</option><option value="minimum">Minimum</option><option>125</option><option>150</option><option>200</option></select></label>
+<label>Comparison<select id="mode"><option value="pair">Electron and Rust</option><option value="overlay">Overlay</option><option value="diff">RGB difference</option><option value="native">Rust only</option></select></label></nav>
+<output aria-live='polite'></output><main class="pair"><img alt="Electron"><img alt="Native Rust"></main>
+<a href="" id="full">Native PNG</a>
+<script>
+const measured={"wide-0-settings-appearance.png": 8.125, "fixture-0-settings-appearance.png": 9.476, "minimum-0-settings-appearance.png": 14.892, "125-0-settings-appearance.png": 8.08, "150-0-settings-appearance.png": 8.026, "200-0-settings-appearance.png": 8.116, "wide-1-settings-appearance.png": 8.183, "fixture-1-settings-appearance.png": 10.439, "minimum-1-settings-appearance.png": 15.146, "125-1-settings-appearance.png": 8.218, "150-1-settings-appearance.png": 8.139, "200-1-settings-appearance.png": 8.232, "wide-2-settings-appearance.png": 8.682, "fixture-2-settings-appearance.png": 10.688, "minimum-2-settings-appearance.png": 16.129, "125-2-settings-appearance.png": 8.742, "150-2-settings-appearance.png": 8.649, "200-2-settings-appearance.png": 8.723, "wide-0-Translator.png": 6.347, "fixture-0-Translator.png": 9.942, "minimum-0-Translator.png": 15.898, "125-0-Translator.png": 6.326, "150-0-Translator.png": 6.323, "200-0-Translator.png": 6.365, "wide-1-Translator.png": 6.843, "fixture-1-Translator.png": 10.851, "minimum-1-Translator.png": 16.616, "125-1-Translator.png": 6.839, "150-1-Translator.png": 6.835, "200-1-Translator.png": 6.894, "wide-2-Translator.png": 7.416, "fixture-2-Translator.png": 11.782, "minimum-2-Translator.png": 16.925, "125-2-Translator.png": 7.305, "150-2-Translator.png": 7.285, "200-2-Translator.png": 7.291, "wide-0-Digital-Documentation.png": 7.13, "fixture-0-Digital-Documentation.png": 11.77, "minimum-0-Digital-Documentation.png": 18.535, "125-0-Digital-Documentation.png": 7.324, "150-0-Digital-Documentation.png": 7.201, "200-0-Digital-Documentation.png": 7.205, "wide-1-Digital-Documentation.png": 7.674, "fixture-1-Digital-Documentation.png": 12.544, "minimum-1-Digital-Documentation.png": 19.958, "125-1-Digital-Documentation.png": 7.856, "150-1-Digital-Documentation.png": 7.747, "200-1-Digital-Documentation.png": 7.771, "wide-2-Digital-Documentation.png": 7.7, "fixture-2-Digital-Documentation.png": 12.809, "minimum-2-Digital-Documentation.png": 21.649, "125-2-Digital-Documentation.png": 7.844, "150-2-Digital-Documentation.png": 7.739, "200-2-Digital-Documentation.png": 7.725, "wide-0-device.png": 5.96, "fixture-0-device.png": 9.214, "minimum-0-device.png": 16.255, "125-0-device.png": 5.913, "150-0-device.png": 5.928, "200-0-device.png": 6.015, "wide-1-device.png": 6.361, "fixture-1-device.png": 10.152, "minimum-1-device.png": 18.319, "125-1-device.png": 6.305, "150-1-device.png": 6.333, "200-1-device.png": 6.423, "wide-2-device.png": 7.595, "fixture-2-device.png": 12.099, "minimum-2-device.png": 24.556, "125-2-device.png": 7.573, "150-2-device.png": 7.607, "200-2-device.png": 7.677},scores={"settings-appearance": 0, "Translator": 0, "Digital-Documentation": 0, "device": 0},el=id=>document.getElementById(id),menu=el('page'),stage=document.querySelector('main')
+for(const n in scores)menu.add(new Option(n,n))
+function render(eventSource){
+ const n=menu.value,t=el('theme').selectedIndex,s=el('size').value,m=el('mode')
+ const key=s+'-'+t+'-'+n+'.png'
+ const match=key in measured
+ stage.className=match?m.value:'native'
+ stage.firstElementChild.hidden=!match||m.value==='native'
+ if(match)stage.firstElementChild.src='electron30/'+key
+ stage.lastElementChild.src=el('full').href='../../phase-5/pilot110/'+s+'-'+t+'-'+n+'.png'
+ document.querySelector('output').value=match?'Electron first · Mean channel error '+measured[key]+' / 255':'Native capture only · No paired baseline for this selection'
+ m.disabled=!match
+}
+document.querySelectorAll('select').forEach(x=>x.onchange=()=>render(x))
+render()
+</script></html>

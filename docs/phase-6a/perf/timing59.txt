@@ -1,0 +1,9 @@
+pilot23-repeat59-1
+11 routes, first 3004.21 ms, callbacks 99.801%, max 25.143 ms
+pass
+pilot23-repeat59-2
+11 routes, first 3000.80 ms, callbacks 99.712%, max 24.874 ms
+pass
+pilot23-repeat59-3
+11 routes, first 3006.23 ms, callbacks 99.623%, max 24.273 ms
+pass

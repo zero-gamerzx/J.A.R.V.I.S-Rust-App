@@ -1,0 +1,22 @@
+pilot13-repeat-1 11 checks 4501 callbacks p95 13.675 worst 62.848 in budget 99.622% over50 1
+peak at 51015.6 ms
+  chat_sample 1 max 13.948
+  chat_view 1 max 39.455
+  route 11 max 0.004
+  terminal_burst 2 max 0.098
+  terminal_grid 2 max 0.276
+  tick_to_update 3 max 36.771
+  update 2 max 22.478
+  view 1 max 27.054
+pilot13-repeat-2 11 checks 4514 callbacks p95 13.682 worst 24.747 in budget 99.756% over50 0
+peak at 50064.0 ms
+  chat_sample 1 max 0.648
+  route 11 max 0.002
+  terminal_burst 2 max 0.115
+  terminal_grid 2 max 0.074
+pilot13-repeat-3 11 checks 4515 callbacks p95 13.661 worst 24.523 in budget 99.756% over50 0
+peak at 23160.1 ms
+  chat_sample 1 max 0.673
+  route 11 max 0.003
+  terminal_burst 2 max 0.097
+  terminal_grid 2 max 0.071

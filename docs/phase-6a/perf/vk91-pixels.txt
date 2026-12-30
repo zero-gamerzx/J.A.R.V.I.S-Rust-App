@@ -1,0 +1,2 @@
+vk91-pixels seconds 59.99 changed frames 4467 accumulated>1 2
+ms p95 14.074 worst 29.957 within budget 98.567%

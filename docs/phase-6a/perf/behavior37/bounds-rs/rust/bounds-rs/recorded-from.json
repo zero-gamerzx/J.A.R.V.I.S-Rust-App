@@ -1,0 +1,65 @@
+{
+  "unit": "bounds.ts",
+  "files": 1,
+  "fingerprint": "6901ae3f58799c13",
+  "file_sha256": {
+    "bounds.ts": "20c8195dc54b2ddccb9488a39e9fbc665fdc5c33b3bb06dffca275a4d47fac2a"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": "C.UTF-8",
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 56,
+  "cases_hash": "f5be254b83cce2cb",
+  "coverage": {
+    "lines": 2,
+    "reached": 2,
+    "files": [
+      {
+        "file": "bounds.ts",
+        "lines": 2,
+        "reached": 2,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 56,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "bounds.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "E:\\Projects\\J.A.R.V.I.S\\J.A.R.V.I.S-Electron-App\\docs\\phase-6a\\perf/behavior37/bounds-rs/rust/bounds-rs",
+      "--inputs",
+      "inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

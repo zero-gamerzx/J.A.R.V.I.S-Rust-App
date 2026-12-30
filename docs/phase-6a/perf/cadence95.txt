@@ -1,0 +1,6 @@
+pixels95-1 seconds 59.99 changed frames 4496 accumulated>1 3
+ms p95 13.952 worst 26.863 within budget 99.689%
+pixels95-2 seconds 59.99 changed frames 4497 accumulated>1 2
+ms p95 13.963 worst 26.299 within budget 99.822%
+pixels95-3 seconds 59.98 changed frames 4498 accumulated>1 0
+ms p95 13.957 worst 16.252 within budget 99.666%

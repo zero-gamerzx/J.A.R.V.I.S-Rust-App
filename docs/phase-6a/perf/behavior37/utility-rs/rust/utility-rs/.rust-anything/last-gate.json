@@ -1,0 +1,138 @@
+{
+  "gate_input_id": "72ed074f47ef63bd808bc6a598acfd999c4cc67cf84e6e23217d32e0eb91ae1c",
+  "held_out": {
+    "requested": 50,
+    "seed": 665222603,
+    "fresh": 112,
+    "explored": 0,
+    "perturbed": 150,
+    "accepted": 0,
+    "failed": 0,
+    "ill_typed": 0
+  },
+  "replay_id": "c7f278ab3a50e051b9c0537edb0eb9e29f35d67014690e461ec9da13aabeaa56",
+  "schema": "rust-anything/gate@1",
+  "at": "2026-12-20T08:51:15Z",
+  "port": "30e4235e8e32772c",
+  "passed": true,
+  "failed": [],
+  "behavior": {
+    "matched": 800,
+    "total": 800
+  },
+  "progress": {
+    "passing": 800,
+    "known_failing": 0,
+    "failing": 0,
+    "total": 800,
+    "listed": 0
+  },
+  "checks": [
+    {
+      "name": "fmt",
+      "passed": true,
+      "detail": "formatted"
+    },
+    {
+      "name": "clippy",
+      "passed": true,
+      "detail": "no warnings"
+    },
+    {
+      "name": "cargo test",
+      "passed": true,
+      "detail": "passed"
+    },
+    {
+      "name": "unsafe",
+      "passed": true,
+      "detail": "5 unsafe uses, each with a `// SAFETY:` comment"
+    },
+    {
+      "name": "lockfile",
+      "passed": true,
+      "detail": "Cargo.lock matches Cargo.toml"
+    },
+    {
+      "name": "ported",
+      "passed": true,
+      "detail": "nothing in port.rs is `unimplemented!`, `todo!` or only a `panic!`"
+    },
+    {
+      "name": "size",
+      "passed": true,
+      "detail": "21 lines of Rust in 1 file for 9 lines of TypeScript/JavaScript in 1 file the recorded cases ran (V8 coverage of `record`) (2.3x)"
+    },
+    {
+      "name": "literals",
+      "passed": true,
+      "detail": "no recorded values written into the port"
+    },
+    {
+      "name": "runtime",
+      "passed": true,
+      "detail": "no program started, no library loaded, no file included from outside the crate or from the recording"
+    },
+    {
+      "name": "spawns",
+      "passed": true,
+      "detail": "the port starts no other program"
+    },
+    {
+      "name": "tests",
+      "passed": true,
+      "detail": "0 tests, 0 assertions; saved as the baseline once gate passes"
+    },
+    {
+      "name": "error cases",
+      "passed": true,
+      "detail": "the original fails on purpose nowhere"
+    },
+    {
+      "name": "panics",
+      "passed": true,
+      "detail": "no unwrap, expect or panic where the original returns an error"
+    },
+    {
+      "name": "build",
+      "passed": true,
+      "detail": "built rust\\utility-rs\\utility_rs.node"
+    },
+    {
+      "name": "recording",
+      "passed": true,
+      "detail": "800 cases recorded, unchanged since `record` wrote it, from an original that has not changed; record generated 800 and dropped 0"
+    },
+    {
+      "name": "coverage",
+      "passed": true,
+      "detail": "the recorded cases ran 9 of the original's 9 lines (100%)"
+    },
+    {
+      "name": "api",
+      "passed": true,
+      "detail": "exports words, validNote, matches"
+    },
+    {
+      "name": "behavior",
+      "passed": true,
+      "detail": "800/800 recorded cases match"
+    },
+    {
+      "name": "held-out",
+      "passed": true,
+      "detail": "112 fresh and 150 perturbed inputs match the original (seed 665222603, 1.0s)"
+    }
+  ],
+  "comparison": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "unchecked_messages": 0,
+    "known_diffs": 0,
+    "dropped": 0
+  },
+  "notes": [
+    "5 `unsafe` uses kept with `// SAFETY:`. Anneal (alpha, https://github.com/google/anneal) can prove such code free of undefined behavior against a spec, but it is not installed: on x86-64 Linux, `cargo install --locked cargo-anneal` and `cargo anneal setup`, then add anneal/request.json with its spec and proof, and gate runs it"
+  ]
+}

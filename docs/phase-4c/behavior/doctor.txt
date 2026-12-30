@@ -1,0 +1,54 @@
+ok        cargo                   cargo 1.100.1 (3acc79c0c 2026-11-05)
+ok        node                    v26.13.1
+ok        python3                 Python 3.11.9 (python)
+missing   cc                      `cc` not found or did not run (optional)
+                                  fix: winget install Microsoft.VisualStudio.2022.BuildTools --override "--wait --passive --norestart --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
+                                       (Build Tools already installed: add "Desktop development with C++" in Visual Studio Installer)
+missing   go                      `go` not found or did not run (optional)
+                                  fix: winget install GoLang.Go
+missing   ruby                    `ruby` not found or did not run (optional)
+                                  fix: winget install RubyInstallerTeam.RubyWithDevKit.3.4
+ok        java                    openjdk version "21.0.13" 2026-10-20 LTS
+ok        javac                   javac 21.0.13
+missing   kotlinc                 `kotlinc` not found or did not run (optional)
+                                  fix: winget install JetBrains.Kotlin
+missing   php                     `php` not found or did not run (optional)
+                                  fix: winget install PHP.PHP.8.4
+missing   dotnet                  `dotnet` not found or did not run (optional)
+                                  fix: winget install Microsoft.DotNet.SDK.8
+ok        pwsh                    PowerShell 7.6.9
+missing   swiftc                  `swiftc` not found or did not run (optional)
+                                  fix: winget install Swift.Toolchain
+missing   wasm-bindgen            `wasm-bindgen` not found or did not run (optional)
+                                  fix: cargo install wasm-bindgen-cli --version <the crate's wasm-bindgen version> --locked
+ok        rustfmt, clippy         rustfmt and clippy installed
+missing   wasm32-unknown-unknown  wasm32-unknown-unknown not installed (optional)
+                                  fix: rustup target add wasm32-unknown-unknown
+missing   Android NDK             Android NDK not found: set ANDROID_NDK_HOME, pass `--ndk <path>`, or install one with `sdkmanager "ndk;28.0.13004108"` (optional)
+                                  fix: sdkmanager "ndk;28.0.13004108"  (or set ANDROID_NDK_HOME to an installed NDK)
+missing   Android Rust targets    not installed: aarch64-linux-android, armv7-linux-androideabi, x86_64-linux-android (optional)
+                                  fix: rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+missing   Android adb             `adb` not found or did not run; recording and diffing on a device needs it (optional)
+                                  fix: sdkmanager "platform-tools"  (or install Android Studio's SDK tools), then put its platform-tools folder on PATH
+missing   Android build-tools     Android SDK not found; set ANDROID_HOME; `record --profile android` on a device needs them (optional)
+                                  fix: sdkmanager "build-tools;35.0.0" "platforms;android-35"
+ok        jfr                     C:\Program Files\Eclipse Adoptium\jdk-21.0.13.9-hotspot\bin\jfr.exe; `profile` reads Java recordings with it
+ok        mcp server              `E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug\rust-anything.exe mcp` answered with 38 tools
+missing   mcp on PATH             `rust-anything` is not on PATH, so an MCP config that starts `rust-anything mcp` by name (the Claude Code plugin's `plugin/.mcp.json`, a cloud session's) cannot start the server (optional)
+                                  fix: scoop bucket add erkamyaman https://github.com/erkamyaman/scoop-bucket, then scoop install erkamyaman/rust-anything  (or cargo install rust-anything; npm's `.cmd` shim does not start from the plugin's MCP config). If it is installed, put its directory (cargo's bin, or E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug) on the PATH the plugin runs with
+ok        claude CLI              C:\Users\utpal\.local\bin\claude.exe; `go --agent claude` runs it
+ok        codex CLI               C:\Users\utpal\AppData\Local\Programs\OpenAI\Codex\bin\codex.exe; `go --agent codex` runs it
+ok        node for this project   node v26.13.1 matches `^20.19.0 || >=22.12.0` (engines.node in E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\package.json)
+ok        test environment        nothing known to make rust-anything's own tests fail
+missing   Claude Code mcp         no `rust-anything` server in C:\Users\utpal\.claude.json
+                                  fix: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug\rust-anything.exe setup --agent claude
+missing   Claude Code skill       C:\Users\utpal\.claude/skills\rust-anything\SKILL.md not installed
+                                  fix: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug\rust-anything.exe setup --agent claude
+missing   Codex mcp               no `rust-anything` server in C:\Users\utpal\.codex/config.toml
+                                  fix: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug\rust-anything.exe setup --agent codex
+missing   Codex skill             C:\Users\utpal\.codex/skills\rust-anything\SKILL.md not installed
+                                  fix: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug\rust-anything.exe setup --agent codex
+missing   Gemini CLI mcp          no `rust-anything` server in C:\Users\utpal\.gemini/settings.json
+                                  fix: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\rust-anything\target\debug\rust-anything.exe setup --agent gemini
+
+Something required is not in place: Claude Code mcp, Claude Code skill, Codex mcp, Codex skill, Gemini CLI mcp. Run the fix commands above.

@@ -1,0 +1,16 @@
+stage,end_ms,duration_ms
+compositor_wait,700.5698,20.6871
+tick_to_update,1418.0064,1404.4629
+update,1454.2007,4.9119
+tick_to_update,1469.9277,40.7763
+tick_to_update,1488.1532,29.6334
+tick_to_update,1505.5966,24.4788
+tick_to_update,1523.6520,28.0927
+tick_to_update,1538.6087,29.9474
+tick_to_update,1556.6092,20.7307
+tick_to_update,1573.2119,24.8556
+tick_to_update,1584.3229,22.4490
+tick_to_update,1597.9723,22.3401
+compositor_wait,52196.3849,25.9866
+tick_to_update,52346.8546,58.2922
+tick_to_update,52415.9308,60.7292

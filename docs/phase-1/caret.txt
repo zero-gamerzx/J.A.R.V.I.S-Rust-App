@@ -1,0 +1,2 @@
+Type panel UI Automation descendants 0
+Live multiline bright pixel count 105

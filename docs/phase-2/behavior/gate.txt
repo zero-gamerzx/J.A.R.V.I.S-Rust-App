@@ -1,0 +1,23 @@
+comparison: exact
+progress: passing 9, known-failing 0, failing 0 of 9 cases
+note: 5 `unsafe` uses kept with `// SAFETY:`. Anneal (alpha, https://github.com/google/anneal) can prove such code free of undefined behavior against a spec, but it is not installed: on x86-64 Linux, `cargo install --locked cargo-anneal` and `cargo anneal setup`, then add anneal/request.json with its spec and proof, and gate runs it
+pass  fmt         formatted
+pass  clippy      no warnings
+pass  cargo test  passed
+pass  unsafe      5 unsafe uses, each with a `// SAFETY:` comment
+pass  lockfile    Cargo.lock matches Cargo.toml
+pass  ported      nothing in port.rs is `unimplemented!`, `todo!` or only a `panic!`
+pass  size        5 lines of Rust in 1 file for 3 lines of TypeScript/JavaScript in 1 file the recorded cases ran (V8 coverage of `record`) (1.7x)
+pass  literals    no recorded values written into the port
+pass  runtime     no program started, no library loaded, no file included from outside the crate or from the recording
+pass  spawns      the port starts no other program
+pass  tests       0 tests, 0 assertions; saved as the baseline once gate passes
+pass  error cases the original fails on purpose nowhere
+pass  panics      no unwrap, expect or panic where the original returns an error
+pass  build       built rust\visible-rs\visible_rs.node
+pass  recording   9 cases recorded, unchanged since `record` wrote it, from an original that has not changed; record generated 9 and dropped 0
+pass  coverage    the recorded cases ran 4 of the original's 4 lines (100%)
+pass  api         exports visibleAxis
+pass  behavior    9/9 recorded cases match
+pass  held-out    50 fresh and 36 perturbed inputs match the original (seed 846615663, 0.3s)
+Gate passed.

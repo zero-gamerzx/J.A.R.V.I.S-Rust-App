@@ -1,0 +1,9 @@
+{"fn":"calculateCardiacBeat","args":[0],"ok":0.05946306004134783,"post":true,"from":{"source":"inputs","line":1,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[0.01],"ok":0.10079978703769721,"post":true,"from":{"source":"inputs","line":2,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[0.101694915254237],"ok":1.0001699404492501,"post":true,"from":{"source":"inputs","line":3,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[0.254237288135593],"ok":0.6817460485771278,"post":true,"from":{"source":"inputs","line":4,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[0.45],"ok":7.940825010057174e-7,"post":true,"from":{"source":"inputs","line":5,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[1],"ok":0.5108544010518867,"post":true,"from":{"source":"inputs","line":6,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[10],"ok":1.0905914055777306e-28,"post":true,"from":{"source":"inputs","line":7,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[60],"ok":1.0905914055782266e-28,"post":true,"from":{"source":"inputs","line":8,"file":"inputs.jsonl"}}
+{"fn":"calculateCardiacBeat","args":[1800],"ok":0.05946306004134783,"post":true,"from":{"source":"inputs","line":9,"file":"inputs.jsonl"}}

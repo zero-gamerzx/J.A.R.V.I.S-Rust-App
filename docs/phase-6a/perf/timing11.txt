@@ -1,0 +1,18 @@
+rc11-1 11 checks 4518 callbacks p95 13.702 worst 24.253 in budget 99.823% over50 0
+peak at 44735.6 ms
+  chat_sample 1 max 0.688
+  route 11 max 0.003
+  terminal_burst 2 max 0.101
+  terminal_grid 2 max 0.078
+rc11-2 11 checks 4516 callbacks p95 13.677 worst 24.678 in budget 99.867% over50 0
+peak at 50065.1 ms
+  chat_sample 1 max 0.595
+  route 11 max 0.003
+  terminal_burst 2 max 0.103
+  terminal_grid 2 max 0.080
+rc11-3 11 checks 4516 callbacks p95 13.693 worst 25.151 in budget 99.779% over50 0
+peak at 61026.3 ms
+  chat_sample 1 max 0.669
+  route 11 max 0.003
+  terminal_burst 2 max 0.097
+  terminal_grid 2 max 0.074

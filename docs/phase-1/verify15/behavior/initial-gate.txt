@@ -1,0 +1,30 @@
+comparison: exact
+progress: passing 12, known-failing 0, failing 0 of 12 cases
+note: 5 `unsafe` uses kept with `// SAFETY:`. Anneal (alpha, https://github.com/google/anneal) can prove such code free of undefined behavior against a spec, but it is not installed: on x86-64 Linux, `cargo install --locked cargo-anneal` and `cargo anneal setup`, then add anneal/request.json with its spec and proof, and gate runs it
+pass  fmt         formatted
+pass  clippy      no warnings
+pass  cargo test  passed
+pass  unsafe      5 unsafe uses, each with a `// SAFETY:` comment
+pass  lockfile    Cargo.lock matches Cargo.toml
+pass  ported      nothing in port.rs is `unimplemented!`, `todo!` or only a `panic!`
+pass  size        15 lines of Rust in 1 file for 16 lines of TypeScript/JavaScript in 1 file the recorded cases ran (V8 coverage of `record`) (0.9x)
+pass  literals    no recorded values written into the port
+pass  runtime     no program started, no library loaded, no file included from outside the crate or from the recording
+pass  spawns      the port starts no other program
+pass  tests       0 tests, 0 assertions; saved as the baseline once gate passes
+pass  error cases the original fails on purpose nowhere
+pass  panics      no unwrap, expect or panic where the original returns an error
+pass  build       built rust\ring-rs\ring_rs.node
+pass  recording   12 cases recorded, unchanged since `record` wrote it, from an original that has not changed; record generated 12 and dropped 0
+pass  coverage    the recorded cases ran 16 of the original's 16 lines (100%)
+pass  api         exports calculateRingSpeed
+pass  behavior    12/12 recorded cases match
+FAIL  held-out    40 of 44 inputs the recording does not hold differ from the original; shortest: calculateRingSpeed({"IDLE":3,"LISTENING":1,"THINKING":-1,"SPEAKING":{"$num":"NaN"},"WEB_SEARCH":0,"DEEP_RESEARCH":0.5,"CODING":2147483648,"VISION_SCAN":0,"MEMORY_SYNC":1,"EXECUTING_TOOL":42,"ALERT":-1}): expected {"ok":{"$num":"NaN"}}, got {"error":"invalid SPEAKING","error_type":"Error"}
+                  40 of 44 fresh and 0 of 0 perturbed inputs differ (seed 378991606, 0.7s); 6 generated inputs outside the declared parameter types left out
+                  also: calculateRingSpeed({"IDLE":{"$num":"NaN"},"LISTENING":2,"THINKING":1000,"SPEAKING":10,"WEB_SEARCH":2,"DEEP_RESEARCH":10,"CODING":10,"VISION_SCAN":100,"MEMORY_SYNC":42,"EXECUTING_TOOL":3,"ALERT":{"$num":"NaN"}}): expected {"ok":{"$num":"NaN"}}, got {"error":"invalid IDLE","error_type":"Error"}
+                  also: calculateRingSpeed({"IDLE":2147483648,"LISTENING":3,"THINKING":1000000,"SPEAKING":0,"WEB_SEARCH":{"$num":"-Infinity"},"DEEP_RESEARCH":-1,"CODING":10,"VISION_SCAN":2,"MEMORY_SYNC":1,"EXECUTING_TOOL":100,"ALERT":0}): expected {"ok":{"$num":"-Infinity"}}, got {"error":"invalid WEB_SEARCH","error_type":"Error"}
+                  also: calculateRingSpeed({"IDLE":10,"LISTENING":10,"THINKING":1,"SPEAKING":-2.5,"WEB_SEARCH":-2.5,"DEEP_RESEARCH":3,"CODING":3,"VISION_SCAN":{"$num":"-0"},"MEMORY_SYNC":{"$num":"Infinity"},"EXECUTING_TOOL":100,"ALERT":0.5}): expected {"ok":{"$num":"Infinity"}}, got {"error":"invalid VISION_SCAN","error_type":"Error"}
+                  also: calculateRingSpeed({"IDLE":10,"LISTENING":1,"THINKING":{"$num":"-0"},"SPEAKING":{"$num":"Infinity"},"WEB_SEARCH":2,"DEEP_RESEARCH":3,"CODING":1,"VISION_SCAN":{"$num":"NaN"},"MEMORY_SYNC":3,"EXECUTING_TOOL":0,"ALERT":10}): expected {"ok":{"$num":"NaN"}}, got {"error":"invalid THINKING","error_type":"Error"}
+                  fix: make the port compute what the original computes: it matches the recorded cases and not these inputs, which are drawn again on every gate. Replay this draw with `rust-anything gate "rust\ring-rs" --held-out-seed 378991606 --held-out-cases 50`; `rust-anything fuzz "rust\ring-rs" --seed 378991606 --cases 50 --keep` adds the fresh failures to the recording
+Gate failed.
+Inspect saved evidence with rust-anything next "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-1\verify15\behavior\rust\ring-rs"

@@ -1,0 +1,19 @@
+pilot10-confirm-1 11 checks 4517 callbacks p95 14.102 worst 23.206 in budget 98.694% over50 0
+peak at 52061.8 ms
+  chat_sample 1 max 0.938
+  route 11 max 0.027
+  terminal_burst 2 max 0.098
+  terminal_grid 2 max 0.105
+pilot10-confirm-2 11 checks 4516 callbacks p95 13.992 worst 30.645 in budget 99.203% over50 0
+peak at 61297.7 ms
+  chat_sample 1 max 1.055
+  route 11 max 0.017
+  shader_prepare 1 max 4.985
+  terminal_burst 2 max 0.099
+  terminal_grid 4 max 0.086
+pilot10-confirm-3 11 checks 4517 callbacks p95 14.016 worst 22.706 in budget 98.915% over50 0
+peak at 44620.3 ms
+  chat_sample 1 max 1.249
+  route 11 max 0.044
+  terminal_burst 2 max 0.099
+  terminal_grid 4 max 0.072

@@ -1,0 +1,8 @@
+r96-type 30 of 30 missing []
+ms p50 17.785 p95 27.757 worst 28.003
+r96-scroll 30 of 30 missing []
+ms p50 13.483 p95 14.314 worst 26.706
+r96-drag 30 of 30 missing []
+ms p50 14.536 p95 27.274 worst 27.985
+r96-switch 30 of 30 missing []
+ms p50 24.110 p95 27.736 worst 36.331

@@ -1,0 +1,23 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path')
+const read=name=>JSON.parse(fs.readFileSync(path.join(process.argv[2],name+'.json'),'utf8'))
+const raw=read('record')
+const unchanged=read('unchanged')
+assert.deepEqual(unchanged.storage,raw.storage)
+assert.deepEqual(unchanged.windowState,raw.windowState)
+const after=read('export')
+const settings='jarvis-settings-storage',workspace='jarvis-workspace-storage'
+const old=JSON.parse(raw.storage[settings])
+Object.assign(old.state.theme,require('../../apps/desktop-rust/src/presets.json').emerald)
+assert.deepEqual(JSON.parse(after.storage[settings]),old)
+const ws=JSON.parse(raw.storage[workspace])
+ws.state.activeMode='cowork'
+ws.state.isFileExplorerOpen=true
+assert.deepEqual(JSON.parse(after.storage[workspace]),ws)
+for(const k of ['jarvis_user_name','jarvis_adb_ip','jarvis_adb_port'])assert.equal(raw.storage[k],after.storage[k])
+assert.deepEqual(after.windowState,raw.windowState)
+assert.equal(after.native.temperature,135)
+assert.equal(after.native.voice,3)
+assert.equal(after.native.tokens,4096)
+assert.equal(after.native.sounds,false)
+assert.equal(after.native.designation,'Fixture Δ')
+console.log('All settings, workspace fields, phone, designation, native preferences and bounds matched')

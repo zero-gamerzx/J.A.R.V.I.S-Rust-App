@@ -1,0 +1,9 @@
+{"args":[0],"fn":"calculateCardiacBeat"}
+{"args":[0.01],"fn":"calculateCardiacBeat"}
+{"args":[0.101694915254237],"fn":"calculateCardiacBeat"}
+{"args":[0.254237288135593],"fn":"calculateCardiacBeat"}
+{"args":[0.45],"fn":"calculateCardiacBeat"}
+{"args":[1],"fn":"calculateCardiacBeat"}
+{"args":[10],"fn":"calculateCardiacBeat"}
+{"args":[60],"fn":"calculateCardiacBeat"}
+{"args":[1800],"fn":"calculateCardiacBeat"}

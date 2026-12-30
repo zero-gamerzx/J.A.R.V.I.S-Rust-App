@@ -1,0 +1,11 @@
+control8-now 11 checks 4427 callbacks p95 14.094 worst 448.858 in budget 97.921% over50 5
+peak at 29342.1 ms
+  chat_sample 1 max 19.884
+  chat_view 2 max 19.741
+  compositor_wait 5 max 47.527
+  route 11 max 0.003
+  shader_prepare 1 max 6.357
+  terminal_burst 2 max 0.100
+  terminal_grid 2 max 18.601
+  update 1 max 19.886
+  view 2 max 27.720

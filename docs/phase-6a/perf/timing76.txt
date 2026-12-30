@@ -1,0 +1,19 @@
+vk76-1 11 checks 4517 callbacks p95 13.646 worst 40.025 in budget 99.823% over50 0
+peak at 24503.4 ms
+  chat_sample 1 max 0.593
+  route 11 max 0.012
+  terminal_burst 2 max 0.097
+  terminal_grid 2 max 0.103
+  tick_to_update 1 max 28.000
+vk76-2 11 checks 4520 callbacks p95 13.543 worst 19.070 in budget 99.845% over50 0
+peak at 39231.6 ms
+  chat_sample 1 max 0.612
+  route 11 max 0.010
+  terminal_burst 2 max 0.093
+  terminal_grid 3 max 0.070
+vk76-3 11 checks 4519 callbacks p95 13.520 worst 18.989 in budget 99.845% over50 0
+peak at 50062.2 ms
+  chat_sample 1 max 0.637
+  route 11 max 0.016
+  terminal_burst 2 max 0.162
+  terminal_grid 2 max 0.111

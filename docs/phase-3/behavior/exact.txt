@@ -1,0 +1,28 @@
+comparison: exact
+progress: passing 9, known-failing 0, failing 0 of 9 cases
+note: 5 `unsafe` uses kept with `// SAFETY:`. Anneal (alpha, https://github.com/google/anneal) can prove such code free of undefined behavior against a spec, but it is not installed: on x86-64 Linux, `cargo install --locked cargo-anneal` and `cargo anneal setup`, then add anneal/request.json with its spec and proof, and gate runs it
+pass  fmt         formatted
+pass  clippy      no warnings
+pass  cargo test  passed
+pass  unsafe      5 unsafe uses, each with a `// SAFETY:` comment
+pass  lockfile    Cargo.lock matches Cargo.toml
+pass  ported      nothing in port.rs is `unimplemented!`, `todo!` or only a `panic!`
+pass  size        8 lines of Rust in 2 files for 6 lines of TypeScript/JavaScript in 1 file the recorded cases ran (V8 coverage of `record`) (1.3x)
+pass  literals    no recorded values written into the port
+pass  runtime     no program started, no library loaded, no file included from outside the crate or from the recording
+pass  spawns      the port starts no other program
+pass  tests       0 tests, 0 assertions; saved as the baseline once gate passes
+pass  error cases the original fails on purpose nowhere
+pass  panics      no unwrap, expect or panic where the original returns an error
+pass  build       built rust\beat-rs\beat_rs.node
+pass  recording   9 cases recorded, unchanged since `record` wrote it, from an original that has not changed; record generated 9 and dropped 0
+pass  coverage    the recorded cases ran 6 of the original's 6 lines (100%)
+pass  api         exports calculateCardiacBeat
+pass  behavior    9/9 recorded cases match
+FAIL  held-out    3 of 22 inputs the recording does not hold differ from the original; shortest: calculateCardiacBeat(3): expected {"ok":2.6827252810362857e-7}, got {"ok":2.682725281036286e-7}
+                  3 of 15 fresh and 0 of 7 perturbed inputs differ (seed 846615663, 0.3s)
+                  also: calculateCardiacBeat(2): expected {"ok":0.2705722081809477}, got {"ok":0.2705722081809476}
+                  also: calculateCardiacBeat(-1): expected {"ok":2.1829577951254937e-8}, got {"ok":2.1829577951254933e-8}
+                  fix: make the port compute what the original computes: it matches the recorded cases and not these inputs, which are drawn again on every gate. Replay this draw with `rust-anything gate "rust\beat-rs" --held-out-seed 846615663 --held-out-cases 50`; `rust-anything fuzz "rust\beat-rs" --seed 846615663 --cases 50 --keep` adds the fresh failures to the recording
+Gate failed.
+Inspect saved evidence with rust-anything next "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-3\behavior\rust\beat-rs"

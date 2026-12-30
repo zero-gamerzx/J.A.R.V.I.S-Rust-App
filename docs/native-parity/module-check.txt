@@ -1,0 +1,18 @@
+DASHBOARD verified in JARVIS Desktop | DASHBOARD | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+Text-to-Speech verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 112 chars | 
+70 chars verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 70 chars | 
+71 chars verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 71 chars | 
+Speech-to-Text verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous true | 
+continuous false verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous false | 
+Start listening verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous false | Select Start listening to use your microphone
+continuous false verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous false | 
+English to Spanish verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Translator | English to Spanish | 58 chars | 
+Spanish to English verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Translator | Spanish to English | 71 chars | 
+English to Spanish verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Translator | English to Spanish | 58 chars | 
+4 results verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 1 | editing false | 
+section 2 verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 2 | editing false | 
+editing true verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 2 | editing true | 
+editing false verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 2 | editing false | 
+0 results verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 0 results | section 2 | editing false | 
+4 results verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 2 | editing false | 
+71 chars verified in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 71 chars | 

@@ -1,0 +1,10 @@
+display14-type 30 of 30 missing []
+ms p50 13.674 p95 36.718 worst 38.755
+display14-scroll 30 of 30 missing []
+ms p50 13.632 p95 26.978 worst 40.353
+display14-drag 30 of 30 missing []
+ms p50 13.615 p95 40.291 worst 40.599
+display14-switch 30 of 30 missing []
+ms p50 13.698 p95 39.711 worst 52.435
+display14-cadence seconds 62.97 changed frames 2924 accumulated>1 1195
+ms p95 40.140 worst 93.093 within budget 59.049%

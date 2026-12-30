@@ -1,0 +1,6 @@
+wide 87 screenshots
+fixture 87 screenshots
+minimum 87 screenshots
+125 87 screenshots
+150 87 screenshots
+200 87 screenshots

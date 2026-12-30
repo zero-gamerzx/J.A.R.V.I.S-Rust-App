@@ -1,0 +1,11 @@
+6726 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+12007 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+17276 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+22572 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+27853 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+33135 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+38404 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+43686 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+48969 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+54236 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 
+59518 JARVIS Desktop | TERMINAL | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | tabs 1 | Windows PowerShell | menu false | lines 128 | chars 0 | files 0 | selected None | events false | expanded 

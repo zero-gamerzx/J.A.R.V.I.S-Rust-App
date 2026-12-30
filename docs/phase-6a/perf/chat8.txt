@@ -1,0 +1,7 @@
+chat-r8 150 checks 4573 callbacks p95 14.274 worst 50.790 in budget 97.747% over50 1
+peak at 6938.9 ms
+  chat_sample 3 max 13.769
+  chat_view 1 max 6.492
+  shader_prepare 5 max 17.341
+  terminal_grid 52 max 0.004
+  update 1 max 14.064

@@ -1,0 +1,6 @@
+chat-confirm8 150 checks 4544 callbacks p95 14.883 worst 43.561 in budget 92.846% over50 0
+peak at 5388.0 ms
+  chat_sample 3 max 0.841
+  chat_view 1 max 4.540
+  shader_prepare 4 max 8.017
+  terminal_grid 52 max 0.004

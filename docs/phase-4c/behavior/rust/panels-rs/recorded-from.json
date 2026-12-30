@@ -1,0 +1,67 @@
+{
+  "unit": "panels.ts",
+  "files": 1,
+  "fingerprint": "5b5c2792cc26b363",
+  "file_sha256": {
+    "panels.ts": "d1c6bba7956dd6e2959eb003206a6bf87e7cfbcb6581fbe5a581a2c62561f201"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": "C.UTF-8",
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 8,
+  "cases_hash": "14410a397e6e95cc",
+  "coverage": {
+    "lines": 3,
+    "reached": 3,
+    "files": [
+      {
+        "file": "panels.ts",
+        "lines": 3,
+        "reached": 3,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 8,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "panels.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/panels-rs",
+      "--count",
+      "0",
+      "--inputs",
+      "inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

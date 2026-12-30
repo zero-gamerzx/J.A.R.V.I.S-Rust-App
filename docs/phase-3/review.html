@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J.A.R.V.I.S. · HUD comparison</title>
+<style>
+body{margin:0 auto;max-width:1360px;color:#e5f7f3;background:#071215;font:16px/1.6 Segoe UI,sans-serif;padding:3vw}
+h1,h2{font-weight:500;line-height:1.2;margin:.35em 0}
+header,p{max-width:75ch}
+small,output{color:#66e9cc;font:14px Consolas,monospace;letter-spacing:.06em}
+button,select{font:inherit;background:#133136;color:inherit;border:1px solid #3b6668;border-radius:8px;padding:7px 12px}
+section{margin:2em 0;padding-top:1.5em;border-top:1px solid #204043}
+.grid{display:grid;gap:1em;grid-template-columns:1fr 1fr}
+img{display:block;width:100%;height:auto;object-fit:contain;background:#030809;max-height:72vh}
+figure{margin:.8em 0}figcaption{color:#a0bfbd;margin-bottom:5px}
+.controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:1em 0}
+input{flex:1;accent-color:#6ee5ca}
+:focus-visible{outline:3px solid #65ffdd;outline-offset:4px}
+@media(max-width:730px){.grid{grid-template-columns:1fr}}
+</style>
+<header><small>J.A.R.V.I.S. &nbsp; / &nbsp; PHASE 03</small><h1>Dashboard and motion review</h1>
+<p>Use the selector to compare matching viewports. The Electron and Rust scenes use independent clocks and particle positions.</p></header>
+<label>View <select id="sample"></select></label>
+<div class="grid"><figure><figcaption>Electron · Phase 0</figcaption><img id="original" alt="Electron reference"></figure>
+<figure><figcaption>Native Rust · DX12</figcaption><img id="native" alt="Rust preview"></figure></div>
+<section><h2>Interrupted transition</h2><p>Idle to listening at 200 ms, then thinking at 425 ms. The scrubber uses screenshot request times. These samples show motion and do not measure presentation timing.</p>
+<div class="controls"><button id="play">Play</button><input aria-label="Motion sample" type="range" id="scrub" value="0" min="0" step="1"><output id="clock"></output></div>
+<img id="frame" alt="Interrupted state transition"></section>
+<section><h2>Visual states</h2><img src="states.jpg" alt="Eleven core shapes and focus mode"></section>
+<section><h2>Isolated layers</h2><img src="layers.jpg" alt="Network, particles, scanner, glow, composite and minimum layout"></section>
+<script>
+const pairs=[["Dashboard", "reference/default", "IDLE"], ["Minimum", "reference/minimum", "minimum"], ["Focus", "extras/focus", "focus"], ["Show Weather", "extras/show-weather", "widget-1"], ["Show Stock", "extras/show-stock", "widget-2"], ["Show Emails", "extras/show-emails", "widget-3"], ["Image Gen", "extras/image-gen", "widget-4"], ["Wormhole Opened", "extras/wormhole-opened", "widget-5"], ["Map Update", "extras/map-update", "widget-6"], ["Image Error", "extras/image-error", "widget-8"]],times=[0.0, 0.0535566, 0.10676391, 0.1602234, 0.2144859, 0.2671952, 0.3214241, 0.37365422, 0.4267789, 0.48020232, 0.5344473, 0.5873356, 0.6405993, 0.69389933, 0.74699557, 0.8007951, 0.8541543, 0.90781367, 0.9604609, 1.0139042, 1.067488, 1.121056, 1.1741697, 1.227253, 1.2805227, 1.334012, 1.3872699, 1.4405975, 1.4937941];
+const get=id=>document.getElementById(id), select=get('sample'), range=get('scrub'), play=get('play');
+pairs.forEach(([key],i)=>select.add(new Option(key,i)));
+select.onchange=()=>{let [name,ref,pose]=pairs[+select.value];get('native').src='final/'+pose+'.png';get('original').src='../phase-0/'+ref+'.png'};select.onchange();
+const images=times.map((_,i)=>{const img=new Image();img.src='final/sequence-'+String(i).padStart(2,'0')+'.png';return img});
+range.max=times.length-1;
+let timer;
+function show(i){range.value=i;get('frame').src=images[i].src;get('clock').textContent=Math.round(times[i]*1000)+' ms'}
+function stop(){clearTimeout(timer);play.textContent='Play'}
+function advance(i){show(i);if(i===times.length-1){stop();return}timer=setTimeout(()=>advance(i+1),(times[i+1]-times[i])*1000)}
+range.oninput=()=>{stop();show(+range.value)};
+play.onclick=()=>{if(play.textContent==='Pause'){stop();return}play.textContent='Pause';advance(+range.value===times.length-1?0:+range.value)};
+show(0)
+</script></html>

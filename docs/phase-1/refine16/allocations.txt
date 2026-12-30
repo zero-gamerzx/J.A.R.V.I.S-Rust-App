@@ -1,0 +1,6 @@
+cycles 59 ('1', '6.7310984', '119218176', '412') ('59', '300.7155406', '120336384', '406')
+Rust live requests, bytes 148
+min median max [1971072. 2179300. 2214599.]
+min median max [2020215. 2201530. 2213242.]
+median process private MiB 114.22265625
+median process private MiB 114.65234375

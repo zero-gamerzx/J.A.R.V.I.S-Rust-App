@@ -1,0 +1,8 @@
+pose15 dx12-wide-no_vsync-paced.png (1920, 1032) MAE 5.4941190918389315 vs first DX12 0.0
+repeat15 dx12-wide-no_vsync-paced.png (1920, 1032) MAE 5.4941190918389315 vs first DX12 0.0
+verify15 dx12-wide-no_vsync-paced.png (1920, 1032) MAE 5.4941190918389315 vs first DX12 0.0
+verify15 vulkan-wide-no_vsync-paced.png (1920, 1032) MAE 5.494148195251938 vs first DX12 0.009328737349267872
+pose15 dx12-compact-no_vsync-paced.png (900, 670) MAE 6.106105583195135 vs first DX12 0.0
+repeat15 dx12-compact-no_vsync-paced.png (900, 670) MAE 6.106105583195135 vs first DX12 0.0
+verify15 dx12-compact-no_vsync-paced.png (900, 670) MAE 5.6549485903814265 vs first DX12 2.087489773355445
+verify15 vulkan-compact-no_vsync-paced.png (900, 670) MAE 5.654862354892206 vs first DX12 2.087784964068546

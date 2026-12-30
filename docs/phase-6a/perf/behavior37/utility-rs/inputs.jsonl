@@ -1,0 +1,65 @@
+{"fn": "words", "args": [""]}
+{"fn": "validNote", "args": ["", "a"]}
+{"fn": "validNote", "args": ["a", ""]}
+{"fn": "matches", "args": ["", "o"]}
+{"fn": "matches", "args": ["", "JARVIS"]}
+{"fn": "words", "args": [" "]}
+{"fn": "validNote", "args": [" ", "a"]}
+{"fn": "validNote", "args": ["a", " "]}
+{"fn": "matches", "args": [" ", "o"]}
+{"fn": "matches", "args": [" ", "JARVIS"]}
+{"fn": "words", "args": ["one"]}
+{"fn": "validNote", "args": ["one", "a"]}
+{"fn": "validNote", "args": ["a", "one"]}
+{"fn": "matches", "args": ["one", "o"]}
+{"fn": "matches", "args": ["one", "JARVIS"]}
+{"fn": "words", "args": ["one two"]}
+{"fn": "validNote", "args": ["one two", "a"]}
+{"fn": "validNote", "args": ["a", "one two"]}
+{"fn": "matches", "args": ["one two", "o"]}
+{"fn": "matches", "args": ["one two", "JARVIS"]}
+{"fn": "words", "args": ["\u00a0a\ufeffb"]}
+{"fn": "validNote", "args": ["\u00a0a\ufeffb", "a"]}
+{"fn": "validNote", "args": ["a", "\u00a0a\ufeffb"]}
+{"fn": "matches", "args": ["\u00a0a\ufeffb", "o"]}
+{"fn": "matches", "args": ["\u00a0a\ufeffb", "JARVIS"]}
+{"fn": "words", "args": ["\u0085"]}
+{"fn": "validNote", "args": ["\u0085", "a"]}
+{"fn": "validNote", "args": ["a", "\u0085"]}
+{"fn": "matches", "args": ["\u0085", "o"]}
+{"fn": "matches", "args": ["\u0085", "JARVIS"]}
+{"fn": "words", "args": ["\u03b1\n\u09ac\u09be\u0982\u09b2\u09be"]}
+{"fn": "validNote", "args": ["\u03b1\n\u09ac\u09be\u0982\u09b2\u09be", "a"]}
+{"fn": "validNote", "args": ["a", "\u03b1\n\u09ac\u09be\u0982\u09b2\u09be"]}
+{"fn": "matches", "args": ["\u03b1\n\u09ac\u09be\u0982\u09b2\u09be", "o"]}
+{"fn": "matches", "args": ["\u03b1\n\u09ac\u09be\u0982\u09b2\u09be", "JARVIS"]}
+{"fn": "words", "args": ["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x "]}
+{"fn": "validNote", "args": ["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x ", "a"]}
+{"fn": "validNote", "args": ["a", "x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x "]}
+{"fn": "matches", "args": ["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x ", "o"]}
+{"fn": "matches", "args": ["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x ", "JARVIS"]}
+{"fn": "words", "args": ["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a "]}
+{"fn": "validNote", "args": ["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ", "a"]}
+{"fn": "validNote", "args": ["a", "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a "]}
+{"fn": "matches", "args": ["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ", "o"]}
+{"fn": "matches", "args": ["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ", "JARVIS"]}
+{"fn": "words", "args": ["\r\n"]}
+{"fn": "validNote", "args": ["\r\n", "a"]}
+{"fn": "validNote", "args": ["a", "\r\n"]}
+{"fn": "matches", "args": ["\r\n", "o"]}
+{"fn": "matches", "args": ["\r\n", "JARVIS"]}
+{"fn": "words", "args": ["Jarvis.exe"]}
+{"fn": "validNote", "args": ["Jarvis.exe", "a"]}
+{"fn": "validNote", "args": ["a", "Jarvis.exe"]}
+{"fn": "matches", "args": ["Jarvis.exe", "o"]}
+{"fn": "matches", "args": ["Jarvis.exe", "JARVIS"]}
+{"fn": "words", "args": ["\u0130"]}
+{"fn": "validNote", "args": ["\u0130", "a"]}
+{"fn": "validNote", "args": ["a", "\u0130"]}
+{"fn": "matches", "args": ["\u0130", "o"]}
+{"fn": "matches", "args": ["\u0130", "JARVIS"]}
+{"fn": "words", "args": ["FoO"]}
+{"fn": "validNote", "args": ["FoO", "a"]}
+{"fn": "validNote", "args": ["a", "FoO"]}
+{"fn": "matches", "args": ["FoO", "o"]}
+{"fn": "matches", "args": ["FoO", "JARVIS"]}

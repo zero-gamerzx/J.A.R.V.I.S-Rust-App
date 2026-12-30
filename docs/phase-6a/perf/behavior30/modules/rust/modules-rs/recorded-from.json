@@ -1,0 +1,67 @@
+{
+  "unit": "modules.ts",
+  "files": 1,
+  "fingerprint": "fb79e16ffed321d1",
+  "file_sha256": {
+    "modules.ts": "8f0492bceb3c3f65d79d042638784af04c273f70a9f94c1b11199cae1b1104b5"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": "C.UTF-8",
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 10,
+  "cases_hash": "7fa4c00150ad27bf",
+  "coverage": {
+    "lines": 3,
+    "reached": 3,
+    "files": [
+      {
+        "file": "modules.ts",
+        "lines": 3,
+        "reached": 3,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 10,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "modules.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/modules-rs",
+      "--count",
+      "0",
+      "--inputs",
+      "inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

@@ -1,0 +1,8 @@
+r87-vulkan-type 30 of 30 missing []
+ms p50 26.755 p95 34.523 worst 40.471
+r87-vulkan-scroll 30 of 30 missing []
+ms p50 13.705 p95 27.203 worst 27.592
+r87-vulkan-drag 30 of 30 missing []
+ms p50 22.588 p95 38.971 worst 41.346
+r87-vulkan-switch 30 of 30 missing []
+ms p50 25.118 p95 27.246 worst 62.527

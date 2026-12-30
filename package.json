@@ -1,0 +1,20 @@
+{
+  "name": "jarvis-ai",
+  "productName": "JARVIS AI",
+  "private": true,
+  "version": "1.0.0",
+  "author": "JARVIS Team",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "description": "J.A.R.V.I.S. native Windows desktop",
+  "scripts": {
+    "dev": "npm start",
+    "build": "cargo build --locked --release --manifest-path apps/desktop-rust/Cargo.toml --target-dir apps/desktop-rust/target --bin jarvis-probe",
+    "start": "npm run build && node apps/desktop-rust/launch.mjs",
+    "test": "cargo test --locked --release --manifest-path apps/desktop-rust/Cargo.toml --target-dir apps/desktop-rust/target -- --include-ignored",
+    "package": "npm run build && pwsh -NoProfile -File apps/desktop-rust/release/package.ps1",
+    "test:install": "npm run package && pwsh -NoProfile -File apps/desktop-rust/release/check.ps1"
+  }
+}

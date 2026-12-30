@@ -1,0 +1,2 @@
+Independent display wait median 13.478 ms
+Independent display wait median 13.223 ms

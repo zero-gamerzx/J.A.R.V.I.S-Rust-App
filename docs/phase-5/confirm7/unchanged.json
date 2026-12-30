@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "storage": {
+    "jarvis-settings-storage": "{\"version\":0,\"state\":{\"hiddenTabs\":[\"GALLERY\"],\"voice\":\"Kore\",\"temperature\":1.35,\"maxTokens\":4096,\"alwaysOnTop\":false,\"autoStart\":false,\"storagePath\":\"X:/synthetic\",\"uiSoundEffects\":false,\"computeMode\":\"local\",\"model\":\"fixture-model\",\"thinkingEnabled\":true,\"reasoningEffort\":\"high\",\"localEndpoint\":\"http://127.0.0.1:1234/v1\",\"theme\":{\"preset\":\"midnight-frost\",\"primaryColor\":\"#e2e8f0\",\"secondaryColor\":\"#64748b\",\"bgColor\":\"#000000\",\"surfaceColor\":\"rgba(15, 15, 20, 0.75)\",\"borderAccent\":\"rgba(226, 232, 240, 0.2)\",\"glowColor\":\"rgba(226, 232, 240, 0.3)\",\"glassBlur\":20,\"glowIntensity\":\"subtle\",\"hologramGrid\":true,\"particlesEnabled\":true,\"uiDensity\":\"standard\",\"fontFamily\":\"sans\"},\"futureField\":{\"retained\":true}}}",
+    "jarvis-workspace-storage": "{\"version\":0,\"state\":{\"activeMode\":\"code\",\"projectPath\":\"X:/synthetic/示例\",\"isFileExplorerOpen\":false,\"isTerminalOpen\":true,\"isActivityPanelOpen\":false}}",
+    "jarvis_adb_ip": "192.0.2.8",
+    "jarvis_adb_port": "5556",
+    "jarvis_user_name": "Fixture Δ"
+  },
+  "windowState": {
+    "x": 60.0,
+    "y": 60.0,
+    "width": 1280.0,
+    "height": 800.0,
+    "isMaximized": false
+  },
+  "native": null
+}

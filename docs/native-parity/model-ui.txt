@@ -1,0 +1,14 @@
+Verified DASHBOARD after 0 s
+Verified Normal Chat after 0 s
+Verified draft 2 after 0 s
+Verified 2 results after 145 s
+Verified draft 0 after 0 s
+Verified Text-to-Speech after 0 s
+Verified English to Spanish after 0 s
+Verified Spanish to English after 0 s
+Verified Spanish to English after 0 s
+Exception: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\model-check.ps1:63
+Line |
+  63 |  … $translated -eq '0 chars'){throw "Translation unchanged $translated"}
+     |                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Translation unchanged 71 chars

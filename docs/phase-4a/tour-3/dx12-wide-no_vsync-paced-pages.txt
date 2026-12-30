@@ -1,0 +1,11 @@
+6743 JARVIS Desktop | TASK MANAGER | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Performance | Samples
+12038 JARVIS Desktop | Apps | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | 48 found | Samples
+17320 JARVIS Desktop | NOTES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Library | 0 notes | Samples
+22603 JARVIS Desktop | GALLERY | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Vault | Samples
+28017 JARVIS Desktop | PHONE | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Archive | Samples
+33313 JARVIS Desktop | SETTINGS | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | General | hidden 0 | Samples
+38728 JARVIS Desktop | TASK MANAGER | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Performance | Samples
+44010 JARVIS Desktop | Apps | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | 48 found | Samples
+49292 JARVIS Desktop | NOTES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Library | 0 notes | Samples
+54587 JARVIS Desktop | GALLERY | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Vault | Samples
+59976 JARVIS Desktop | PHONE | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Archive | Samples

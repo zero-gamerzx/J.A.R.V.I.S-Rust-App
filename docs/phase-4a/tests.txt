@@ -1,0 +1,25 @@
+   Compiling jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 23.19s
+     Running unittests src\main.rs (target\release\build\jarvis-probe/b44e44af158ba93f\out\jarvis_probe-b44e44af158ba93f.exe)
+
+running 17 tests
+test hud::tests::bounds ... ok
+test hud::tests::decay_and_retrigger ... ok
+test native::chrome_tests::hit_regions_keep_controls_clickable ... ok
+test hud::tests::bands_and_pulse ... ok
+test network::tests::seeded_motion ... ok
+test hud::tests::lifecycle ... ok
+test hud::tests::priorities ... ok
+test shell::tests::safe_bounds ... ok
+test tests::switching_views_exits_focus ... ok
+test tests::preview_is_local_and_preserves_unicode ... ok
+test tests::accessible_title_reports_state_without_user_text ... ok
+test tests::map_drag_requires_press_and_zoom_is_bounded ... ok
+test shell::tests::navigation_and_modal_are_scoped ... ok
+test utility::tests::preferences_validate_and_exclude_session_fields ... ok
+test utility::tests::navigation_skips_hidden_and_preserves_settings ... ok
+test utility::tests::notes_reject_blank_edit_in_place_and_cancel ... ok
+test utility::tests::samples_and_keyboard ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+

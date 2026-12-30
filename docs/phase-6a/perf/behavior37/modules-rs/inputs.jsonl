@@ -1,0 +1,10 @@
+{"fn":"matchesDoc","args":["JARVIS","system","notes","JarVis"]}
+{"fn":"matchesDoc","args":["","ARCH","x","arch"]}
+{"fn":"matchesDoc","args":["","","你好","好"]}
+{"fn":"matchesDoc","args":["A","B","C","ab"]}
+{"fn":"matchesDoc","args":["","","",""]}
+{"fn":"chars","args":["🚀é"]}
+{"fn":"chars","args":[""]}
+{"fn":"words","args":["a  b\n你好"]}
+{"fn":"words","args":["\ufeff\t"]}
+{"fn":"words","args":["a\u0085b"]}

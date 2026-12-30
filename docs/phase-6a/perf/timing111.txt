@@ -1,0 +1,9 @@
+pilot31-sync-1
+11 routes, first 3010.84 ms, callbacks 97.146%, max 183.985 ms
+callback budget or long gap
+pilot31-sync-2
+11 routes, first 3011.90 ms, callbacks 86.063%, max 94.613 ms
+callback budget or long gap
+pilot31-sync-3
+11 routes, first 3012.48 ms, callbacks 93.291%, max 56.514 ms
+callback budget or long gap

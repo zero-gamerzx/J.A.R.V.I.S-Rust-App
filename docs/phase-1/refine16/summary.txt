@@ -1,0 +1,56 @@
+before.csv first and last private MiB, handle range
+idle 25 77.836 78.223 398 400
+resize 25 78.27 78.547 395 400
+navigate 25 109.203 110.172 393 397
+idle-after 25 110.172 110.172 393 393
+dx12-memory.csv first and last private MiB, handle range
+idle 15 78.32 78.789 398 400
+resize 15 78.852 79.133 397 400
+navigate 15 109.352 110.23 397 397
+idle-after 15 110.23 110.203 395 397
+minimize 15 110.203 110.172 393 395
+recovery 15 110.172 110.172 393 393
+vulkan-memory.csv first and last private MiB, handle range
+idle 15 93.82 92.02 387 389
+resize 15 99.543 102.031 387 390
+navigate 15 126.801 116.773 387 387
+idle-after 15 116.773 116.742 385 387
+minimize 15 122.406 129.895 383 385
+recovery 15 129.895 115.836 383 383
+dx12-compact-no_vsync-paced.png MAE 5.523668325041459
+region (300, 215, 570, 490) 13.00561167227834
+region (300, 215, 570, 490) 11.940439955106621
+vulkan-compact-no_vsync-paced.png MAE 5.523603648424544
+dx12-wide-no_vsync-paced.png MAE 5.214512172965116
+region (0, 590, 460, 980) 6.850364176885916
+region (0, 590, 460, 980) 4.27389817911557
+vulkan-wide-no_vsync-paced.png MAE 5.214161417958656
+refine16 dx12 samples 113 p95 13.922 max 16.283 within 99.884% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+refine16 vulkan samples 6 p95 13.886 max 16.306 within 99.778% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+series16-1 dx12 samples 11 p95 13.927 max 15.123 within 99.755% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+series16-1 vulkan samples 11 p95 13.858 max 15.394 within 99.867% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+series16-2 dx12 samples 11 p95 13.936 max 15.136 within 99.911% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+series16-2 vulkan samples 11 p95 13.861 max 15.759 within 99.867% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+series16-3 dx12 samples 11 p95 13.931 max 15.162 within 99.889% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+series16-3 vulkan samples 11 p95 13.853 max 15.127 within 99.911% over50 0
+delays >20 ms during trial Counter()
+repeat identical True
+stability Counter({'resize': 1770, 'minimize': 354, 'restore': 354, 'overlay': 71}) ('1', '6.7309121', '117682176', '400') ('354', '1800.126645', '129089536', '393') gpu samples 71
+median private MiB and handles 112.9921875 397.0
+median private MiB and handles 122.66015625 393.0
+median shared GPU MiB 89.3515625
+median shared GPU MiB 89.36328125

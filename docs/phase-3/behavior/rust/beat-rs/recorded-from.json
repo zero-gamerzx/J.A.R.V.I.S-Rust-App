@@ -1,0 +1,69 @@
+{
+  "unit": "beat.ts",
+  "files": 1,
+  "fingerprint": "845aa46d00498d56",
+  "file_sha256": {
+    "beat.ts": "6a31e781a24757829d2ace634c3e10bff131148d3fd8fab95ae8c8d1c3de7876"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": 1e-15,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": "C.UTF-8",
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 9,
+  "cases_hash": "dc0b5714c0d012bc",
+  "coverage": {
+    "lines": 6,
+    "reached": 6,
+    "files": [
+      {
+        "file": "beat.ts",
+        "lines": 6,
+        "reached": 6,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 9,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "beat.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/beat-rs",
+      "--count",
+      "0",
+      "--inputs",
+      "inputs.jsonl",
+      "--float-tolerance",
+      "1e-15"
+    ],
+    "cwd": "../.."
+  }
+}

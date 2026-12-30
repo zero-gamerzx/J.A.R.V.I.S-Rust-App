@@ -1,0 +1,32 @@
+reference {
+  intervals: 705,
+  seconds: 15.02,
+  fps: 46.94,
+  p95: 27,
+  max: 40.2,
+  over50: 0,
+  cpu: 20.59,
+  MiB: 584.76,
+  samples: 14,
+  gpuSamples: 9,
+  gpu3D: 76.71
+}
+repeat {
+  intervals: 739,
+  seconds: 15.02,
+  fps: 49.21,
+  p95: 26.9,
+  max: 133.4,
+  over50: 1,
+  cpu: 20.71,
+  MiB: 550.35,
+  samples: 14,
+  gpuSamples: 9,
+  gpu3D: 75.71
+}
+size []
+buttons []
+styles []
+canvas [ 'minimum' ]
+text []
+counts 42 42 misses [] []

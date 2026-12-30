@@ -1,0 +1,11 @@
+6734 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Normal Chat | 1000 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+12015 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Code Workspace | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+17297 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Cowork | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+22580 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Normal Chat | 1000 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+27862 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Code Workspace | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+33143 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Cowork | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+38425 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Normal Chat | 1000 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+43707 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Code Workspace | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+48989 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Cowork | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+54271 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Normal Chat | 1000 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false
+59553 JARVIS Desktop | CHAT | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Code Workspace | 0 results | page 1 | scroll 0% | hidden [false, false, false] | draft 0 | source false

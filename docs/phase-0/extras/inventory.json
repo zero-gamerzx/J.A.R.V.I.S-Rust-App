@@ -1,0 +1,2414 @@
+{
+  "electron": "40.10.2",
+  "display": {
+    "width": 1920,
+    "height": 1080
+  },
+  "scale": 1,
+  "states": {
+    "NOTES": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:10 PM\nMEMORY BANK\n0 ITEMS\n\nNo memories saved.\n\nClick + or ask JARVIS.\n\nSELECT A DATA NODE OR CREATE NEW",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "Create Manual Note",
+          250,
+          30
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511765 / 0.1)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "Create-Manual-Note": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:12 PM\nMEMORY BANK\n0 ITEMS\n\nNo memories saved.\n\nClick + or ask JARVIS.\n\nSAVE TO MEMORY",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "Create Manual Note",
+          250,
+          30
+        ],
+        [
+          null,
+          1194,
+          36
+        ],
+        [
+          "SAVE TO MEMORY",
+          1057,
+          173
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511765 / 0.1)|8px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px|oklch(0.552 0.016 285.938)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px 24px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "PHONE": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:13 PM\nNEURAL ARCHIVE\n\nSELECT A TARGET DEVICE FOR UPLINK\n\nNEW DEVICE",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "NEW DEVICE",
+          530,
+          220
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.979 0.021 166.113)|rgba(0, 0, 0, 0)|48px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "NEW-DEVICE": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:15 PM\nDevice Uplink\n\nTCP/IP CONFIGURATION\n\nTarget IP Address\nTarget Port\nESTABLISH CONNECTION\nFIRST-TIME SETUP PROTOCOL\n\nWireless ADB requires the device's TCP/IP daemon to be initialized via USB first. Follow these steps to prepare your device for remote uplink.\n\n1\nENABLE USB DEBUGGING\n\nGo to Settings > Developer Options on your Android and enable USB Debugging. (If hidden, tap \"Build Number\" 7 times in About Pho",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "ESTABLISH CONNECTION",
+          161,
+          328
+        ],
+        [
+          "Copy command",
+          1059,
+          36
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 14px / 20px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|20px 0px|rgb(0, 0, 0)|oklch(0.765 0.177 163.223)|12px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px|oklch(0.596 0.145 163.225)|rgba(0, 0, 0, 0)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "TASK-MANAGER": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:17 PM\nTASK MANAGER\nProcesses\nPerformance\nStartup Apps\nUsers\nDetails\nServices\nPROCESSES\nRUN TASK\nNAME\nSTATUS\n0%\nCPU\n0%\nMEMORY\nDISK\nNETWORK",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "Run Task",
+          1106,
+          124
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 12px / 18px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px 16px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511765 / 0.1)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "Performance": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:19 PM\nTASK MANAGER\nProcesses\nPerformance\nStartup Apps\nUsers\nDetails\nServices\nPERFORMANCE\nCPU PERFORMANCE\nMEMORY USAGE\n( GB / GB)",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "Startup-Apps": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:21 PM\nTASK MANAGER\nProcesses\nPerformance\nStartup Apps\nUsers\nDetails\nServices\nSTARTUP APPS\nNAME\nPUBLISHER / COMMAND\nSTATUS (LOCATION)",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "Users": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:22 PM\nTASK MANAGER\nProcesses\nPerformance\nStartup Apps\nUsers\nDetails\nServices\nUSERS\nLOGGED IN USERS",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "Details": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:24 PM\nTASK MANAGER\nProcesses\nPerformance\nStartup Apps\nUsers\nDetails\nServices\nDETAILS\nNAME\nPID\nSTATUS\nUSER\nMEMORY",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "Services": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:26 PM\nTASK MANAGER\nProcesses\nPerformance\nStartup Apps\nUsers\nDetails\nServices\nSERVICES\nNAME\nPID\nSTATUS\nSTART MODE",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "terminal-menu": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:28 PM\nWindows PowerShell\nWindows PowerShell\nCtrl+Shift+1\nCommand Prompt\nCtrl+Shift+2\nGit Bash\nCtrl+Shift+3\nSettings\n ",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ]
+      ]
+    },
+    "focus": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:31 PM\nEXIT FOCUS\nESC",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "EXIT FOCUSESC",
+          1088,
+          168
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|8px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.7)|3.35544e+07px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          672,
+          672
+        ]
+      ]
+    },
+    "vision": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:34 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nESTABLISH UPLINK\nCAMERA FEED\nSCREEN SHARE\n\nSELECT INPU",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          null,
+          793,
+          18
+        ],
+        [
+          "CAMERA FEED",
+          469,
+          163
+        ],
+        [
+          "SCREEN SHARE",
+          648,
+          163
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.552 0.016 285.938)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|24px|oklch(0.967 0.001 286.375)|oklab(0 0 0 / 0.4)|12px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          432
+        ]
+      ]
+    },
+    "show-weather": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:37 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nExample\n\nIN\n\n25°\nCLEAR\n8\nKM/H\n65%\nHUMIDITY\nDAY\nCYCLE",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          null,
+          952,
+          48
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(255, 255, 255)|oklab(0 0 0 / 0.2)|3.35544e+07px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          431
+        ]
+      ]
+    },
+    "show-stock": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:40 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nDEMO\n\nREAL-TIME INTRADAY DATA\n\n105\nDEMO\n5%",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          null,
+          955,
+          44
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.637 0.237 25.331)|oklab(0.637 0.214213 0.1014 / 0.1)|12px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          432
+        ]
+      ]
+    },
+    "show-emails": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:44 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nSECURE INBOX LINK\n\nINTERCEPTED BY JARVIS // 1 MESSAGES",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          null,
+          1080,
+          46
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.637 0.237 25.331)|oklab(0.637 0.214213 0.1014 / 0.1)|12px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          432
+        ]
+      ]
+    },
+    "image-gen": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:47 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nJARVIS IMAGE GENERATOR // REFERENCE IMAGE...\nCLOSE\n\nJA",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          "CLOSE",
+          943,
+          81
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px 16px|oklch(0.637 0.237 25.331)|oklab(0.637 0.214213 0.1014 / 0.2)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          432
+        ]
+      ]
+    },
+    "image-error": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:49 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nJARVIS IMAGE GENERATOR // REFERENCE IMAGE...\nCLOSE\n⚠️\n",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          "CLOSE",
+          943,
+          81
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px 16px|oklch(0.637 0.237 25.331)|oklab(0.637 0.214213 0.1014 / 0.2)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          432
+        ]
+      ]
+    },
+    "wormhole-opened": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:51 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nCLOUDFLARE WORMHOLE\nSCAN TO CONNECT\nGLOBAL TUNNEL OPEN",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          null,
+          963,
+          36
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px|oklch(0.552 0.016 285.938)|rgba(0, 0, 0, 0)|3.35544e+07px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          431
+        ]
+      ]
+    },
+    "map-update": {
+      "size": [
+        1280,
+        800
+      ],
+      "text": "JARVIS\nJARVIS AI\nNEURAL INTERFACE\nCHAT\nMODULES\nDASHBOARD\nTASK MANAGER\nApps\nNOTES\nGALLERY\nTERMINAL\nPHONE\nSETTINGS\nSYSTEM STANDBY\n8:34:54 PM\nNEURAL CORE SETTINGS\nCOMPUTE MODE\nLOCAL\nCLOUD\nADAPTIVE\n\nAdaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.\n\nACTIVE MODEL\nGemini 2.5 Pro\nREASONING\nMedium\nNETWORK TELEMETRY\nSTANDBY\nWSS LATENCY\n--\nPACKET RATE\n--\nROUTING\nLOCAL\nTX\nRX\n CORE METRICS\nCPU LOAD\n--\nRAM USAGE\n--\nTEMP\n--\nOS\n--\nFOCUS\n TRANSCRIPT\nLIVE-LOG\nNO DATA STREAM\nTARGET: Example\nCLOSE\n+\n−\n Leaflet | © Google Maps",
+      "buttons": [
+        [
+          "Minimize",
+          1135,
+          48
+        ],
+        [
+          "Maximize",
+          1183,
+          48
+        ],
+        [
+          "Close",
+          1231,
+          48
+        ],
+        [
+          "CHAT",
+          129,
+          80
+        ],
+        [
+          "MODULES",
+          217,
+          100
+        ],
+        [
+          "DASHBOARD",
+          325,
+          113
+        ],
+        [
+          "TASK MANAGER",
+          447,
+          100
+        ],
+        [
+          "Apps",
+          555,
+          80
+        ],
+        [
+          "NOTES",
+          643,
+          87
+        ],
+        [
+          "GALLERY",
+          738,
+          100
+        ],
+        [
+          "TERMINAL",
+          846,
+          107
+        ],
+        [
+          "PHONE",
+          961,
+          87
+        ],
+        [
+          "SETTINGS",
+          1056,
+          107
+        ],
+        [
+          "SYSTEM STANDBY",
+          1168,
+          88
+        ],
+        [
+          "local",
+          34,
+          83
+        ],
+        [
+          "cloud",
+          123,
+          83
+        ],
+        [
+          "adaptive",
+          212,
+          83
+        ],
+        [
+          "Focus",
+          592,
+          97
+        ],
+        [
+          null,
+          534,
+          44
+        ],
+        [
+          null,
+          610,
+          60
+        ],
+        [
+          null,
+          702,
+          44
+        ],
+        [
+          null,
+          981,
+          44
+        ],
+        [
+          null,
+          1221,
+          42
+        ],
+        [
+          "CLOSE",
+          1117,
+          81
+        ]
+      ],
+      "styles": [
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|0px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|6px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|rgb(16, 185, 129)|rgba(16, 185, 129, 0.12)|6px",
+        "12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 12px|oklch(0.705 0.015 286.067)|oklch(0.21 0.006 285.885)|8px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.552 0.016 285.938)|oklab(0 0 0 / 0.3)|4px",
+        "700 10px / 15px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|6px 0px|oklch(0.765 0.177 163.223)|oklab(0.696 -0.162114 0.0511766 / 0.2)|4px",
+        "700 12px / 16px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace|6px 16px|oklch(0.871 0.006 286.286)|oklab(0.141 0.00136333 -0.00481054 / 0.6)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|rgba(0, 0, 0, 0)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|0px|oklch(0.967 0.001 286.375)|rgba(0, 0, 0, 0)|0px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.704 0.191 22.216)|oklab(0.637 0.214213 0.1014 / 0.2)|3.35544e+07px",
+        "16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|oklch(0.705 0.015 286.067)|oklab(0 0 0 / 0.4)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|12px|rgb(0, 0, 0)|oklch(0.696 0.17 162.48)|12px",
+        "700 16px / 24px -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"|8px 16px|oklch(0.637 0.237 25.331)|oklab(0.637 0.214213 0.1014 / 0.2)|8px"
+      ],
+      "canvas": [
+        [
+          1278,
+          798
+        ],
+        [
+          432,
+          432
+        ]
+      ]
+    }
+  },
+  "missing": [],
+  "motionMs": [
+    181,
+    760,
+    1376,
+    2001,
+    2550,
+    3157,
+    3756,
+    4284
+  ]
+}

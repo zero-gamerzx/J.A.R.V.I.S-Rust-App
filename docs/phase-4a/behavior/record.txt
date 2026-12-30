@@ -1,0 +1,6 @@
+Recorded 65 cases (0 threw) in E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-4a\behavior\rust\utility-rs\cases.jsonl
+  matches: 26 cases, none threw
+  validNote: 26 cases, none threw
+  words: 13 cases, none threw
+Regex traps (non-ASCII \w, \b and case folding) added for: words, validNote, matches
+Coverage: the recorded cases ran 9 of the original's 9 lines (100%)

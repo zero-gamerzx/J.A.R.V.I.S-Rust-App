@@ -1,0 +1,24 @@
+heap-dx 346 cycles 1802.936 seconds
+cycle-resize 1384
+cycle-overlay 70
+cycle-restore 346
+rapid 630
+burst 70
+private first/last 91.156 113.293 5-min medians 90.996 95.863 99.676 103.596 107.426 111.08
+gpu_shared first/last 64.934 66.391 5-min medians 66.379 66.383 66.383 66.383 66.383 66.391
+handles first/last 411 404 5-min medians 404 404.0 404 404.0 404 404.0
+rust first/last 2.316 3.586 5-min medians 3.555 3.575 3.568 3.575 3.57 3.564
+heap_allocated first/last 10.255 32.782 5-min medians 13.843 17.281 20.717 24.217 27.662 30.97
+heap_committed first/last 19.695 41.945 5-min medians 19.699 24.492 28.359 32.271 36.102 39.736
+heap-fixed 347 cycles 1804.657 seconds
+cycle-resize 1388
+cycle-overlay 70
+cycle-restore 347
+rapid 630
+burst 70
+private first/last 95.551 93.156 5-min medians 91.809 92.422 92.758 92.801 92.801 93.027
+gpu_shared first/last 68.695 69.0 5-min medians 69.0 69.0 69.0 69.0 69.0 69.0
+handles first/last 410 404 5-min medians 404 404.0 404 404.0 404.0 404.0
+rust first/last 2.405 3.593 5-min medians 3.577 3.588 3.576 3.591 3.589 3.592
+heap_allocated first/last 10.692 13.28 5-min medians 12.743 12.879 12.957 13.019 13.109 13.203
+heap_committed first/last 17.867 19.332 5-min medians 18.148 18.809 18.977 18.977 18.977 19.203

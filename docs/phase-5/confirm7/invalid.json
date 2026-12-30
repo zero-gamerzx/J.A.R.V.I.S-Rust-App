@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "storage": {
+    "jarvis-settings-storage": "{broken",
+    "jarvis-workspace-storage": "{\"version\":0,\"state\":{\"activeMode\":\"code\",\"projectPath\":\"X:/synthetic/示例\",\"isFileExplorerOpen\":false,\"isTerminalOpen\":true,\"isActivityPanelOpen\":false}}",
+    "jarvis_user_name": "Fixture Δ",
+    "jarvis_adb_ip": "192.0.2.8",
+    "jarvis_adb_port": "5556"
+  }
+}

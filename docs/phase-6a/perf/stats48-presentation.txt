@@ -1,0 +1,12 @@
+stats48-1
+11 routes, first 3009.48 ms, callbacks 99.801%, max 23.074 ms
+DXGI lower bound 99.466%, max 3 refreshes
+pass
+stats48-2
+11 routes, first 3008.94 ms, callbacks 99.734%, max 42.139 ms
+DXGI lower bound 99.578%, max 5 refreshes
+long presentation
+stats48-3
+11 routes, first 3004.54 ms, callbacks 99.712%, max 42.899 ms
+DXGI lower bound 99.533%, max 5 refreshes
+long presentation

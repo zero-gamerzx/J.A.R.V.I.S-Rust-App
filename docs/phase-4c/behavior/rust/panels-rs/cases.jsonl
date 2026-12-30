@@ -1,0 +1,8 @@
+{"fn":"folder","args":["[DIR] src","file"],"ok":true,"post":true,"from":{"source":"inputs","line":1,"file":"inputs.jsonl"}}
+{"fn":"folder","args":["","directory"],"ok":true,"post":true,"from":{"source":"inputs","line":2,"file":"inputs.jsonl"}}
+{"fn":"folder","args":["[dir]","file"],"ok":false,"post":true,"from":{"source":"inputs","line":3,"file":"inputs.jsonl"}}
+{"fn":"expanded","args":["a","a"],"ok":"","post":true,"from":{"source":"inputs","line":4,"file":"inputs.jsonl"}}
+{"fn":"expanded","args":["a","b"],"ok":"b","post":true,"from":{"source":"inputs","line":5,"file":"inputs.jsonl"}}
+{"fn":"leaf","args":["C:\\a/文件/"],"ok":"文件","post":true,"from":{"source":"inputs","line":6,"file":"inputs.jsonl"}}
+{"fn":"leaf","args":["////"],"ok":"","post":true,"from":{"source":"inputs","line":7,"file":"inputs.jsonl"}}
+{"fn":"leaf","args":["test.rs"],"ok":"test.rs","post":true,"from":{"source":"inputs","line":8,"file":"inputs.jsonl"}}

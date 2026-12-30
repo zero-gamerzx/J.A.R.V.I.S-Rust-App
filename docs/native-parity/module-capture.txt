@@ -1,0 +1,9 @@
+Text-to-Speech complete
+Speech-to-Text complete
+Translator complete
+Digital-Documentation complete
+min-Text-to-Speech complete
+min-Speech-to-Text complete
+min-Translator complete
+min-Digital-Documentation complete
+notes complete

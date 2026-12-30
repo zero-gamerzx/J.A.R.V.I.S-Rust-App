@@ -1,0 +1,8 @@
+   Compiling windows-sys v0.61.2
+   Compiling softbuffer v0.4.8
+   Compiling iced_tiny_skia v0.14.1
+   Compiling iced_renderer v0.14.0
+   Compiling iced_widget v0.14.2
+   Compiling iced v0.14.0
+   Compiling jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 49.56s

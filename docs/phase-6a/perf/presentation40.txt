@@ -1,0 +1,11 @@
+stats40-1
+11 routes, first 3006.17 ms, callbacks 99.734%, max 26.293 ms
+DXGI lower bound 17.341%, max 5 refreshes
+presentation budget, unresolved missing presentation
+stats40-2
+11 routes, first 3007.06 ms, callbacks 99.687%, max 672.462 ms
+missing frames or DXGI error
+stats40-3
+11 routes, first 3010.03 ms, callbacks 99.756%, max 24.550 ms
+DXGI lower bound 18.697%, max 5 refreshes
+presentation budget, unresolved missing presentation

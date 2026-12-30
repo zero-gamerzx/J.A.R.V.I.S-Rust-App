@@ -1,0 +1,21 @@
+{
+  "theme": 0,
+  "custom": true,
+  "accent": 2,
+  "secondary": 440020,
+  "background": 0,
+  "glass": 40,
+  "hidden": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "designation": "",
+  "voice": 0,
+  "temperature": 70,
+  "tokens": 2048,
+  "sounds": true
+}

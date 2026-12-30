@@ -1,0 +1,7 @@
+settings-general complete
+Performance complete
+Create-Manual-Note complete
+NEW-DEVICE complete
+qr complete
+apps complete
+gallery complete

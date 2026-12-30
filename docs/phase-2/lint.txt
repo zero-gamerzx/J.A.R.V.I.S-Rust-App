@@ -1,0 +1,2 @@
+    Checking jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 13.97s

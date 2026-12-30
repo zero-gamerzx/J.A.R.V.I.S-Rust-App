@@ -1,0 +1,8 @@
+{"fn":"folder","args":["[DIR] src","file"]}
+{"fn":"folder","args":["","directory"]}
+{"fn":"folder","args":["[dir]","file"]}
+{"fn":"expanded","args":["a","a"]}
+{"fn":"expanded","args":["a","b"]}
+{"fn":"leaf","args":["C:\\a/文件/"]}
+{"fn":"leaf","args":["////"]}
+{"fn":"leaf","args":["test.rs"]}

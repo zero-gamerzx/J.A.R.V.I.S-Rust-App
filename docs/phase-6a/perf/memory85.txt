@@ -1,0 +1,5 @@
+installed26-dx12 348 1801.382 s, longest sample interval 7.603
+private_bytes medians 91.582 94.781 99.918 99.918 99.918 100.047 delta 8.465 peak 111.934
+gpu_shared medians 66.352 67.02 71.172 71.172 71.172 71.172 delta 4.82 peak 71.172
+handles medians 396.0 396.0 396.0 396.0 396.0 396.0 delta 0.0 peak 403.0
+private MiB by cycle mod 5 99.918 99.977 99.918 99.918 99.918

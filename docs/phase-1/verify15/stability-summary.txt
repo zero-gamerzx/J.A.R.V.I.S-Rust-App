@@ -1,0 +1,7 @@
+Counter({'resize': 1785, 'minimize': 357, 'restore': 357, 'overlay': 72}) 357 ('1', '6.942736', '116502528', '400') ('357', '1803.9167687', '129667072', '393') 0
+DPI {'96'}
+private median MiB 111.88671875 handles median 397
+private median MiB 123.25 handles median 393
+119 {'elapsed': '29', 'shared': '85508096', 'dedicated': '0', 'committed': '85512192'} {'elapsed': '1805', 'shared': '93646848', 'dedicated': '0', 'committed': '93650944'}
+shared median MiB 89.30859375
+shared median MiB 87.0546875

@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "path": "~/.gemini/config/plugins",
+      "include_only": [
+        "writing-code-toolkit",
+        "research-toolkit",
+        "context-workflow-toolkit",
+        "design-visual-toolkit",
+        "writing-video-toolkit"
+      ]
+    }
+  ]
+}

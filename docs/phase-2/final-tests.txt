@@ -1,0 +1,15 @@
+   Compiling jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 22.59s
+     Running unittests src\main.rs (target\release\build\jarvis-probe/3fd263da519bc21b\out\jarvis_probe-3fd263da519bc21b.exe)
+
+running 7 tests
+test native::chrome_tests::hit_regions_keep_controls_clickable ... ok
+test shell::tests::safe_bounds ... ok
+test tests::switching_views_exits_focus ... ok
+test tests::preview_is_local_and_preserves_unicode ... ok
+test shell::tests::navigation_and_modal_are_scoped ... ok
+test tests::map_drag_requires_press_and_zoom_is_bounded ... ok
+test tests::accessible_title_reports_state_without_user_text ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

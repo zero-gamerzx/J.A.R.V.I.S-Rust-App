@@ -1,0 +1,54 @@
+   Compiling jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 35.75s
+     Running unittests src\main.rs (target\release\build\jarvis-probe/f253075db14f9d4e\out\jarvis_probe-f253075db14f9d4e.exe)
+
+running 46 tests
+test hud::tests::bands_and_pulse ... ok
+test hud::tests::bounds ... ok
+test hud::tests::decay_and_retrigger ... ok
+test hud::tests::lifecycle ... ok
+test hud::tests::priorities ... ok
+test local_model::tests::installed_model ... ok
+test local_model::tests::model_output_must_be_complete ... ok
+test modules::tests::discarded_results_cannot_overwrite_new_text ... ok
+test modules::tests::language_swap_includes_both_buffers ... ok
+test modules::tests::manual_search_and_scratchpad_are_independent ... ok
+test modules::tests::speech_presets_counts_and_offline_controls ... ok
+test native::canceled_ticks_cannot_block_new_subscription ... ok
+test native::chrome_tests::hit_regions_keep_controls_clickable ... ok
+test native::repeated_overlay_returns_preserve_logical_size ... ok
+test native::synchronized_pacing_recovers_and_preserves_motion ... ok
+test native::wake_only_after_a_missed_paint ... ok
+test network::tests::seeded_motion ... ok
+test panels::tests::paste_payload_stays_local_and_bounded ... ok
+test panels::tests::tab_close_tracks_active_identity ... ok
+test panels::tests::terminal_bursts_reuse_rows_without_retaining_old_text ... ok
+test panels::tests::tree_filter_activation_and_activity ... ok
+test panels::tests::unicode_reflows_without_splitting_clusters ... ok
+test recovery::tests::behavior_preferences_roundtrip_without_modifying_windows ... ok
+test recovery::tests::failed_and_repeated_imports_preserve_files ... ok
+test recovery::tests::malformed_data_is_rejected_before_use ... ok
+test recovery::tests::roundtrip_and_changes ... ok
+test recovery::tests::secondary_roundtrip_preserves_imported_colors ... ok
+test recovery::tests::window_geometry ... ok
+test shell::tests::navigation_and_modal_are_scoped ... ok
+test shell::tests::safe_bounds ... ok
+test speech::local_speech_round_trip_without_microphone_or_playback ... ok
+test tests::accessible_title_reports_state_without_user_text ... ok
+test tests::backdrop_only_preserves_interactive_hud_and_capture_paths ... ok
+test tests::map_drag_requires_press_and_zoom_is_bounded ... ok
+test tests::preview_is_local_and_preserves_unicode ... ok
+test tests::switching_views_exits_focus ... ok
+test utility::tests::navigation_skips_hidden_and_preserves_settings ... ok
+test utility::tests::notes_reject_blank_edit_in_place_and_cancel ... ok
+test utility::tests::preferences_validate_and_exclude_session_fields ... ok
+test utility::tests::samples_and_keyboard ... ok
+test utility::tests::secondary_preserves_preset_and_legacy_colors ... ok
+test workspace::profiling::history_workload ... ok
+test workspace::tests::cached_search_matches_original_and_only_parses_visible_messages ... ok
+test workspace::tests::empty_results_and_new_session ... ok
+test workspace::tests::history ... ok
+test workspace::tests::responses_stay_in_originating_chat_and_respect_new_drafts ... ok
+
+test result: ok. 46 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 151.05s
+

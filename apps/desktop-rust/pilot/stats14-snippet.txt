@@ -1,0 +1,23 @@
+        static SAMPLER: std::sync::Once = std::sync::Once::new();
+        SAMPLER.call_once(|| {
+            let chain=sc.raw.clone();
+            std::thread::spawn(move ||{
+                use std::io::Write;
+                let mut file=std::fs::File::create(format!("{}.dxgi",std::env::var("PROBE_OUT").unwrap())).unwrap();
+                let mut last=0;
+                loop {
+                    let mut stats=Dxgi::DXGI_FRAME_STATISTICS::default();
+                    // SAFETY: the thread owns a COM reference and writable stats storage.
+                    match unsafe {chain.GetFrameStatistics(&mut stats)} {
+                        Ok(()) if stats.PresentCount!=last => {
+                            writeln!(file,"frame,{},{},{},{}",stats.PresentCount, stats.PresentRefreshCount, stats.SyncRefreshCount, stats.SyncQPCTime).unwrap();
+                            last=stats.PresentCount;
+                        }
+                        Err(e)=>{writeln!(file,"error,{}",e.code().0).unwrap();}
+                        _=>{}
+                    }
+                    std::thread::sleep(std::time::Duration::from_millis(3));
+                }
+            });
+        });
+

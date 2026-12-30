@@ -1,0 +1,42 @@
+# Rust migration plan: behavior (TypeScript/JavaScript)
+
+1 package, 1 source file (6 lines), 0 test files, 0 UI files, grouped into 1 unit.
+
+| Ready | Caution | Blocked | Keep in source language |
+| ---: | ---: | ---: | ---: |
+| 1 | 0 | 0 | 0 |
+
+## Start here
+
+Check runtime dependencies and side effects before porting. Priority combines readiness, loops, tests and size. Test counts show direct runtime imports.
+
+| # | Unit | Status | Next step | Lines | Priority | Readiness | Tests | Bridge | Main risks |
+| ---: | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| 1 | `beat.ts` | ready | record | 6 | 50 | 98 | 0 | wasm-bindgen | Number semantics (4) |
+
+### `beat.ts`
+
+6 lines in 1 file, full import wave 0, priority 50, readiness 98, bridge **wasm-bindgen**.
+
+- Leaf: imports no other unit.
+- No tests found: write characterization tests against the original code first.
+- Portable code: wasm-bindgen keeps it running in browsers and Node. It needs the wasm32-unknown-unknown target and wasm-bindgen; `bridge --kind napi` runs with what Node already has.
+- Number semantics x4: `beat.ts:3`, `beat.ts:4`
+
+## Why these picks, and what is left to decide
+
+- `beat.ts`: Pick 1 of 1: priority 50, readiness 98, 6 lines, status ready. Runtime wave 0. Record representative inputs and expected outputs before porting.
+
+## Order by package
+
+The full import wave includes type-only dependencies. Use the runtime plan under Start here for port order.
+
+### 1. behavior (`.`, portable, 0 test files)
+
+| Full import wave | Unit | Status | Lines | Readiness | Bridge | Main risks |
+| ---: | --- | --- | ---: | ---: | --- | --- |
+| 0 | `beat.ts` | ready | 6 | 98 | wasm-bindgen | Number semantics (4) |
+
+## Risk guide
+
+- **Number semantics** (Low): JS numbers are f64; bitwise ops truncate to i32; parseInt is lenient. Pick Rust integer types deliberately. Printing differs: `${n}` gives `1e+21`, `1e-7` and `0` for -0 where Rust's `{}` does not, so use `js::number_to_string`. `Math.round` rounds halves up (-2.5 gives -2), Rust's `round` away from zero: use `js::math_round`. `toFixed` rounds exact halves up ((2.5).toFixed(0) is "3"), Rust's `{:.0}` to even.

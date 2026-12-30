@@ -1,0 +1,8 @@
+r87-dx12-type 30 of 30 missing []
+ms p50 14.195 p95 49.432 worst 107.022
+r87-dx12-scroll 30 of 30 missing []
+ms p50 13.629 p95 27.475 worst 27.524
+r87-dx12-drag 30 of 30 missing []
+ms p50 20.619 p95 38.971 worst 39.693
+r87-dx12-switch 30 of 30 missing []
+ms p50 13.767 p95 38.649 worst 48.178

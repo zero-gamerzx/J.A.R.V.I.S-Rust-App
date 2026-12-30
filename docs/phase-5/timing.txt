@@ -1,0 +1,12 @@
+dx12 1 4509 callbacks 10 view checks Hz 75.157 p95 13.871 worst 28.266 in budget 99.667% over50 0
+   cpu_pct 1.49 gpu_3d_pct 62.20 working_mib 102.58 private_mib 81.22
+vulkan 1 4522 callbacks 11 view checks Hz 75.373 p95 13.868 worst 15.907 in budget 99.801% over50 0
+   cpu_pct 1.43 gpu_3d_pct 68.73 working_mib 162.29 private_mib 100.80
+dx12 2 4519 callbacks 11 view checks Hz 75.307 p95 13.802 worst 24.574 in budget 99.911% over50 0
+   cpu_pct 1.40 gpu_3d_pct 63.64 working_mib 104.76 private_mib 84.12
+vulkan 2 4518 callbacks 11 view checks Hz 75.306 p95 13.780 worst 26.830 in budget 99.934% over50 0
+   cpu_pct 1.36 gpu_3d_pct 66.27 working_mib 162.47 private_mib 101.36
+dx12 3 4519 callbacks 11 view checks Hz 75.323 p95 13.765 worst 25.131 in budget 99.889% over50 0
+   cpu_pct 1.42 gpu_3d_pct 63.18 working_mib 104.06 private_mib 83.59
+vulkan 3 4520 callbacks 11 view checks Hz 75.339 p95 13.765 worst 24.720 in budget 99.911% over50 0
+   cpu_pct 1.25 gpu_3d_pct 67.18 working_mib 162.37 private_mib 101.48

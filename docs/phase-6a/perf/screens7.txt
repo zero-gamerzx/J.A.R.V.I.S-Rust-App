@@ -1,0 +1,2 @@
+87 pairs 1 changed
+fixture-0-Translator.png ((0, 37), (0, 87), (0, 40), (0, 0))

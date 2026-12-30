@@ -1,0 +1,29 @@
+{
+  "emerald": {
+    "preset": "emerald",
+    "primaryColor": "#10b981",
+    "secondaryColor": "#06b6d4",
+    "bgColor": "#050505",
+    "surfaceColor": "rgba(12, 20, 16, 0.75)",
+    "borderAccent": "rgba(16, 185, 129, 0.25)",
+    "glowColor": "rgba(16, 185, 129, 0.4)"
+  },
+  "sarvam-ai": {
+    "preset": "sarvam-ai",
+    "primaryColor": "#e67e22",
+    "secondaryColor": "#3498db",
+    "bgColor": "#0a0a0f",
+    "surfaceColor": "rgba(20, 14, 10, 0.75)",
+    "borderAccent": "rgba(230, 126, 34, 0.25)",
+    "glowColor": "rgba(230, 126, 34, 0.4)"
+  },
+  "midnight-frost": {
+    "preset": "midnight-frost",
+    "primaryColor": "#e2e8f0",
+    "secondaryColor": "#64748b",
+    "bgColor": "#000000",
+    "surfaceColor": "rgba(15, 15, 20, 0.75)",
+    "borderAccent": "rgba(226, 232, 240, 0.2)",
+    "glowColor": "rgba(226, 232, 240, 0.3)"
+  }
+}

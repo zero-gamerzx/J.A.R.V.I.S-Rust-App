@@ -1,0 +1,2 @@
+dx76-cadence seconds 60.01 changed frames 3505 accumulated>1 941
+ms p95 26.803 worst 53.586 within budget 73.116%

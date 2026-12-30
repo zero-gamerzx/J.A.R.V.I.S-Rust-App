@@ -1,0 +1,14 @@
+Installed executable 489A2B970DE62EC1928ECD1D457A5FFC183F7FDDFFD31171A66535DBABBAF445
+ZIP 54AB613611D61318F9F7EB2862F22935A8A47E597DE7C8F38599F9894214DDCC
+1 10 samples, mean CPU and GPU 3D % 1.404 63.7
+2 11 samples, mean CPU and GPU 3D % 1.37 63.909
+3 11 samples, mean CPU and GPU 3D % 1.317 64.0
+346 cycles 1801.644 s
+private_bytes first/last 94.781 92.812 5-minute medians 91.137 91.898 92.191 92.545 92.555 92.684
+gpu_shared first/last 68.57 68.805 5-minute medians 68.797 68.805 68.805 68.805 68.805 68.805
+handles first/last 414.0 407.0 5-minute medians 407.0 407.0 407.0 407.0 407.0 407.0
+cycle-resize 1384
+cycle-restore 346
+cycle-overlay 70
+rapid 630
+burst 70

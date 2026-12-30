@@ -1,0 +1,22 @@
+
+> jarvis-ai@1.0.0 test:install
+> npm run package && pwsh -NoProfile -File apps/desktop-rust/release/check.ps1
+
+
+> jarvis-ai@1.0.0 package
+> npm run build && pwsh -NoProfile -File apps/desktop-rust/release/package.ps1
+
+
+> jarvis-ai@1.0.0 build
+> cargo build --locked --release --manifest-path apps/desktop-rust/Cargo.toml --target-dir apps/desktop-rust/target --bin jarvis-probe
+
+    Finished `release` profile [optimized] target(s) in 0.75s
+
+Algorithm : SHA256
+Hash      : 1FDDA37CD9DF6C1B013E09C8E6B4F96870887194A0EBF375F5AF40153640D2EE
+Path      : E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\target\Jarvis-Windows.zip
+
+Installed clean release
+Launch 1 JARVIS Desktop | DASHBOARD | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+Launch 2 JARVIS Desktop | DASHBOARD | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+Restart and uninstall preserved profile

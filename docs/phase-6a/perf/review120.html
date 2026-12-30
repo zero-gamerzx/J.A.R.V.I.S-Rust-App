@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase 6A · J.A.R.V.I.S. screen review</title>
+<style>
+body{background:#071216;color:#f0fbf9;font:16px/1.5 Segoe UI,sans-serif;margin:2vw}
+nav{display:flex;flex-wrap:wrap;gap:16px} label{display:grid;gap:4px}
+select{font:inherit;background:#102627;color:white;padding:7px;border-radius:6px;border:1px solid #45756e}
+:focus-visible{outline:3px solid #75e9c1}a,output{color:#6fe3bf}output{display:block;margin:18px 0}
+main{display:grid;isolation:isolate;gap:1em;grid-template-columns:1fr 1fr}
+main:not(.pair){grid-template-columns:1fr}main:not(.pair) img{grid-area:1/1}
+.overlay img:last-child{opacity:0.5}.diff img:last-child{mix-blend-mode:difference}
+img{object-fit:contain;width:100%;max-height:75vh}
+</style>
+<h1>Phase 6A · Screen review</h1>
+<nav><label>Screen<select id="page"></select></label>
+<label>Preset<select id="theme"><option>JARVIS Matrix</option><option>Sarvam AI</option><option>Midnight Frost</option></select></label>
+<label>Render size<select id="size"><option value="wide">Desktop</option><option value="fixture">1280 × 800</option><option value="minimum">Minimum</option><option>125</option><option>150</option><option>200</option></select></label>
+<label>Comparison<select id="mode"><option value="pair">Electron and Rust</option><option value="overlay">Overlay</option><option value="diff">RGB difference</option><option value="native">Rust only</option></select></label></nav>
+<output aria-live='polite'></output><main class="pair"><img alt="Electron"><img alt="Native Rust"></main>
+<a href="" id="full">Native PNG</a>
+<script>
+const scores={"Code-Workspace": 4.892, "Cowork": 4.67, "Digital-Documentation": 7.353, "Normal-Chat": 4.349, "Speech-to-Text": 5.907, "Text-to-Speech": 7.408, "Translator": 6.611, "apps": 3.123, "dashboard": 5.319, "details": 3.994, "device": 7.976, "gallery": 3.9, "notes": 4.004, "overlay": 0.94, "performance": 5.594, "phone": 4.604, "services": 4.011, "settings-about": 4.486, "settings-ai-parameters": 4.692, "settings-api-keys": 6.703, "settings-appearance": 8.214, "settings-behaviors": 4.93, "settings-general": 6.25, "settings-permissions": 4.368, "settings-security": 4.524, "startup": 4.138, "task-manager": 3.341, "terminal": 3.515, "users": 3.966},el=id=>document.getElementById(id),menu=el('page'),stage=document.querySelector('main')
+for(const n in scores)menu.add(new Option(n,n))
+function render(eventSource){
+ const n=menu.value,t=el('theme').selectedIndex,s=el('size').value,m=el('mode')
+ const extra={performance:'Performance',users:'Users',device:'NEW-DEVICE',details:'Details',services:'Services',startup:'Startup-Apps'}[n]
+ if (eventSource===menu && ['wide','fixture'].includes(s)) {
+   const best=extra?'fixture':'wide'
+   if (s!==best){el('size').value=best;return render()}
+ }
+ const match=s===(extra?'fixture':'wide')&&t===0&&scores[n]!==null
+ stage.className=match?m.value:'native'
+ stage.firstElementChild.hidden=!match||m.value==='native'
+ if(match)stage.firstElementChild.src=n==='overlay'?'electron-overlay.png':extra?'../../phase-0/extras/'+extra+'.png':'../../phase-0/reference/'+n+'.png'
+ stage.lastElementChild.src=el('full').href='../../phase-5/pilot120/'+s+'-'+t+'-'+n+'.png'
+ document.querySelector('output').value=match?'Electron first · Mean channel error '+scores[n]+' / 255':'Native capture only · No paired baseline for this selection'
+ m.disabled=!match
+}
+document.querySelectorAll('select').forEach(x=>x.onchange=()=>render(x))
+render()
+</script></html>

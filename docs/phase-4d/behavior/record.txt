@@ -1,0 +1,6 @@
+Recorded 10 cases (0 threw) in E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-4d\behavior\rust\modules-rs\cases.jsonl
+  chars: 2 cases, none threw
+  matchesDoc: 5 cases, none threw
+  words: 3 cases, none threw
+Regex traps (non-ASCII \w, \b and case folding) added for: matchesDoc, chars, words
+Coverage: the recorded cases ran 3 of the original's 3 lines (100%)

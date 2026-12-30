@@ -1,0 +1,99 @@
+# Rust migration plan: holographic-core (TypeScript/JavaScript)
+
+1 package, 7 source files (1482 lines), 1 test file, 1 UI file, grouped into 8 units.
+
+| Ready | Caution | Blocked | Keep in source language |
+| ---: | ---: | ---: | ---: |
+| 6 | 1 | 0 | 1 |
+
+## Start here
+
+Check runtime dependencies and side effects before porting. Priority combines readiness, loops, tests and size. Test counts show direct runtime imports.
+
+| # | Unit | Status | Next step | Lines | Priority | Readiness | Tests | Bridge | Main risks |
+| ---: | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| 1 | `audio-bridge.ts` | ready | review | 60 | 73 | 100 | 1 | wasm-bindgen | Number semantics (9) |
+| 2 | `geometries.ts` | ready | review | 129 | 64 | 89 | 0 | wasm-bindgen | Number semantics (14); Clock and random numbers (5) |
+| 3 | `state-machine.ts` | ready | review | 387 | 61 | 70 | 1 | wasm-bindgen | Regex features the `regex` crate lacks (10); Dynamic typing (19); Number semantics (9) |
+
+### `audio-bridge.ts`
+
+60 lines in 1 file, full import wave 1, priority 73, readiness 100, bridge **wasm-bindgen**.
+
+- 1 import uses aliases or virtual modules and was not followed.
+- Share types from `types.ts` without loading those units at runtime.
+- 1 test file imports it directly.
+- Portable code: wasm-bindgen keeps it running in browsers and Node. It needs the wasm32-unknown-unknown target and wasm-bindgen; `bridge --kind napi` runs with what Node already has.
+- Number semantics x9: `audio-bridge.ts:27`, `audio-bridge.ts:49`, `audio-bridge.ts:50`
+
+### `geometries.ts`
+
+129 lines in 1 file, full import wave 2, priority 64, readiness 89, bridge **wasm-bindgen**.
+
+- 1 npm dependency not in the crate table: check it by hand.
+- Share types from `types.ts` without loading those units at runtime.
+- Portable code: wasm-bindgen keeps it running in browsers and Node. It needs the wasm32-unknown-unknown target and wasm-bindgen; `bridge --kind napi` runs with what Node already has.
+- Check the runtime boundary with `constants.ts` before porting.
+- Number semantics x14: `geometries.ts:38`, `geometries.ts:40`, `geometries.ts:41`
+- Clock and random numbers x5: `geometries.ts:38`, `geometries.ts:39`, `geometries.ts:40`
+
+### `state-machine.ts`
+
+387 lines in 1 file, full import wave 2, priority 61, readiness 70, bridge **wasm-bindgen**.
+
+- 1 import uses aliases or virtual modules and was not followed.
+- Share types from `types.ts` without loading those units at runtime.
+- 1 test file imports it directly.
+- Portable code: wasm-bindgen keeps it running in browsers and Node. It needs the wasm32-unknown-unknown target and wasm-bindgen; `bridge --kind napi` runs with what Node already has.
+- Check the runtime boundary with `constants.ts` before porting.
+- Regex features the `regex` crate lacks x10: `state-machine.ts:109`, `state-machine.ts:110`, `state-machine.ts:117`
+- Dynamic typing x19: `state-machine.ts:13`, `state-machine.ts:102`, `state-machine.ts:381`
+- Number semantics x9: `state-machine.ts:364`, `state-machine.ts:428`, `state-machine.ts:429`
+- Clock and random numbers x4: `state-machine.ts:255`, `state-machine.ts:262`, `state-machine.ts:267`
+
+## Why these picks, and what is left to decide
+
+- `audio-bridge.ts`: Pick 1 of 3: priority 73, readiness 100, 60 lines, status ready. Runtime wave 0. Review the flagged boundaries before recording.
+  - Imports it could not follow (aliases or virtual modules), so its dependencies may be incomplete: `@/services/jarvisBridge` in `audio-bridge.ts`.
+  - Look at `audio-bridge.ts`.
+- `geometries.ts`: Pick 2 of 3: priority 64, readiness 89, 129 lines, status ready. Runtime wave 1. Check `constants.ts` first. Review the flagged boundaries before recording.
+  - Check for time or randomness on this path. Pin those inputs before recording.
+  - No Rust crate is known for `three`: find one, or port it first.
+  - 2 of 3 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why.
+  - Look at `geometries.ts:38`.
+- `state-machine.ts`: Pick 3 of 3: priority 61, readiness 70, 387 lines, status ready. Runtime wave 1. Check `constants.ts` first. Review the flagged boundaries before recording.
+  - Check for time or randomness on this path. Pin those inputs before recording.
+  - Compare arguments after each call as well as the return value.
+  - Imports it could not follow (aliases or virtual modules), so its dependencies may be incomplete: `@/services/jarvisBridge` in `state-machine.ts`.
+  - 1 of 13 exports cannot cross the bridge as declared: `bridge` keeps it in the original and says why.
+  - Look at `state-machine.ts:255`, `state-machine.ts:358`, `state-machine.ts`, `state-machine.ts:109`, `state-machine.ts:110`.
+
+## Order by package
+
+The full import wave includes type-only dependencies. Use the runtime plan under Start here for port order.
+
+### 1. holographic-core (`.`, portable, 1 test file)
+
+| Full import wave | Unit | Status | Lines | Readiness | Bridge | Main risks |
+| ---: | --- | --- | ---: | ---: | --- | --- |
+| 0 | `types.ts` | ready | 85 | 91 | wasm-bindgen | - |
+| 1 | `audio-bridge.ts` | ready | 60 | 100 | wasm-bindgen | Number semantics (9) |
+| 1 | `procedural-textures.ts` | caution | 57 | 100 | wasm-bindgen | - |
+| 1 | `constants.ts` | ready | 192 | 99 | wasm-bindgen | - |
+| 2 | `geometries.ts` | ready | 129 | 89 | wasm-bindgen | Number semantics (14); Clock and random numbers (5) |
+| 2 | `state-machine.ts` | ready | 387 | 70 | wasm-bindgen | Regex features the `regex` crate lacks (10); Dynamic typing (19) |
+| 3 | `holographic-core-scene.tsx` | keep | 564 | 75 | keep | Dynamic typing (1); Number semantics (44) |
+| 4 | `index.ts` | ready | 8 | 100 | wasm-bindgen | - |
+
+## npm dependencies
+
+| Package | Units | Rust | Fit | Note |
+| --- | ---: | --- | --- | --- |
+| `three` | 2 | ? | unknown |  |
+
+## Risk guide
+
+- **Regex features the `regex` crate lacks** (High): Lookaround, backreferences and the `y` flag are not in the `regex` crate. Use `fancy-regex` for those patterns, or rewrite them, and test them on non-ASCII text: `\w`, `\b` and case-insensitive matching differ between engines even where a pattern compiles. JS `/i` without `u` never matches a non-ASCII letter to an ASCII one, Rust `(?i)` does (`ſ` matches `s`, the Kelvin sign `K` matches `k`): write `(?i-u)` or compare with `eq_ignore_ascii_case`.
+- **Dynamic typing** (Medium): Values whose shape is checked at runtime need an explicit Rust enum or `serde_json::Value`.
+- **Number semantics** (Low): JS numbers are f64; bitwise ops truncate to i32; parseInt is lenient. Pick Rust integer types deliberately. Printing differs: `${n}` gives `1e+21`, `1e-7` and `0` for -0 where Rust's `{}` does not, so use `js::number_to_string`. `Math.round` rounds halves up (-2.5 gives -2), Rust's `round` away from zero: use `js::math_round`. `toFixed` rounds exact halves up ((2.5).toFixed(0) is "3"), Rust's `{:.0}` to even.
+- **Clock and random numbers** (Low): Results that depend on the time or on random numbers differ on every run, so a plain recording cannot pin them down. Record with `record --pin-clock` (TS/JS with the napi bridge, Python): `Date.now()`, `new Date()` and `Math.random` (`time.time`, `datetime.now` and `random`) then return fixed values during record, diff and gate, and the port reads the same ones from `src/port/pinned.rs` (`now_ms()`, `random()`, a documented mulberry32). Or pass the time and the seed in as parameters.

@@ -1,0 +1,6 @@
+Vulkan / Intel(R) UHD Graphics 630
+UI Automation edit controls: 2
+ID 202, UI Automation ValuePattern available False
+MSAA name Single line, role 42, value round trip passed
+ID 204, UI Automation ValuePattern available False
+MSAA name Multiline, role 42, value round trip passed

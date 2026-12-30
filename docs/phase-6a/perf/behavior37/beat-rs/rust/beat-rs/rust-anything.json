@@ -1,0 +1,31 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "beat.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "beat-rs",
+  "exports": [
+    {
+      "name": "calculateCardiacBeat",
+      "file": "beat.ts",
+      "line": 1,
+      "params": [
+        {
+          "name": "elapsedTime",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "float_tolerance": 1e-15
+}

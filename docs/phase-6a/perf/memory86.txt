@@ -1,0 +1,7 @@
+installed26-vulkan 346 1803.76 s, longest sample interval 7.041
+private_bytes medians 110.543 112.023 111.465 113.729 113.629 113.648 delta 3.105 peak 118.863
+gpu_shared medians 2443.133 7058.822 11691.562 16334.072 20958.996 25611.064 delta 23167.932 peak 27994.879
+handles medians 386.0 386.0 386.0 386.0 386.0 386.0 delta 0.0 peak 394.0
+gpu_committed medians 95.102 95.668 95.73 95.918 95.918 95.918 delta 0.816 peak 95.926
+gpu_usage medians 95.102 95.668 95.73 95.918 95.918 95.918 delta 0.816 peak 95.926
+private MiB by cycle mod 5 114.105 111.299 111.852 113.312 113.902

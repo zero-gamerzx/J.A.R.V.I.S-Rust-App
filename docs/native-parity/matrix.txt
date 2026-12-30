@@ -1,0 +1,9 @@
+Independent display wait median 253.493 ms
+Independent display wait median 253.131 ms
+Traceback (most recent call last):
+  File "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\pilot\active-display.py", line 53, in <module>
+    sys.exit(run(sys.argv[1:]))
+             ^^^^^^^^^^^^^^^^^
+  File "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\pilot\active-display.py", line 40, in run
+    raise RuntimeError("Display unavailable for timing")
+RuntimeError: Display unavailable for timing

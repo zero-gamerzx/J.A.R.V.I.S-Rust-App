@@ -1,0 +1,6 @@
+Each series uses its own elapsed clock. Five-minute medians in MiB.
+live Rust 3.576 3.671 3.676 3.675 3.682 3.679 window 2 to 6 0.008
+heap allocated 13.397 14.693 14.784 14.846 14.94 15.037 window 2 to 6 0.344
+heap committed 19.887 21.785 21.914 22.043 22.113 22.359 window 2 to 6 0.574
+private_bytes 91.516 98.719 98.848 98.977 99.047 99.293 window 2 to 6 0.574
+gpu_shared 66.5 71.656 71.656 71.656 71.656 71.656 window 2 to 6 0.0

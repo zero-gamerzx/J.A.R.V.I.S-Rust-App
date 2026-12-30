@@ -1,0 +1,8 @@
+dx12 compact mean channel error 6.74 pixels with any channel error >24 6.76 %
+dx12 wide mean channel error 6.66 pixels with any channel error >24 5.47 %
+dx12-wide-no_vsync-paced duration (s) 59.98 intervals within 1.1 periods at 75 Hz (%) 99.4
+dx12-wide-no_vsync-paced redraws/sec, p95 ms, max ms, gaps over 50 ms, input p95 ms 74.97 14.06 16.34 0 13.9
+vulkan compact mean channel error 6.74 pixels with any channel error >24 6.76 %
+vulkan wide mean channel error 6.67 pixels with any channel error >24 5.47 %
+vulkan-wide-no_vsync-paced duration (s) 59.98 intervals within 1.1 periods at 75 Hz (%) 99.33
+vulkan-wide-no_vsync-paced redraws/sec, p95 ms, max ms, gaps over 50 ms, input p95 ms 74.97 14.02 16.06 0 15.02

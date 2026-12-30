@@ -1,0 +1,4 @@
+Recorded 6 cases (0 threw) in E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-5\behavior\rust\bounds-rs\cases.jsonl
+  height: 3 cases, none threw
+  width: 3 cases, none threw
+Coverage: the recorded cases ran 2 of the original's 2 lines (100%)

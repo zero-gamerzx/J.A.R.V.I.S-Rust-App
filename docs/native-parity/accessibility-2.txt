@@ -1,0 +1,5 @@
+UI Automation edit controls: 2
+MSAA name Single line, role 42, value round trip passed
+ID 202 UI Automation ValuePattern Unicode round trip passed
+MSAA name Multiline, role 42, value round trip passed
+ID 204 UI Automation TextPattern multiline Unicode read passed

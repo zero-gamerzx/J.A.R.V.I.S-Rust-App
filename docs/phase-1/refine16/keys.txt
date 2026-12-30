@@ -1,0 +1,10 @@
+dx12 refine16 p95 53.05 max 53.22
+dx12 keys16-1 p95 50.89 max 53.82
+dx12 keys16-2 p95 40.36 max 41.87
+dx12 keys16-3 p95 40.34 max 40.46
+combined p95 41.87, over 50 ms 4/80
+vulkan refine16 p95 15.17 max 15.41
+vulkan keys16-1 p95 14.90 max 15.73
+vulkan keys16-2 p95 14.99 max 15.03
+vulkan keys16-3 p95 39.54 max 40.16
+combined p95 39.17, over 50 ms 0/80

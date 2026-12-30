@@ -1,0 +1,7 @@
+300 submits, 0 writes each, 87-byte count 15 to 15
+300 submits, 1 writes each, 87-byte count 15 to 315
+300 submits, 2 writes each, 87-byte count 315 to 915
+300 submits, 4 writes each, 87-byte count 915 to 2115
+300 recycled uploads, 87-byte count 2115 to 2116
+300 recycled uploads, 87-byte count 2116 to 2116
+300 recycled uploads, 87-byte count 2116 to 2116

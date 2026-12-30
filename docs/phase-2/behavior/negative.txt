@@ -1,0 +1,15 @@
+comparison: exact
+6/9 cases match
+1 distinct difference in 3 cases:
+     3  4a796e0d  visibleAxis: return $ (value)
+              e.g. visibleAxis(-852, 900, 0, 1920) at return $ (value): expected true, got false [from inputs (inputs.jsonl:2)]
+- visibleAxis(-852, 900, 0, 1920): expected {"ok":true}, got {"ok":false}
+  at return $ (value): expected true, got false
+  from inputs (inputs.jsonl:2)
+- visibleAxis(1872, 900, 0, 1920): expected {"ok":true}, got {"ok":false}
+  at return $ (value): expected true, got false
+  from inputs (inputs.jsonl:4)
+- visibleAxis(572, 620, 0, 620): expected {"ok":true}, got {"ok":false}
+  at return $ (value): expected true, got false
+  from inputs (inputs.jsonl:8)
+Inspect saved evidence with rust-anything next "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\.data\phase2-negative\rust\visible-rs"

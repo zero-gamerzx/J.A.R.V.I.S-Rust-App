@@ -1,0 +1,16 @@
+11 distinct states, identical repeated IDLE
+Network pixels above 20 603000
+Particles pixels above 20 6682
+Rings and scanner pixels above 20 1577
+Glow pixels above 20 5792
+Default (900, 670) RGB MAE 5.833
+Minimum (400, 620) RGB MAE 9.362
+Focus (1280, 800) RGB MAE 6.229
+show-weather (1280, 800) RGB MAE 10.058
+show-stock (1280, 800) RGB MAE 3.491
+show-emails (1280, 800) RGB MAE 2.299
+image-gen (1280, 800) RGB MAE 6.258
+wormhole-opened (1280, 800) RGB MAE 13.624
+map-update (1280, 800) RGB MAE 4.348
+image-error (1280, 800) RGB MAE 6.736
+Interrupted pulse samples 29 request span 1.4937941

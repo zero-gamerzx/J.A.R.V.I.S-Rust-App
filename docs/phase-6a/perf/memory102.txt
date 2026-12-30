@@ -1,0 +1,7 @@
+installed28-fast 345 1803.214 s, longest sample interval 7.337
+private_bytes medians 108.969 112.115 112.527 112.514 111.961 111.908 delta 2.939 peak 116.496
+gpu_shared medians 2430.529 7054.639 11722.723 16387.553 21068.879 25729.949 delta 23299.42 peak 28115.043
+handles medians 386.0 386.0 386.0 386.0 386.0 386.0 delta 0.0 peak 393.0
+gpu_committed medians 94.729 95.051 95.055 95.055 95.055 95.055 delta 0.326 peak 95.066
+gpu_usage medians 94.729 95.051 95.055 95.055 95.055 95.055 delta 0.326 peak 95.066
+private MiB by cycle mod 5 112.512 109.898 111.492 112.516 112.387

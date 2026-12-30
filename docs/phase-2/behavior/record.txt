@@ -1,0 +1,3 @@
+Recorded 9 cases (0 threw) in E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-2\behavior\rust\visible-rs\cases.jsonl
+  visibleAxis: 9 cases, none threw
+Coverage: the recorded cases ran 4 of the original's 4 lines (100%)

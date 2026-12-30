@@ -1,0 +1,9 @@
+fixture-0-overlay.png on #050505 RGB mean absolute error 7.7587 -> 1.1562 of 255
+fixture-0-overlay.png on black RGB mean absolute error 8.8890 -> 1.1562 of 255
+fixture-0-overlay.png on white RGB mean absolute error 31.2234 -> 1.1562 of 255
+fixture-1-overlay.png on #050505 RGB mean absolute error 7.7587 -> 1.1562 of 255
+fixture-1-overlay.png on black RGB mean absolute error 8.8890 -> 1.1562 of 255
+fixture-1-overlay.png on white RGB mean absolute error 31.2234 -> 1.1562 of 255
+fixture-2-overlay.png on #050505 RGB mean absolute error 7.7587 -> 1.1562 of 255
+fixture-2-overlay.png on black RGB mean absolute error 8.8890 -> 1.1562 of 255
+fixture-2-overlay.png on white RGB mean absolute error 31.2234 -> 1.1562 of 255

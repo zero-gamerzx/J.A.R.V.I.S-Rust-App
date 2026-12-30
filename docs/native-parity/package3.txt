@@ -1,0 +1,5 @@
+
+Algorithm : SHA256
+Hash      : E64CF28F4A40CEC34392A3EFB2B228F1AEFFF0864C0D1DA4A2876C5A6A8DFF8E
+Path      : E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\target\Jarvis-Windows.zip
+

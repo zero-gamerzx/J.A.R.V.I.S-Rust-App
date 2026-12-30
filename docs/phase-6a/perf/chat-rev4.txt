@@ -1,0 +1,3 @@
+chat-rev4 150 checks 4636 callbacks p95 14.104 worst 40.937 in budget 98.403% over50 0
+peak at 15774.7 ms
+  tick_to_update 5 max 28.345

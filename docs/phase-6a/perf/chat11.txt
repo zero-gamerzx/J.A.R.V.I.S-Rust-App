@@ -1,0 +1,4 @@
+chat11 150 checks 4641 callbacks p95 13.845 worst 22.817 in budget 99.547% over50 0
+peak at 22369.1 ms
+  chat_sample 3 max 0.915
+  terminal_grid 55 max 0.002

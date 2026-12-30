@@ -1,0 +1,8 @@
+pilot4-repeat-1 11 checks 4509 callbacks p95 13.859 worst 67.816 in budget 99.113% over50 2
+peak at 52348.8 ms
+  compositor_wait 1 max 25.987
+  tick_to_update 2 max 60.729
+pilot4-repeat-2 11 checks 4520 callbacks p95 13.787 worst 25.717 in budget 99.867% over50 0
+peak at 61130.4 ms
+pilot4-repeat-3 11 checks 4519 callbacks p95 13.818 worst 24.993 in budget 99.535% over50 0
+peak at 61081.6 ms

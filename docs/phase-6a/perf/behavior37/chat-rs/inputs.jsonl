@@ -1,0 +1,7 @@
+{"fn":"matches","args":["Hello","EL"]}
+{"fn":"matches","args":["hello"," el "]}
+{"fn":"matches","args":["a b"," "]}
+{"fn":"matches","args":["",""]}
+{"fn":"matches","args":["你好 🚀","🚀"]}
+{"fn":"matches","args":["Σίσυφος","ΣΊ"]}
+{"fn":"matches","args":["İ","i"]}

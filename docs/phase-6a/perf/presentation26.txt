@@ -1,0 +1,12 @@
+stats26-1 4489 samples, refresh span 4498 seconds 59.9951536 errors 1
+[((1, 1), 4455), ((2, 1), 23), ((2, 2), 5), ((1, 2), 5)]
+consecutive present IDs 4460 refresh gaps >1 on consecutive IDs 5
+one-refresh lower bound 99.555% max refresh gap 2
+stats26-2 4488 samples, refresh span 4498 seconds 59.9951518 errors 1
+[((1, 1), 4456), ((2, 1), 22), ((2, 2), 4), ((1, 2), 3), ((2, 3), 2)]
+consecutive present IDs 4459 refresh gaps >1 on consecutive IDs 3
+one-refresh lower bound 99.555% max refresh gap 3
+stats26-3 4490 samples, refresh span 4498 seconds 59.995158 errors 1
+[((1, 1), 4450), ((2, 1), 30), ((1, 2), 5), ((2, 2), 4)]
+consecutive present IDs 4455 refresh gaps >1 on consecutive IDs 5
+one-refresh lower bound 99.600% max refresh gap 2

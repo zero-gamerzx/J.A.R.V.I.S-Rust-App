@@ -1,0 +1,4 @@
+300 submits, 0 writes each, 87-byte count 16 to 16
+300 submits, 1 writes each, 87-byte count 16 to 316
+300 submits, 2 writes each, 87-byte count 316 to 916
+300 submits, 4 writes each, 87-byte count 916 to 2116

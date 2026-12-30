@@ -1,0 +1,15 @@
+verify15 dx12 redraws 44991 first/last ms 3009.414 602999.7307 Hz 74.985 p95 13.730 max 58.792 within 99.709% over50 1 identical True
+samples 113 range 7.728 599.85 invalid 0
+verify15 vulkan redraws 2249 first/last ms 3005.9091 32988.6471 Hz 74.976 p95 13.761 max 15.483 within 99.288% over50 0 identical True
+series15-1 dx12 redraws 4499 first/last ms 3001.0211 62996.0769 Hz 74.973 p95 13.653 max 14.789 within 99.978% over50 0 identical True
+samples 11 range 7.004 59.865 invalid 0
+series15-1 vulkan redraws 4498 first/last ms 3006.4 62987.9907 Hz 74.973 p95 13.636 max 14.357 within 100.000% over50 0 identical True
+samples 11 range 7.017 59.853 invalid 0
+series15-2 dx12 redraws 4498 first/last ms 3011.3603 62993.4366 Hz 74.972 p95 13.635 max 14.570 within 100.000% over50 0 identical True
+samples 11 range 6.994 60.301 invalid 0
+series15-2 vulkan redraws 4499 first/last ms 3003.1906 62998.3372 Hz 74.973 p95 13.647 max 14.500 within 100.000% over50 0 identical True
+samples 11 range 7.023 59.933 invalid 0
+series15-3 dx12 redraws 4498 first/last ms 3009.1636 62990.8897 Hz 74.973 p95 13.621 max 14.463 within 100.000% over50 0 identical True
+samples 11 range 7.004 59.824 invalid 0
+series15-3 vulkan redraws 4498 first/last ms 3011.7195 62993.1628 Hz 74.973 p95 13.642 max 14.486 within 100.000% over50 0 identical True
+samples 11 range 6.989 59.835 invalid 0

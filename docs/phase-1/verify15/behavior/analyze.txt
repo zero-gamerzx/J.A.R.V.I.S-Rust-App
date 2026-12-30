@@ -1,0 +1,38 @@
+# Rust migration plan: behavior (TypeScript/JavaScript)
+
+1 package, 1 source file (16 lines), 0 test files, 0 UI files, grouped into 1 unit.
+
+| Ready | Caution | Blocked | Keep in source language |
+| ---: | ---: | ---: | ---: |
+| 1 | 0 | 0 | 0 |
+
+## Start here
+
+Check runtime dependencies and side effects before porting. Priority combines readiness, loops, tests and size. Test counts show direct runtime imports.
+
+| # | Unit | Status | Next step | Lines | Priority | Readiness | Tests | Bridge | Main risks |
+| ---: | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| 1 | `ring.ts` | ready | record | 16 | 52 | 100 | 0 | wasm-bindgen | - |
+
+### `ring.ts`
+
+16 lines in 1 file, full import wave 0, priority 52, readiness 100, bridge **wasm-bindgen**.
+
+- Leaf: imports no other unit.
+- No tests found: write characterization tests against the original code first.
+- Portable code: wasm-bindgen keeps it running in browsers and Node. It needs the wasm32-unknown-unknown target and wasm-bindgen; `bridge --kind napi` runs with what Node already has.
+
+## Why these picks, and what is left to decide
+
+- `ring.ts`: Pick 1 of 1: priority 52, readiness 100, 16 lines, status ready. Runtime wave 0. Record representative inputs and expected outputs before porting.
+
+## Order by package
+
+The full import wave includes type-only dependencies. Use the runtime plan under Start here for port order.
+
+### 1. behavior (`.`, portable, 0 test files)
+
+| Full import wave | Unit | Status | Lines | Readiness | Bridge | Main risks |
+| ---: | --- | --- | ---: | ---: | --- | --- |
+| 0 | `ring.ts` | ready | 16 | 100 | wasm-bindgen | - |
+

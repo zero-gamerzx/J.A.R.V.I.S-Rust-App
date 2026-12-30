@@ -1,0 +1,4 @@
+522 PNG headers, dimensions and checksums verified
+28 matched reference names
+Minimum dashboard 9.362
+Maximum (18.269, 'device')

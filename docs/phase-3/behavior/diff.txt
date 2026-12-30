@@ -1,0 +1,3 @@
+comparison loosened: float tolerance 0.000000000000001
+Note: float tolerance 0.000000000000001 is on (saved by `record --float-tolerance`): 0 cases matched only within it
+9/9 cases match

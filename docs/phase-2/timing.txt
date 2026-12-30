@@ -1,0 +1,6 @@
+1 dx12 samples 10 Hz 74.973 p95 14.155 max 16.091 within 98.777% over50 0 vs previous DX12 pixels MAE 0.0000
+1 vulkan samples 11 Hz 74.975 p95 14.141 max 15.657 within 99.244% over50 0 vs previous DX12 pixels MAE 0.0218
+2 dx12 samples 11 Hz 74.976 p95 14.133 max 16.357 within 99.266% over50 0 vs previous DX12 pixels MAE 0.0000
+2 vulkan samples 11 Hz 74.973 p95 14.156 max 15.744 within 98.777% over50 0 vs previous DX12 pixels MAE 0.0218
+3 dx12 samples 11 Hz 74.977 p95 14.172 max 18.586 within 99.133% over50 0 vs previous DX12 pixels MAE 0.0000
+3 vulkan samples 11 Hz 74.973 p95 13.857 max 14.718 within 99.978% over50 0 vs previous DX12 pixels MAE 0.0218

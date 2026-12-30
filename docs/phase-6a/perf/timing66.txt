@@ -1,0 +1,9 @@
+pilot24-active-1
+11 routes, first 3011.05 ms, callbacks 99.712%, max 24.382 ms
+pass
+pilot24-active-2
+11 routes, first 3008.73 ms, callbacks 99.734%, max 24.225 ms
+pass
+pilot24-active-3
+11 routes, first 3000.46 ms, callbacks 99.779%, max 24.700 ms
+pass

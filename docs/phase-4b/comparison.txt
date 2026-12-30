@@ -1,0 +1,7 @@
+Normal-Chat (1920, 1032) (1920, 1032) 5.061905482881137
+Code-Workspace (1920, 1032) (1920, 1032) 4.882451987779931
+Cowork (1920, 1032) (1920, 1032) 5.167042992301895
+history (1920, 1032) (1920, 1032) 3.029886345284238
+bottom vs history 56726 pixels over 20
+bottom vs restored 0 pixels over 20
+bottom vs source 1211755 pixels over 20

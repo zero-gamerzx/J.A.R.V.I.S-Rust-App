@@ -1,0 +1,51 @@
+Error: Electron fixture view timed out JARVIS
+JARVIS AI
+NEURAL INTERFACE
+CHAT
+MODULES
+DASHBOARD
+TASK MANAGER
+Apps
+NOTES
+TERMINAL
+PHONE
+SETTINGS
+SYSTEM STANDBY
+4:48:16 PM
+NEURAL CORE SETTINGS
+COMPUTE MODE
+LOCAL
+CLOUD
+ADAPTIVE
+
+Adaptive mode dynamically routes simple tasks to Local, and complex tasks to Cloud.
+
+ACTIVE MODEL
+fixture-model
+REASONING
+High
+NETWORK TELEMETRY
+STANDBY
+WSS LATENCY
+--
+PACKET RATE
+--
+ROUTING
+LOCAL
+TX
+RX
+ CORE METRICS
+CPU LOAD
+--
+RAM USAGE
+--
+TEMP
+--
+OS
+--
+FOCUS
+ TRANSCRIPT
+LIVE-LOG
+NO DATA STREAM
+    at retry (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-5\electron.cjs:42:9)
+    at async run (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-5\electron.cjs:51:2)

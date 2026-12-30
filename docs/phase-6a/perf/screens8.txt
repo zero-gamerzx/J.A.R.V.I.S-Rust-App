@@ -1,0 +1,3 @@
+87 pairs 2 changed
+fixture-1-Text-to-Speech.png ((0, 220), (0, 201), (0, 195), (0, 0))
+fixture-2-Text-to-Speech.png ((0, 220), (0, 201), (0, 195), (0, 0))

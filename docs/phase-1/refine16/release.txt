@@ -1,0 +1,15 @@
+   Compiling jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 3.74s
+     Running unittests src\main.rs (target\release\build\jarvis-probe/4a712416cea7cf01\out\jarvis_probe-4a712416cea7cf01.exe)
+
+running 4 tests
+test tests::switching_views_exits_focus ... ok
+test tests::preview_is_local_and_preserves_unicode ... ok
+test tests::map_drag_requires_press_and_zoom_is_bounded ... ok
+test tests::accessible_title_reports_state_without_user_text ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+    Finished `release` profile [optimized] target(s) in 0.90s
+   Compiling jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 11.51s

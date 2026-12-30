@@ -1,0 +1,157 @@
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\Program Files\Rockstar Games\Social Club\SocialClubVulkanLayer.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\Program Files\Rockstar Games\Social Club\SocialClubVulkanLayer.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "E:\Computer Software\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan64.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+INFO | LAYER:      Located json file "C:\Users\utpal\AppData\Local\Medal\HookDLL\MedalHook_Vulkan\medal-vulkan32.json" from registry "HKEY_CURRENT_USER\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+LAYER:             Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers
+INFO | LAYER:      windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_9BC8&SUBSYS_0A4B1028&REV_03\3&11583659&1&10
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 2 - SWD\DRIVERENUM\CUI&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 3 - SWD\DRIVERENUM\IGCC&4&3B1E6CB7&0
+INFO | LAYER:      windows_get_device_registry_files: Opening child device 4 - DISPLAY\HPN3704\4&3B1E6CB7&0&UID198171
+DEBUG | LAYER:     windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+LAYER:             windows_get_device_registry_files: found no registry files
+INFO | LAYER:      Located json file "C:\Program Files\Rockstar Games\Social Club\SocialClubVulkanLayer.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers"
+LAYER:             vkCreateInstance layer callstack setup to:
+LAYER:                <Application>
+LAYER:                  ||
+LAYER:                <Loader>
+LAYER:                  ||
+LAYER:                <Drivers>
+DRIVER | LAYER:    vkCreateDevice layer callstack setup to:
+DRIVER | LAYER:       <Application>
+DRIVER | LAYER:         ||
+DRIVER | LAYER:       <Loader>
+DRIVER | LAYER:         ||
+DRIVER | LAYER:       <Device>
+DRIVER | LAYER:           Using "Intel(R) UHD Graphics 630" with driver: "C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_20970ee91226056f\.\igvk64.dll"

@@ -1,0 +1,35 @@
+soak 345 cycles 1800.06 seconds
+  cycle-resize 1380
+  cycle-overlay 69
+  cycle-restore 345
+  rapid 621
+  burst 69
+  private_bytes first 92.941 last 116.418 change +23.477 first/last 25 medians 95.418 116.289
+  per 5 minute medians [97.54, 102.26, 105.8, 109.65, 113.61, 116.06]
+  gpu_shared first 64.180 last 66.215 change +2.035 first/last 25 medians 65.449 66.215
+  handles first 410.000 last 403.000 change -7.000 first/last 25 medians 407.000 403.000
+mixed-alloc 23 cycles 121.854 seconds
+  cycle-resize 92
+  cycle-overlay 5
+  cycle-restore 23
+  rapid 45
+  burst 5
+  private_bytes first 89.285 last 89.098 change -0.188 first/last 5 medians 85.516 88.816
+  per 5 minute medians [87.36]
+  gpu_shared first 64.043 last 65.465 change +1.422 first/last 5 medians 64.043 65.438
+  handles first 411.000 last 406.000 change -5.000 first/last 5 medians 411.000 408.000
+  Rust live bytes in MiB, median first and last 10 samples after startup 3.539 3.534
+final-soak 346 cycles 1805.095 seconds
+  cycle-resize 1384
+  cycle-overlay 70
+  cycle-restore 346
+  rapid 630
+  burst 70
+  private_bytes first 85.941 last 113.125 change +27.184 first/last 25 medians 87.254 112.207
+  per 5 minute medians [90.58, 95.15, 98.94, 102.92, 106.98, 110.96]
+  gpu_shared first 63.770 last 65.988 change +2.219 first/last 25 medians 63.879 65.988
+  handles first 411.000 last 404.000 change -7.000 first/last 25 medians 408.000 404.000
+  Rust live bytes in MiB, median first and last 10 samples after startup 3.537 3.583
+DWM 15550 polls, 4929 distinct desktop vblank timestamps
+Reported cadence 74.973 Hz
+Window presentation data usable: False

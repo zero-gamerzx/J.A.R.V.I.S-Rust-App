@@ -1,0 +1,7 @@
+{"fn":"matches","args":["Hello","EL"],"ok":true,"post":true,"from":{"source":"inputs","line":1,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["hello"," el "],"ok":false,"post":true,"from":{"source":"inputs","line":2,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["a b"," "],"ok":false,"post":true,"from":{"source":"inputs","line":3,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["",""],"ok":false,"post":true,"from":{"source":"inputs","line":4,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["你好 🚀","🚀"],"ok":true,"post":true,"from":{"source":"inputs","line":5,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["Σίσυφος","ΣΊ"],"ok":true,"post":true,"from":{"source":"inputs","line":6,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["İ","i"],"ok":true,"post":true,"from":{"source":"inputs","line":7,"file":"inputs.jsonl"}}

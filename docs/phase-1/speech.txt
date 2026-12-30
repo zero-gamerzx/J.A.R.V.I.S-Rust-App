@@ -1,0 +1,3 @@
+Installed voices 2
+Synthetic speech bytes 93234
+Installed recognizers 1

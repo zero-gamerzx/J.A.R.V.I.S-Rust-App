@@ -1,0 +1,5 @@
+mouse CursorEntered Ignored
+mouse CursorMoved { position: Point { x: 79.0, y: 68.0 } } Ignored
+mouse CursorLeft Ignored
+mouse ButtonPressed(Left) Ignored
+mouse ButtonReleased(Left) Ignored

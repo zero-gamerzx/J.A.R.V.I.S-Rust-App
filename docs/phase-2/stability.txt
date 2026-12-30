@@ -1,0 +1,6 @@
+402 cycles in 1801.188 s Counter({'cycle-resize': 1608, 'cycle-tab': 402, 'cycle-home': 402, 'cycle-restore': 402, 'cycle-overlay': 81, 'cycle-back': 81})
+metric (MiB or count), first, last, delta, first25 median, last25 median, max
+private_bytes 80.789 92.078 11.289 82.629 91.805 92.078
+handles 394.0 387.0 -7.0 393.0 387.0 394.0
+gpu_shared 59.773 61.434 1.66 60.566 61.434 61.434
+gpu_dedicated 0.0 0.0 0.0 0.0 0.0 0.0

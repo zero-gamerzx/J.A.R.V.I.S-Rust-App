@@ -1,0 +1,11 @@
+6731 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 112 chars | 
+12013 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous true | 
+17308 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Translator | English to Spanish | 58 chars | 
+22590 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 1 | editing false | 
+27874 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 112 chars | 
+33140 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous true | 
+38422 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Translator | English to Spanish | 58 chars | 
+43704 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Digital Documentation | 4 results | section 1 | editing false | 
+49013 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Text-to-Speech | 112 chars | 
+54295 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Speech-to-Text | continuous true | 
+59577 JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 | Translator | English to Spanish | 58 chars | 

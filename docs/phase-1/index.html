@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J.A.R.V.I.S. · Phase 1 visual review</title>
+<style>
+*{box-sizing:border-box}body{background:#080e12;color:#dae8e8;font:15px/1.5 "Segoe UI",sans-serif;margin:3vw}h1{margin:0;font-size:clamp(22px,3vw,40px)}small,a{color:#43ddb0}p{color:#a6babc}section{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin:18px 0}select{color:inherit;background:#132229;padding:8px;border:1px solid #34494c;border-radius:6px}input{accent-color:#38d6a5}main{position:relative;width:100%;max-width:1920px;background:#000}img{display:block;width:100%}#front{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut,50%))}#line{position:absolute;left:var(--cut,50%);top:0;bottom:0;border-left:1px solid #47ffc3}main.side{display:flex;gap:1%}.side img{width:49.5%}.side #front{position:static;clip-path:none}.side #line{display:none}
+</style>
+<small>J.A.R.V.I.S. &nbsp; / &nbsp; PHASE 01</small>
+<h1>Electron and Rust visual review</h1>
+<p>Reference on the left, native prototype on the right. The scenes have independent clocks and particle seeds. Compare layout, color and density.</p>
+<section>
+<select id="size" aria-label="Window"><option value="wide">1920 × 1032</option><option value="compact">900 × 670</option></select>
+<select id="gpu" aria-label="Backend"><option value="dx12">DirectX 12</option><option value="vulkan">Vulkan</option></select>
+<select id="pass" aria-label="Rust version"><option value="-no_vsync-paced" data-folder="aligned/">Aligned</option><option value="-no_vsync-paced" data-folder="pass3/">Pass 3</option><option value="-no_vsync-paced">Refined</option><option value="">Original</option></select>
+<label>Split <input id="split" type="range" value="50"></label>
+<label><input type="checkbox" id="side"> Side by side</label>
+<a id="original">Electron PNG</a><a id="native">Rust PNG</a>
+</section>
+<main><img id="back" alt="Electron"><img id="front" alt="Rust"><div id="line"></div></main>
+<section>Other probes <a href="caret-live.png">Live caret test</a><a href="dx12-type.png">Text input</a><a href="dx12-terminal.png">Terminal grid</a><a href="dx12-map.png">Map gestures</a><a href="dx12-overlay.png">Overlay</a></section>
+<script>
+const get=id=>document.getElementById(id),stage=document.querySelector('main')
+function update(){
+ const size=get('size').value
+ get('original').href=get('back').src='../phase-0/reference/'+(size==='wide'?'dashboard':'default')+'.png'
+ get('native').href=get('front').src=(get('pass').selectedOptions[0].dataset.folder||'')+get('gpu').value+'-'+size+get('pass').value+'.png'
+ stage.classList.toggle('side',get('side').checked)
+ get('split').disabled=get('side').checked
+}
+get('split').oninput=e=>stage.style.setProperty('--cut',e.target.value+'%')
+for(const id of ['size','gpu','side','pass'])get(id).onchange=update
+update()
+</script></html>
+

@@ -1,0 +1,2 @@
+vk76-cadence seconds 59.98 changed frames 3518 accumulated>1 915
+ms p95 26.820 worst 320.285 within budget 73.984%

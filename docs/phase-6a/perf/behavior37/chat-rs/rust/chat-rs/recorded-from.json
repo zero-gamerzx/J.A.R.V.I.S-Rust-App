@@ -1,0 +1,65 @@
+{
+  "unit": "chat.ts",
+  "files": 1,
+  "fingerprint": "eab71d83683c8811",
+  "file_sha256": {
+    "chat.ts": "07b87222b804d72498bb65cfddb27b81fddbb1a4ec20c54d5aeacfd4c64ded43"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": "C.UTF-8",
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 238,
+  "cases_hash": "1d6f3e6c7482a044",
+  "coverage": {
+    "lines": 1,
+    "reached": 1,
+    "files": [
+      {
+        "file": "chat.ts",
+        "lines": 1,
+        "reached": 1,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 238,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "chat.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "E:\\Projects\\J.A.R.V.I.S\\J.A.R.V.I.S-Electron-App\\docs\\phase-6a\\perf/behavior37/chat-rs/rust/chat-rs",
+      "--inputs",
+      "inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

@@ -1,0 +1,8 @@
+release15-type 30 of 30 missing []
+ms p50 13.741 p95 38.905 worst 47.138
+release15-scroll 30 of 30 missing []
+ms p50 13.489 p95 26.880 worst 31.654
+release15-drag 30 of 30 missing []
+ms p50 13.799 p95 39.817 worst 49.535
+release15-switch 30 of 30 missing []
+ms p50 22.376 p95 39.834 worst 44.361

@@ -1,0 +1,21 @@
+UI Automation descendants 0
+JARVIS Rust GPU probe
+
+Count             : 20
+Average           : 16.735675
+Sum               : 
+Maximum           : 39.6303
+Minimum           : 
+StandardDeviation : 
+Property          : ms
+
+UI Automation descendants 0
+JARVIS Rust GPU probe
+Count             : 20
+Average           : 13.520835
+Sum               : 
+Maximum           : 14.3073
+Minimum           : 
+StandardDeviation : 
+Property          : ms
+

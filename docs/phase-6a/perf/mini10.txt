@@ -1,0 +1,4 @@
+87 pairs 3 changed
+fixture-0-overlay.png ((0, 154), (0, 154), (0, 161), (0, 26))
+fixture-1-overlay.png ((0, 154), (0, 154), (0, 161), (0, 26))
+fixture-2-overlay.png ((0, 154), (0, 154), (0, 161), (0, 26))

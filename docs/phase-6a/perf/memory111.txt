@@ -1,0 +1,7 @@
+installed31-sync 342 1803.492 s, longest sample interval 8.77
+private_bytes medians 107.719 109.359 109.416 109.469 109.559 109.453 delta 1.734 peak 113.824
+gpu_shared medians 2375.98 6912.34 11587.91 16249.328 20896.543 25520.734 delta 23144.754 peak 27878.57
+handles medians 393.0 393.0 393.0 393.0 393.0 393.0 delta 0.0 peak 401.0
+gpu_committed medians 94.973 95.41 95.41 95.41 95.41 95.41 delta 0.438 peak 95.418
+gpu_usage medians 94.973 95.41 95.41 95.41 95.41 95.41 delta 0.438 peak 95.418
+private MiB by cycle mod 5 109.672 109.215 109.371 109.422 109.311

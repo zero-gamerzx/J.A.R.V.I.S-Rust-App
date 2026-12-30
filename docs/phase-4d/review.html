@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J.A.R.V.I.S. · Module review</title>
+<style>
+body{margin:2.5vw;background:#071216;color:#eefdfb;font:16px/1.5 "Segoe UI",sans-serif}
+header,nav,footer{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:1em 0}
+h1{font-weight:550;font-size:24px;margin:0 auto 0 0}
+a,label{color:#85f5d3}
+select{font:inherit;color:inherit;background:#112929;border:1px solid #4f8987;padding:8px;border-radius:7px}
+input{accent-color:#35d7ac}
+:focus-visible{outline:3px solid #98ffe6;outline-offset:4px}
+main{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+img{display:block;width:100%;height:auto}
+main:not(.pair){grid-template-columns:1fr;isolation:isolate}
+main:not(.pair) img{grid-area:1/1}
+.diff img:last-child{mix-blend-mode:difference}
+.overlay img:last-child{opacity:var(--mix,.5)}
+@media(max-width:800px){main.pair{grid-template-columns:1fr}}
+</style>
+<header><h1>J.A.R.V.I.S. · Phase 4D</h1><a id="original">Electron reference</a><a id="native">Native capture</a><a id="compact">Minimum size</a></header>
+<nav><label>Module <select id="screen"></select></label>
+<label>Comparison <select id="mode"><option value="pair">Side by side</option><option value="overlay">Overlay</option><option value="diff">RGB difference</option></select></label>
+<label id="level" hidden>Native opacity <input type="range" value="50" aria-label="Native opacity"></label></nav>
+<main class="pair"><img alt="Electron"><img alt="Native Rust"></main>
+<footer>Electron appears first. In the difference view, identical pixels appear black. <a href="review/notes.png">View scratchpad</a></footer>
+<script>
+const find=id=>document.getElementById(id), stage=document.querySelector('main');
+const picker=find('screen'), mode=find('mode'), opacity=document.querySelector('input');
+for(const key of ['Text-to-Speech','Speech-to-Text','Translator','Digital-Documentation']){
+ picker.add(new Option(key.replaceAll('-',' '),key))
+}
+function show(){
+ const filename=picker.value+'.png';
+ stage.children[0].src=find('original').href='../phase-0/reference/'+filename;
+ stage.children[1].src=find('native').href='review/'+filename;
+ find('compact').href='review/min-'+filename;
+}
+picker.onchange=show;
+mode.onchange=()=>{stage.className=mode.value;find('level').hidden=mode.value!=='overlay'};
+opacity.oninput=()=>stage.style.setProperty('--mix',opacity.value/100);
+show()
+</script></html>

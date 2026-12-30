@@ -1,0 +1,21 @@
+UI Automation descendants 0
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+
+Count             : 20
+Average           : 38.577895
+Sum               : 
+Maximum           : 53.8188
+Minimum           : 
+StandardDeviation : 
+Property          : ms
+
+UI Automation descendants 0
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+Count             : 20
+Average           : 14.18897
+Sum               : 
+Maximum           : 15.7302
+Minimum           : 
+StandardDeviation : 
+Property          : ms
+

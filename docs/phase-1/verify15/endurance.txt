@@ -1,0 +1,8 @@
+Dx12 / Intel(R) UHD Graphics 630
+
+Backend : dx12
+Samples : 44991
+Hz      : 74.9845434963834
+P95     : 13.7304000000004
+Max     : 58.7918000000063
+

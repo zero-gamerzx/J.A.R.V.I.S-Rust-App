@@ -1,0 +1,18 @@
+pilot17-repeat-1 10 checks 4511 callbacks p95 13.681 worst 24.717 in budget 99.712% over50 0
+peak at 55651.8 ms
+  chat_sample 1 max 0.655
+  route 10 max 0.034
+  terminal_burst 2 max 0.098
+  terminal_grid 2 max 0.088
+pilot17-repeat-2 11 checks 4514 callbacks p95 13.692 worst 25.210 in budget 99.734% over50 0
+peak at 60999.5 ms
+  chat_sample 1 max 0.664
+  route 11 max 0.009
+  terminal_burst 2 max 0.097
+  terminal_grid 2 max 0.077
+pilot17-repeat-3 11 checks 4515 callbacks p95 13.682 worst 24.725 in budget 99.778% over50 0
+peak at 50130.1 ms
+  chat_sample 1 max 0.602
+  route 11 max 0.016
+  terminal_burst 2 max 0.101
+  terminal_grid 2 max 0.080

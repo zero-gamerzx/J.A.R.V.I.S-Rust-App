@@ -1,0 +1,18 @@
+dual13-1 11 checks 4517 callbacks p95 13.788 worst 17.015 in budget 99.889% over50 0
+peak at 61141.8 ms
+  chat_sample 1 max 0.587
+  route 11 max 0.001
+  terminal_burst 2 max 0.097
+  terminal_grid 2 max 0.073
+dual13-2 11 checks 4517 callbacks p95 13.792 worst 25.770 in budget 99.867% over50 0
+peak at 61103.1 ms
+  chat_sample 1 max 0.576
+  route 11 max 0.002
+  terminal_burst 2 max 0.092
+  terminal_grid 2 max 0.069
+dual13-3 11 checks 4515 callbacks p95 13.807 worst 16.798 in budget 99.934% over50 0
+peak at 6935.1 ms
+  chat_sample 1 max 0.604
+  route 11 max 0.001
+  terminal_burst 2 max 0.113
+  terminal_grid 2 max 0.070

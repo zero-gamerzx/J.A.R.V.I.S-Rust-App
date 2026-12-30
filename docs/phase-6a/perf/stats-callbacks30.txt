@@ -1,0 +1,19 @@
+stats30-1 11 checks 4518 callbacks p95 13.617 worst 26.136 in budget 99.756% over50 0
+peak at 50146.4 ms
+  chat_sample 1 max 0.641
+  route 11 max 0.022
+  terminal_burst 2 max 0.095
+  terminal_grid 2 max 0.093
+stats30-2 11 checks 4517 callbacks p95 13.499 worst 37.653 in budget 99.801% over50 0
+peak at 49937.1 ms
+  chat_sample 1 max 0.730
+  route 11 max 0.008
+  terminal_burst 2 max 0.141
+  terminal_grid 2 max 0.097
+  tick_to_update 1 max 21.293
+stats30-3 11 checks 4515 callbacks p95 13.484 worst 25.753 in budget 99.734% over50 0
+peak at 61110.1 ms
+  chat_sample 1 max 0.910
+  route 11 max 0.011
+  terminal_burst 2 max 0.113
+  terminal_grid 2 max 0.078

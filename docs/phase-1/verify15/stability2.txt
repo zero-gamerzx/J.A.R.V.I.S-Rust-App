@@ -1,0 +1,222 @@
+
+action            : overlay
+width             : 420
+height            : 350
+dpi               : 96
+state_observed_ms : 45
+
+action            : resize
+width             : 900
+height            : 670
+dpi               : 96
+state_observed_ms : 26
+
+action            : resize
+width             : 1023
+height            : 720
+dpi               : 96
+state_observed_ms : 37
+
+action            : resize
+width             : 1024
+height            : 720
+dpi               : 96
+state_observed_ms : 30
+
+action            : resize
+width             : 1440
+height            : 900
+dpi               : 96
+state_observed_ms : 28
+
+action            : resize
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 29
+
+action            : minimize
+width             : 160
+height            : 28
+dpi               : 96
+state_observed_ms : 28
+
+action            : restore
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 47
+
+cycle=1 elapsed_s=6.6796284 private_bytes=116342784 handles=400
+action            : resize
+width             : 900
+height            : 670
+dpi               : 96
+state_observed_ms : 32
+
+action            : resize
+width             : 1023
+height            : 720
+dpi               : 96
+state_observed_ms : 45
+
+action            : resize
+width             : 1024
+height            : 720
+dpi               : 96
+state_observed_ms : 30
+
+action            : resize
+width             : 1440
+height            : 900
+dpi               : 96
+state_observed_ms : 29
+
+action            : resize
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 29
+
+action            : minimize
+width             : 160
+height            : 28
+dpi               : 96
+state_observed_ms : 30
+
+action            : restore
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 30
+
+cycle=2 elapsed_s=11.3946146 private_bytes=116518912 handles=400
+action            : resize
+width             : 900
+height            : 670
+dpi               : 96
+state_observed_ms : 65
+
+action            : resize
+width             : 1023
+height            : 720
+dpi               : 96
+state_observed_ms : 40
+
+action            : resize
+width             : 1024
+height            : 720
+dpi               : 96
+state_observed_ms : 28
+
+action            : resize
+width             : 1440
+height            : 900
+dpi               : 96
+state_observed_ms : 30
+
+action            : resize
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 35
+
+action            : minimize
+width             : 160
+height            : 28
+dpi               : 96
+state_observed_ms : 31
+
+action            : restore
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 31
+
+cycle=3 elapsed_s=16.0899353 private_bytes=116543488 handles=400
+action            : resize
+width             : 900
+height            : 670
+dpi               : 96
+state_observed_ms : 33
+
+action            : resize
+width             : 1023
+height            : 720
+dpi               : 96
+state_observed_ms : 30
+
+action            : resize
+width             : 1024
+height            : 720
+dpi               : 96
+state_observed_ms : 30
+
+action            : resize
+width             : 1440
+height            : 900
+dpi               : 96
+state_observed_ms : 31
+
+action            : resize
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 31
+
+action            : minimize
+width             : 160
+height            : 28
+dpi               : 96
+state_observed_ms : 31
+
+action            : restore
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 46
+
+cycle=4 elapsed_s=20.7518021 private_bytes=116543488 handles=400
+action            : resize
+width             : 900
+height            : 670
+dpi               : 96
+state_observed_ms : 38
+
+action            : resize
+width             : 1023
+height            : 720
+dpi               : 96
+state_observed_ms : 38
+
+action            : resize
+width             : 1024
+height            : 720
+dpi               : 96
+state_observed_ms : 27
+
+action            : resize
+width             : 1440
+height            : 900
+dpi               : 96
+state_observed_ms : 36
+
+action            : resize
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 37
+
+action            : minimize
+width             : 160
+height            : 28
+dpi               : 96
+state_observed_ms : 32
+
+action            : restore
+width             : 1280
+height            : 800
+dpi               : 96
+state_observed_ms : 32
+
+cycle=5 elapsed_s=25.432924 private_bytes=116543488 handles=400

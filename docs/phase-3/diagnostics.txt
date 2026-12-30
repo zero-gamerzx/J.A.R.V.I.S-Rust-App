@@ -1,0 +1,7 @@
+DX12 retest 4497 intervals, p95 13.860, worst 18.075, within 99.956%
+Window observations 3-63s after launch 1778 at unexpected size or minimized 0 max polling gap ms 398
+window-dx12 events 55 detail toggles 2
+vulkan-retest events 55 detail toggles 2
+Diagnostic cycles 25 seconds 122.82 Rust allocator samples 58
+live Rust bytes first and last 12 sample medians 2319381.5 2346035.0 max 2360154
+private MiB first and last 5 sample medians 78.793 82.785 max 82.789

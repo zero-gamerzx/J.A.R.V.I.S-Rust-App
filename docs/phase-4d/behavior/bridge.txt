@@ -1,0 +1,12 @@
+Created E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-4d\behavior\rust\modules-rs (napi-rs) for matchesDoc, chars, words
+  Cargo.toml
+  src/lib.rs
+  src/port.rs
+  index.cjs
+  .gitignore
+  README.md
+  rust-anything.json
+  build.rs
+  src/wire.rs
+- Port each function in src/port.rs, then: rust-anything record "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-4d\behavior\rust\modules-rs" && rust-anything build "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-4d\behavior\rust\modules-rs" && rust-anything diff "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-4d\behavior\rust\modules-rs"
+- Kind: napi, to port and measure in Node (record, diff, bench and gate run it there). The plan ships this unit as wasm-bindgen, which runs in browsers too: once gate passes, bridge it again with `--kind wasm --name modules-rs-wasm`, copy src/port.rs into that crate and run `refresh`; one port.rs serves both

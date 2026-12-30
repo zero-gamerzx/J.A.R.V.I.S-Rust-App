@@ -1,0 +1,9 @@
+pilot28-clock-1
+11 routes, first 3000.23 ms, callbacks 99.911%, max 21.911 ms
+pass
+pilot28-clock-2
+11 routes, first 3002.33 ms, callbacks 99.756%, max 17.527 ms
+pass
+pilot28-clock-3
+12 routes, first 3001.96 ms, callbacks 99.889%, max 16.382 ms
+pass

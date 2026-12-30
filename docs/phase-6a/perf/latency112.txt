@@ -1,0 +1,8 @@
+r112-type 30 of 30 missing []
+ms p50 35.489 p95 38.556 worst 40.263
+r112-scroll 30 of 30 missing []
+ms p50 36.009 p95 38.453 worst 61.401
+r112-drag 30 of 30 missing []
+ms p50 34.980 p95 37.871 worst 38.083
+r112-switch 30 of 30 missing []
+ms p50 35.154 p95 37.429 worst 38.114

@@ -1,0 +1,4 @@
+settings-appearance complete
+small complete
+chart-b complete
+scrolled complete

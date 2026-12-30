@@ -1,0 +1,8 @@
+r78-type 30 of 30 missing []
+ms p50 13.578 p95 38.831 worst 49.792
+r78-scroll 30 of 30 missing []
+ms p50 13.467 p95 27.006 worst 27.078
+r78-drag 30 of 30 missing []
+ms p50 13.559 p95 40.013 worst 61.261
+r78-switch 30 of 30 missing []
+ms p50 13.877 p95 37.752 worst 38.434

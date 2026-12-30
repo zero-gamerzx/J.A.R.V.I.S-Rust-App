@@ -1,0 +1,5 @@
+chat10 150 checks 4604 callbacks p95 14.125 worst 22.134 in budget 98.501% over50 0
+peak at 22508.8 ms
+  chat_sample 3 max 0.685
+  shader_prepare 1 max 6.045
+  terminal_grid 58 max 0.004

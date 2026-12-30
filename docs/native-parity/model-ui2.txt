@@ -1,0 +1,15 @@
+Verified DASHBOARD after 0 s
+Verified Normal Chat after 0 s
+Verified draft 2 after 0 s
+Verified 2 results after 140 s
+Verified draft 0 after 0 s
+Verified Text-to-Speech after 0 s
+Verified English to Spanish after 0 s
+Verified English to Spanish | 0 chars after 0 s
+Verified English to Spanish | 2 chars after 0 s
+Exception: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\model-check.ps1:20
+Line |
+  20 |   throw "Expected $expected in $actual"
+     |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Expected Translation ready in JARVIS Desktop | MODULES | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0 |
+     | Translator | English to Spanish | 2 chars | Output 0 chars | Response too long. Try a shorter request.

@@ -1,0 +1,7 @@
+Independent display wait median 13.285 ms
+Exception: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\pilot\display.ps1:91
+Line |
+  91 |  … it(($Seconds+10)*1000) -or $monitor.ExitCode){throw 'monitor failed'}
+     |                                                  ~~~~~~~~~~~~~~~~~~~~~~
+     | monitor failed
+Independent display wait median 13.317 ms

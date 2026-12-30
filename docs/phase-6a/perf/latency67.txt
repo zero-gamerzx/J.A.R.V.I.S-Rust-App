@@ -1,0 +1,8 @@
+r66-type 30 of 30 missing []
+ms p50 14.284 p95 40.867 worst 50.069
+r67-scroll 30 of 30 missing []
+ms p50 13.463 p95 26.928 worst 27.069
+r66-drag 30 of 30 missing []
+ms p50 13.695 p95 40.309 worst 49.230
+r66-switch 30 of 30 missing []
+ms p50 13.791 p95 27.140 worst 32.521

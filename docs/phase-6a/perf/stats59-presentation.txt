@@ -1,0 +1,12 @@
+stats59-1
+11 routes, first 3009.52 ms, callbacks 99.712%, max 53.330 ms
+DXGI lower bound 99.466%, max 6 refreshes
+callback budget or long gap, long presentation
+stats59-2
+11 routes, first 3000.20 ms, callbacks 99.779%, max 21.165 ms
+DXGI lower bound 99.600%, max 3 refreshes
+pass
+stats59-3
+11 routes, first 3006.19 ms, callbacks 99.734%, max 23.681 ms
+DXGI lower bound 99.555%, max 3 refreshes
+pass

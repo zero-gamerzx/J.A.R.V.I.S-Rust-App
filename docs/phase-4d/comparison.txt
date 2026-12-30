@@ -1,0 +1,12 @@
+Text-to-Speech visual 10.222
+Text-to-Speech final 12.464
+Text-to-Speech review 8.409
+Speech-to-Text visual 9.328
+Speech-to-Text final 10.988
+Speech-to-Text review 6.809
+Translator visual 10.974
+Translator final 13.464
+Translator review 9.547
+Digital-Documentation visual 11.155
+Digital-Documentation final 13.219
+Digital-Documentation review 9.852

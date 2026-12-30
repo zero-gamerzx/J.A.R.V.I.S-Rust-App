@@ -1,0 +1,30 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "ring.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "ring-rs",
+  "exports": [
+    {
+      "name": "calculateRingSpeed",
+      "file": "ring.ts",
+      "line": 2,
+      "params": [
+        {
+          "name": "w",
+          "ts_type": "{ IDLE: number; LISTENING: number; THINKING: number; SPEAKING: number; WEB_SEARCH: number; DEEP_RESEARCH: number; CODING: number; VISION_SCAN: number; MEMORY_SYNC: number; EXECUTING_TOOL: number; ALERT: number }",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

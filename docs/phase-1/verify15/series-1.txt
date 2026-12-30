@@ -1,0 +1,15 @@
+Dx12 / Intel(R) UHD Graphics 630
+
+Backend : dx12
+Samples : 4499
+Hz      : 74.9728446789777
+P95     : 13.6526999999987
+Max     : 14.7887999999984
+
+Vulkan / Intel(R) UHD Graphics 630
+Backend : vulkan
+Samples : 4498
+Hz      : 74.9730033418404
+P95     : 13.6356000000014
+Max     : 14.3569999999963
+

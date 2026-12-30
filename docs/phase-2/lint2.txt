@@ -1,0 +1,8 @@
+    Checking windows-sys v0.61.2
+    Checking softbuffer v0.4.8
+    Checking iced_tiny_skia v0.14.1
+    Checking iced_renderer v0.14.0
+    Checking iced_widget v0.14.2
+    Checking iced v0.14.0
+    Checking jarvis-probe v0.1.0 (E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust)
+    Finished `release` profile [optimized] target(s) in 16.28s

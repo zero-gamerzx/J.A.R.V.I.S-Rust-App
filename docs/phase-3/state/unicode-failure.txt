@@ -1,0 +1,28 @@
+comparison: exact
+progress: passing 152, known-failing 0, failing 0 of 152 cases
+note: 5 `unsafe` uses kept with `// SAFETY:`. Anneal (alpha, https://github.com/google/anneal) can prove such code free of undefined behavior against a spec, but it is not installed: on x86-64 Linux, `cargo install --locked cargo-anneal` and `cargo anneal setup`, then add anneal/request.json with its spec and proof, and gate runs it
+pass  fmt         formatted
+pass  clippy      no warnings
+pass  cargo test  passed
+pass  unsafe      5 unsafe uses, each with a `// SAFETY:` comment
+pass  lockfile    Cargo.lock matches Cargo.toml
+pass  ported      nothing in port.rs is `unimplemented!`, `todo!` or only a `panic!`
+pass  size        75 lines of Rust in 2 files for 106 lines of TypeScript/JavaScript in 1 file the recorded cases ran (V8 coverage of `record`) (0.7x)
+pass  literals    no recorded values written into the port
+FAIL  runtime     the port must compute its results itself, not run or read the original or the recording:
+                  src/port.rs:3 includes `classify.rs`, which holds 30 recorded values
+                  fix: compute the results in Rust: a port that starts the original, loads its code or reads the recording only repeats what it was shown
+pass  spawns      the port starts no other program
+pass  tests       0 tests, 0 assertions; saved as the baseline once gate passes
+pass  error cases the original fails on purpose nowhere
+pass  panics      no unwrap, expect or panic where the original returns an error
+pass  build       built rust\state-rs\state_rs.node
+pass  recording   152 cases recorded, unchanged since `record` wrote it, from an original that has not changed; record generated 152 and dropped 0
+pass  coverage    the recorded cases ran 114 of the original's 114 lines (100%)
+pass  api         exports stateName, toolName
+pass  behavior    152/152 recorded cases match
+FAIL  held-out    1 of 196 inputs the recording does not hold differ from the original; shortest: toolName("ésearch"): expected {"ok":"WEB_SEARCH"}, got {"ok":"EXECUTING_TOOL"}
+                  0 of 96 fresh and 1 of 100 perturbed inputs differ (seed 846615663, 1.6s)
+                  fix: make the port compute what the original computes: it matches the recorded cases and not these inputs, which are drawn again on every gate. Replay this draw with `rust-anything gate "rust\state-rs" --held-out-seed 846615663 --held-out-cases 50`; `rust-anything fuzz "rust\state-rs" --seed 846615663 --cases 50 --keep` adds the fresh failures to the recording
+Gate failed.
+Inspect saved evidence with rust-anything next "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-3\state\rust\state-rs"

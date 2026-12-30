@@ -1,0 +1,16 @@
+wide 100 (1920, 1032) resampled vs Rust 100% MAE 0.0
+wide 125 (2400, 1290) resampled vs Rust 100% MAE 1.71
+wide 150 (2880, 1548) resampled vs Rust 100% MAE 1.671
+wide 200 (3840, 2064) resampled vs Rust 100% MAE 1.515
+compact 100 (900, 670) resampled vs Rust 100% MAE 0.0
+compact 125 (1125, 838) resampled vs Rust 100% MAE 1.973
+compact 150 (1350, 1005) resampled vs Rust 100% MAE 1.871
+compact 200 (1800, 1340) resampled vs Rust 100% MAE 1.723
+minimum 100 (400, 620) resampled vs Rust 100% MAE 0.0
+minimum 125 (500, 775) resampled vs Rust 100% MAE 2.131
+minimum 150 (600, 930) resampled vs Rust 100% MAE 1.968
+minimum 200 (800, 1240) resampled vs Rust 100% MAE 1.788
+overlay 100 (368, 64) resampled vs Rust 100% MAE 0.0
+overlay 125 (460, 80) resampled vs Rust 100% MAE 0.873
+overlay 150 (552, 96) resampled vs Rust 100% MAE 0.631
+overlay 200 (736, 128) resampled vs Rust 100% MAE 0.405

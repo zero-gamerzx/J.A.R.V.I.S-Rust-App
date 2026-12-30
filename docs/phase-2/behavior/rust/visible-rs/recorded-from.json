@@ -1,0 +1,67 @@
+{
+  "unit": "visible.ts",
+  "files": 1,
+  "fingerprint": "81d90ccd99f2b57e",
+  "file_sha256": {
+    "visible.ts": "f97c7e67e07a4b2881f6dc21e03c5e31cba50e6a64a3c9ab06fbe179e57051b4"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": "C.UTF-8",
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 9,
+  "cases_hash": "e50ee3638fe3ca40",
+  "coverage": {
+    "lines": 4,
+    "reached": 4,
+    "files": [
+      {
+        "file": "visible.ts",
+        "lines": 4,
+        "reached": 4,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 9,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "visible.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/visible-rs",
+      "--count",
+      "0",
+      "--inputs",
+      "inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

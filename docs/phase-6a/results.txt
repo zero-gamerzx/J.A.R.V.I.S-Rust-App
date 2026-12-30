@@ -1,0 +1,18 @@
+pilot3-bench
+dx12 11 routes 4508 callbacks 88.531 ms worst 99.712 % within budget 1 over 50 ms
+Mean CPU and GPU 3D 1.59 57.18
+pilot3-bench
+vulkan 11 routes 4519 callbacks 25.078 ms worst 99.779 % within budget 0 over 50 ms
+Mean CPU and GPU 3D 1.55 67.45
+pilot3-repeat-1
+dx12 11 routes 4512 callbacks 40.368 ms worst 99.667 % within budget 0 over 50 ms
+Mean CPU and GPU 3D 1.48 62.45
+pilot3-repeat-2
+dx12 11 routes 4522 callbacks 20.978 ms worst 99.845 % within budget 0 over 50 ms
+Mean CPU and GPU 3D 1.43 64.09
+fixture-2-performance.png mean absolute channel difference 0.1725
+fixture-2-Text-to-Speech.png mean absolute channel difference 0.3321
+fixture-2-Translator.png mean absolute channel difference 0.1727
+87 pairs, 3 changed
+pilot3-control differences vs installed rev3 0 []
+pilot3-confirm differences vs installed rev3 0 []

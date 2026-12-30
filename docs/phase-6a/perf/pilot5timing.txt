@@ -1,0 +1,6 @@
+pilot5-repeat-1 11 checks 4512 callbacks p95 13.763 worst 23.308 in budget 99.690% over50 0
+peak at 23989.5 ms
+pilot5-repeat-2 11 checks 4117 callbacks p95 13.766 worst 5281.547 in budget 99.708% over50 1
+peak at 12281.4 ms
+pilot5-repeat-3 11 checks 4513 callbacks p95 13.755 worst 25.266 in budget 99.801% over50 0
+peak at 50131.5 ms

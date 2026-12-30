@@ -1,0 +1,9 @@
+pilot30-sync-1
+11 routes, first 3009.11 ms, callbacks 99.329%, max 37.713 ms
+pass
+pilot30-sync-2
+11 routes, first 3003.49 ms, callbacks 99.352%, max 38.111 ms
+pass
+pilot30-sync-3
+11 routes, first 3006.25 ms, callbacks 99.374%, max 36.797 ms
+pass

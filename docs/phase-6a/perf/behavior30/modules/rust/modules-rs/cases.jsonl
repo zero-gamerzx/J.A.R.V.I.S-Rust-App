@@ -1,0 +1,10 @@
+{"fn":"matchesDoc","args":["JARVIS","system","notes","JarVis"],"ok":true,"post":true,"from":{"source":"inputs","line":1,"file":"inputs.jsonl"}}
+{"fn":"matchesDoc","args":["","ARCH","x","arch"],"ok":true,"post":true,"from":{"source":"inputs","line":2,"file":"inputs.jsonl"}}
+{"fn":"matchesDoc","args":["","","你好","好"],"ok":true,"post":true,"from":{"source":"inputs","line":3,"file":"inputs.jsonl"}}
+{"fn":"matchesDoc","args":["A","B","C","ab"],"ok":false,"post":true,"from":{"source":"inputs","line":4,"file":"inputs.jsonl"}}
+{"fn":"matchesDoc","args":["","","",""],"ok":true,"post":true,"from":{"source":"inputs","line":5,"file":"inputs.jsonl"}}
+{"fn":"chars","args":["🚀é"],"ok":4,"post":true,"from":{"source":"inputs","line":6,"file":"inputs.jsonl"}}
+{"fn":"chars","args":[""],"ok":0,"post":true,"from":{"source":"inputs","line":7,"file":"inputs.jsonl"}}
+{"fn":"words","args":["a  b\n你好"],"ok":3,"post":true,"from":{"source":"inputs","line":8,"file":"inputs.jsonl"}}
+{"fn":"words","args":["﻿\t"],"ok":0,"post":true,"from":{"source":"inputs","line":9,"file":"inputs.jsonl"}}
+{"fn":"words","args":["ab"],"ok":1,"post":true,"from":{"source":"inputs","line":10,"file":"inputs.jsonl"}}

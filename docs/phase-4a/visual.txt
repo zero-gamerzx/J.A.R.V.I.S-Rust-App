@@ -1,0 +1,24 @@
+settings-general (1920, 1032) RGB MAE 11.114
+settings-appearance (1920, 1032) RGB MAE 12.93
+settings-ai-parameters (1920, 1032) RGB MAE 7.494
+settings-behaviors (1920, 1032) RGB MAE 7.098
+settings-api-keys (1920, 1032) RGB MAE 11.022
+settings-permissions (1920, 1032) RGB MAE 6.63
+settings-security (1920, 1032) RGB MAE 7.936
+settings-about (1920, 1032) RGB MAE 8.865
+notes (1920, 1032) RGB MAE 4.957
+Create-Manual-Note (1280, 800) RGB MAE 7.608
+gallery (1920, 1032) RGB MAE 5.661
+apps (1920, 1032) RGB MAE 5.839
+task-manager (1920, 1032) RGB MAE 7.403
+Performance (1280, 800) RGB MAE 9.194
+Startup-Apps (1280, 800) RGB MAE 9.086
+Users (1280, 800) RGB MAE 8.737
+Details (1280, 800) RGB MAE 8.958
+Services (1280, 800) RGB MAE 8.963
+phone (1920, 1032) RGB MAE 5.73
+NEW-DEVICE (1280, 800) RGB MAE 18.269
+chart chart-b changed pixels above 20 12017
+app-list scrolled changed pixels above 20 135976
+ridge night changed pixels above 20 318170
+QR decoded https://example.invalid/

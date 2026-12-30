@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-6a\perf\review120.py", line 9, in <module>
+    exec(compile(code,str(src),"exec"),{"__file__":str(src)})
+  File "E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\docs\phase-6a\perf\visual31.py", line 10, in <module>
+    assert len(names)==29
+           ^^^^^^^^^^^^^^
+AssertionError

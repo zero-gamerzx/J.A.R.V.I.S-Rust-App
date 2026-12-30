@@ -1,0 +1,8 @@
+Vulkan / Intel(R) UHD Graphics 630
+
+Backend : vulkan
+Samples : 2249
+Hz      : 74.9731823294733
+P95     : 13.8857000000025
+Max     : 16.3058000000001
+

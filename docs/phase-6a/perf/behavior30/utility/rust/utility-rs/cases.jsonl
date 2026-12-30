@@ -1,0 +1,65 @@
+{"fn":"words","args":[""],"ok":0,"post":true,"from":{"source":"inputs","line":1,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["","a"],"ok":false,"post":true,"from":{"source":"inputs","line":2,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a",""],"ok":false,"post":true,"from":{"source":"inputs","line":3,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["","o"],"ok":false,"post":true,"from":{"source":"inputs","line":4,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":5,"file":"inputs.jsonl"}}
+{"fn":"words","args":[" "],"ok":0,"post":true,"from":{"source":"inputs","line":6,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":[" ","a"],"ok":false,"post":true,"from":{"source":"inputs","line":7,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a"," "],"ok":false,"post":true,"from":{"source":"inputs","line":8,"file":"inputs.jsonl"}}
+{"fn":"matches","args":[" ","o"],"ok":false,"post":true,"from":{"source":"inputs","line":9,"file":"inputs.jsonl"}}
+{"fn":"matches","args":[" ","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":10,"file":"inputs.jsonl"}}
+{"fn":"words","args":["one"],"ok":1,"post":true,"from":{"source":"inputs","line":11,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["one","a"],"ok":true,"post":true,"from":{"source":"inputs","line":12,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","one"],"ok":true,"post":true,"from":{"source":"inputs","line":13,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["one","o"],"ok":true,"post":true,"from":{"source":"inputs","line":14,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["one","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":15,"file":"inputs.jsonl"}}
+{"fn":"words","args":["one two"],"ok":2,"post":true,"from":{"source":"inputs","line":16,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["one two","a"],"ok":true,"post":true,"from":{"source":"inputs","line":17,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","one two"],"ok":true,"post":true,"from":{"source":"inputs","line":18,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["one two","o"],"ok":true,"post":true,"from":{"source":"inputs","line":19,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["one two","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":20,"file":"inputs.jsonl"}}
+{"fn":"words","args":[" a﻿b"],"ok":2,"post":true,"from":{"source":"inputs","line":21,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":[" a﻿b","a"],"ok":true,"post":true,"from":{"source":"inputs","line":22,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a"," a﻿b"],"ok":true,"post":true,"from":{"source":"inputs","line":23,"file":"inputs.jsonl"}}
+{"fn":"matches","args":[" a﻿b","o"],"ok":false,"post":true,"from":{"source":"inputs","line":24,"file":"inputs.jsonl"}}
+{"fn":"matches","args":[" a﻿b","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":25,"file":"inputs.jsonl"}}
+{"fn":"words","args":[""],"ok":1,"post":true,"from":{"source":"inputs","line":26,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["","a"],"ok":true,"post":true,"from":{"source":"inputs","line":27,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a",""],"ok":true,"post":true,"from":{"source":"inputs","line":28,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["","o"],"ok":false,"post":true,"from":{"source":"inputs","line":29,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":30,"file":"inputs.jsonl"}}
+{"fn":"words","args":["α\nবাংলা"],"ok":2,"post":true,"from":{"source":"inputs","line":31,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["α\nবাংলা","a"],"ok":true,"post":true,"from":{"source":"inputs","line":32,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","α\nবাংলা"],"ok":true,"post":true,"from":{"source":"inputs","line":33,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["α\nবাংলা","o"],"ok":false,"post":true,"from":{"source":"inputs","line":34,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["α\nবাংলা","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":35,"file":"inputs.jsonl"}}
+{"fn":"words","args":["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x "],"ok":150,"post":true,"from":{"source":"inputs","line":36,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x ","a"],"ok":true,"post":true,"from":{"source":"inputs","line":37,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x "],"ok":true,"post":true,"from":{"source":"inputs","line":38,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x ","o"],"ok":false,"post":true,"from":{"source":"inputs","line":39,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x ","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":40,"file":"inputs.jsonl"}}
+{"fn":"words","args":["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a "],"ok":151,"post":true,"from":{"source":"inputs","line":41,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ","a"],"ok":true,"post":true,"from":{"source":"inputs","line":42,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a "],"ok":true,"post":true,"from":{"source":"inputs","line":43,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ","o"],"ok":false,"post":true,"from":{"source":"inputs","line":44,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":45,"file":"inputs.jsonl"}}
+{"fn":"words","args":["\r\n"],"ok":0,"post":true,"from":{"source":"inputs","line":46,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["\r\n","a"],"ok":false,"post":true,"from":{"source":"inputs","line":47,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","\r\n"],"ok":false,"post":true,"from":{"source":"inputs","line":48,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["\r\n","o"],"ok":false,"post":true,"from":{"source":"inputs","line":49,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["\r\n","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":50,"file":"inputs.jsonl"}}
+{"fn":"words","args":["Jarvis.exe"],"ok":1,"post":true,"from":{"source":"inputs","line":51,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["Jarvis.exe","a"],"ok":true,"post":true,"from":{"source":"inputs","line":52,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","Jarvis.exe"],"ok":true,"post":true,"from":{"source":"inputs","line":53,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["Jarvis.exe","o"],"ok":false,"post":true,"from":{"source":"inputs","line":54,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["Jarvis.exe","JARVIS"],"ok":true,"post":true,"from":{"source":"inputs","line":55,"file":"inputs.jsonl"}}
+{"fn":"words","args":["İ"],"ok":1,"post":true,"from":{"source":"inputs","line":56,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["İ","a"],"ok":true,"post":true,"from":{"source":"inputs","line":57,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","İ"],"ok":true,"post":true,"from":{"source":"inputs","line":58,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["İ","o"],"ok":false,"post":true,"from":{"source":"inputs","line":59,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["İ","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":60,"file":"inputs.jsonl"}}
+{"fn":"words","args":["FoO"],"ok":1,"post":true,"from":{"source":"inputs","line":61,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["FoO","a"],"ok":true,"post":true,"from":{"source":"inputs","line":62,"file":"inputs.jsonl"}}
+{"fn":"validNote","args":["a","FoO"],"ok":true,"post":true,"from":{"source":"inputs","line":63,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["FoO","o"],"ok":true,"post":true,"from":{"source":"inputs","line":64,"file":"inputs.jsonl"}}
+{"fn":"matches","args":["FoO","JARVIS"],"ok":false,"post":true,"from":{"source":"inputs","line":65,"file":"inputs.jsonl"}}
