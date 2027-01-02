@@ -1,0 +1,23 @@
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | Keyboard help | F1 help
+Keyboard help
+
+F2   Route map
+F3   Text comparison
+F4   Native text controls
+F5   Toggle dashboard focus
+F6   Cycle dashboard compute mode
+F7   Terminal
+F9   Focus transcript input on wide dashboard
+Escape   Return to dashboard
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus on | Local messages 0 | F1 help
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | DASHBOARD | LOCAL | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | DASHBOARD | CLOUD | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | TERMINAL | F1 help
+JARVIS Rust GPU probe | MAP | F1 help
+JARVIS Rust GPU probe | TYPE | F1 help
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 0 | F1 help
+JARVIS Rust GPU probe | DASHBOARD | ADAPTIVE | Focus off | Local messages 1 | F1 help

@@ -1,0 +1,6 @@
+=== timing129-1 exit=0 ===
+200 transitions, 4672 callbacks, worst 17.0474000000004 ms
+=== timing129-2 exit=0 ===
+200 transitions, 4675 callbacks, worst 15.9869999999992 ms
+=== timing129-3 exit=0 ===
+200 transitions, 4668 callbacks, worst 19.1320999999998 ms

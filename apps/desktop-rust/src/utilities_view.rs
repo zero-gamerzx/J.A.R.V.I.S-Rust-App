@@ -479,6 +479,13 @@ impl App {
                             .right(gutter),
                     ),
                 )
+                .direction(scrollable::Direction::Vertical(
+                    scrollable::Scrollbar::new()
+                        .width(6)
+                        .scroller_width(6)
+                        .margin(2),
+                ))
+                .style(ui::scrollbar_style)
                 .height(Fill)
                 .id("utility-scroll");
                 let right: View = if settings {
@@ -1130,6 +1137,13 @@ impl App {
             .padding([15, 0])
             .center_x(Fill),
         )
+        .direction(scrollable::Direction::Vertical(
+            scrollable::Scrollbar::new()
+                .width(6)
+                .scroller_width(6)
+                .margin(2),
+        ))
+        .style(ui::scrollbar_style)
         .height(Fill)
         .id("utility-scroll")
         .into()
@@ -1255,7 +1269,32 @@ impl App {
             1 => {
                 let wide = self.width >= 1200.;
                 let heading = title("Appearance & Customization", Color::WHITE).size(18);
-                let reset = press("Reset Defaults", A::Preset(0)).padding([7, 16]);
+                let reset = press("Reset Defaults", A::Preset(0))
+                    .padding([7, 16])
+                    .style(|_, status| button::Style {
+                        background: Some(
+                            Color::BLACK
+                                .scale_alpha(if matches!(status, button::Status::Hovered) {
+                                    0.55
+                                } else {
+                                    0.35
+                                })
+                                .into(),
+                        ),
+                        text_color: Color::WHITE.scale_alpha(0.9),
+                        border: Border {
+                            color: Color::WHITE.scale_alpha(
+                                if matches!(status, button::Status::Hovered) {
+                                    0.28
+                                } else {
+                                    0.14
+                                },
+                            ),
+                            width: 1.,
+                            radius: 10.into(),
+                        },
+                        ..Default::default()
+                    });
                 let label = caption("READY-MADE THEME PRESETS");
                 let current = caption(format!("CURRENT: {}", theme.to_uppercase())).color(c);
                 let subtitle = caption(
@@ -1633,7 +1672,19 @@ impl App {
                         .push(container(entry).padding(12))
                         .push(rule::horizontal(1));
                 }
-                fields = fields.push(scrollable(providers).height(if spacious {500}else{360})).push(
+                fields = fields
+                    .push(
+                        scrollable(providers)
+                            .direction(scrollable::Direction::Vertical(
+                                scrollable::Scrollbar::new()
+                                    .width(6)
+                                    .scroller_width(6)
+                                    .margin(2),
+                            ))
+                            .style(ui::scrollbar_style)
+                            .height(if spacious { 500 } else { 360 }),
+                    )
+                    .push(
                     panel(caption("Privacy · These sample fields are cleared when you leave Settings. No keys are saved or sent to a provider."),0.45)
                 );
                 col = col.push(card(fields.into()));

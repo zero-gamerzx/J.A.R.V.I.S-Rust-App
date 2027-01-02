@@ -1,0 +1,8 @@
+Binary SHA256: A0A46EEF417C5CEB99BD43F66EE055BD0C3E1515F51366F50DD07E36D3EF5B87
+status=INTERRUPTED (shell-check.ps1:47 Confirm-Shell saw 160x28 iconic=True on cycle 145 cycle-state THINKING — window minimized externally; app did not crash, stderr=0 B)
+cycles=144 seconds=686.378
+private_bytes first/last 106.250 -> 109.457 | 5-min medians: [108.166, 109.844, 109.453]
+gpu_committed first/last 94.516 -> 94.742 | 5-min medians: [94.742, 94.742, 94.738]
+gpu_usage first/last 94.516 -> 94.742 | 5-min medians: [94.742, 94.742, 94.738]
+gpu_shared first/last 211.188 -> 11772.641 | 5-min medians: [2678.865, 7723.371, 11036.523]
+handles first/last 395.000 -> 388.000 | 5-min medians: [388.0, 388.0, 388.0]

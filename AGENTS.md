@@ -1,6 +1,6 @@
 # J.A.R.V.I.S. Project Rules
 
-Main workspace rules for every session in this repository. Rules live in `.agents/rules/`; project skills live in `.agents/skills/` (reusable global skills live in `~/.gemini/config/plugins/`).
+Main workspace rules for every session in this repository. Rules and skill-selection guide live in `.agents/rules.md` and `.agents/skills-usage.md` (reusable global skills live in `~/.gemini/config/plugins/`).
 
 ## Architecture & Scope
 
@@ -16,4 +16,6 @@ Main workspace rules for every session in this repository. Rules live in `.agent
 - Never weaken thresholds, skip checks, or alter test criteria to make a failing check pass. Report failures honestly.
 - After code changes, run `cargo fmt --check`, `cargo clippy --release --locked --all-targets -- -D warnings`, `cargo test --locked --release -- --include-ignored` (with `JARVIS_TEST_MODEL=1` and `JARVIS_TEST_SPEECH=1` for local integrations), rebuild/verify `apps/desktop-rust/target/Jarvis-Windows.zip` and `docs/native-parity/SHA256SUMS.txt`, and update `docs/native-parity/README.md` honestly.
 - Back up files in `apps/desktop-rust/src/` before experiments (they are untracked in git), and touch `LastWriteTime` when restoring so Cargo recompiles.
-- Detailed workspace rules are in `.agents/rules/jarvis-project.md` and `.agents/rules/skills-usage.md`.
+- Keep visual checks (`apps/desktop-rust/matrix.ps1`) separate from GPU performance checks (`apps/desktop-rust/pilot/display.ps1` + `docs/phase-6a/perf/pixel-audit.py`). Do not replace `StagingBelt` with `Queue::write_buffer` on DX12, run `accessibility.ps1` under `pwsh`, and never move the user's physical cursor or close running desktop apps.
+- Never run untrusted upstream installers/hooks/telemetry/daemons, edit `~/.gemini/config/config.json`, call restricted mutation RPCs, duplicate global skills into `.agents/`, or commit/push without explicit request.
+- Behavioral rules and skill-selection guide live in `.agents/rules.md` and `.agents/skills-usage.md`.

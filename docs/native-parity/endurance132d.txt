@@ -1,0 +1,14 @@
+Binary SHA256: A0A46EEF417C5CEB99BD43F66EE055BD0C3E1515F51366F50DD07E36D3EF5B87
+status=PASSED
+cycles=382 seconds=1803.140
+private_bytes first/last 104.973 -> 108.629 | 5-min medians: [107.531, 109.031, 108.842, 112.164, 111.625, 109.248]
+gpu_committed first/last 94.414 -> 94.734 | 5-min medians: [94.602, 94.742, 94.742, 94.742, 94.742, 94.742]
+gpu_usage first/last 94.414 -> 94.734 | 5-min medians: [94.602, 94.742, 94.742, 94.742, 94.742, 94.742]
+gpu_shared first/last 211.086 -> 31017.695 | 5-min medians: [2714.633, 7784.398, 12923.936, 18114.893, 23279.359, 28375.385]
+handles first/last 395.000 -> 388.000 | 5-min medians: [388.0, 388.0, 388.0, 388.0, 388.0, 388.0]
+cycle-resize 1528
+cycle-restore 382
+cycle-overlay 77
+rapid 693
+burst 77
+ENDURANCE132D PASSED >= 1800s

@@ -12,6 +12,28 @@ const MONO: Font = Font {
 fn label(s: &str) -> Text<'_> {
     text(s).font(MONO).size(11).color(MUTED)
 }
+pub(super) fn scrollbar_style(theme: &Theme, status: scrollable::Status) -> scrollable::Style {
+    let mut style = scrollable::default(theme, status);
+    let active = matches!(
+        status,
+        scrollable::Status::Hovered { .. } | scrollable::Status::Dragged { .. }
+    );
+    let rail = scrollable::Rail {
+        background: Some(Color::TRANSPARENT.into()),
+        border: Border::default(),
+        scroller: scrollable::Scroller {
+            background: Color::from_rgba(0.06, 0.72, 0.5, if active { 0.55 } else { 0.24 }).into(),
+            border: Border {
+                radius: 4.into(),
+                width: 0.,
+                color: Color::TRANSPARENT,
+            },
+        },
+    };
+    style.vertical_rail = rail;
+    style.horizontal_rail = rail;
+    style
+}
 fn glass(_: &Theme) -> container::Style {
     container::Style::default()
         .background(Color::from_rgba(0.035, 0.035, 0.045, 0.41))
@@ -305,8 +327,12 @@ impl App {
             bar.push(
                 scrollable(strip)
                     .direction(scrollable::Direction::Horizontal(
-                        scrollable::Scrollbar::hidden(),
+                        scrollable::Scrollbar::new()
+                            .width(3)
+                            .scroller_width(3)
+                            .margin(0),
                     ))
+                    .style(scrollbar_style)
                     .id("shell-tabs")
                     .width(Fill),
             )
@@ -507,7 +533,16 @@ impl App {
                             Msg::Focus
                         }
                     ),
-                    round_button(icon!("MicOffLine", 20), 44., true, Msg::Page("TYPE"))
+                    round_button(
+                        icon!("MicOffLine", 20),
+                        44.,
+                        true,
+                        if self.shell.enabled {
+                            Msg::OpenSpeech
+                        } else {
+                            Msg::Page("TYPE")
+                        },
+                    )
                 ]
                 .spacing(32)
                 .align_y(Vertical::Center)

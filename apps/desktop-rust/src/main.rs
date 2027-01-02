@@ -43,6 +43,7 @@ enum Msg {
     Native(Result<(), String>),
     Size(Size),
     Page(&'static str),
+    OpenSpeech,
     Input(String),
     Edit(text_editor::Action),
     Submit,
@@ -159,6 +160,10 @@ fn clock(state: &App) -> Subscription<Msg> {
     }
     frames
 }
+fn resolve_shell_mode(explicit_shell: bool, overlay: bool, has_probe_out: bool) -> bool {
+    explicit_shell || (!overlay && !has_probe_out)
+}
+
 fn main() -> iced::Result {
     match recovery::start() {
         Ok(true) => return Ok(()),
@@ -184,7 +189,10 @@ fn main() -> iced::Result {
             .unwrap()
             .reserve((seconds.min(3600) + 4) * 120);
     }
-    let shell_mode = env::args().any(|s| s == "--shell");
+    let explicit_shell = env::args().any(|s| s == "--shell");
+    let overlay = !explicit_shell && env::args().any(|s| s == "--overlay");
+    let has_probe = env::var_os("PROBE_OUT").is_some() || env::var_os("PROBE_PACED").is_some();
+    let shell_mode = resolve_shell_mode(explicit_shell, overlay, has_probe);
     let zoom = if shell_mode && env::var_os("PROBE_OUT").is_some() {
         env::var("SHELL_SCALE")
             .ok()
@@ -202,7 +210,6 @@ fn main() -> iced::Result {
     } else {
         None
     };
-    let overlay = !shell_mode && env::args().any(|s| s == "--overlay");
     let size = if overlay {
         (360., 300.)
     } else if env::args().any(|s| s == "--fixture-size") {
@@ -213,12 +220,10 @@ fn main() -> iced::Result {
         (900., 670.)
     } else if env::args().any(|s| s == "--wide") {
         (1920., 1032.)
+    } else if explicit_shell {
+        (900., 670.)
     } else {
-        if shell_mode {
-            (900., 670.)
-        } else {
-            (1280., 800.)
-        }
+        (1280., 800.)
     };
     let size = saved.map(|b| b.size).unwrap_or(Size::from(size));
     let result = iced::application(
@@ -861,6 +866,10 @@ impl App {
             }
             Msg::Close => return iced::exit(),
             Msg::Mode(m) => self.mode = m,
+            Msg::OpenSpeech => {
+                self.modules.page = 1;
+                return self.update(Msg::Page("MODULES"));
+            }
             Msg::Page(page) => {
                 if page != "MODULES" {
                     self.modules.stop();
@@ -1084,5 +1093,24 @@ mod tests {
         let _ = app.update(Msg::Page("TYPE"));
         assert!(!app.focus);
         assert_eq!(app.page, "TYPE");
+    }
+
+    #[test]
+    fn direct_launch_enables_shell_mode() {
+        assert!(resolve_shell_mode(false, false, false));
+        assert!(resolve_shell_mode(true, false, false));
+        assert!(resolve_shell_mode(true, false, true));
+        assert!(!resolve_shell_mode(false, true, false));
+        assert!(!resolve_shell_mode(false, false, true));
+    }
+
+    #[test]
+    fn dashboard_mic_opens_speech_to_text_in_shell_mode() {
+        let (mut app, _) = App::new(false, 1280.);
+        app.shell.enabled = true;
+        app.modules.page = 0;
+        let _ = app.update(Msg::OpenSpeech);
+        assert_eq!(app.page, "MODULES");
+        assert_eq!(app.modules.page, 1);
     }
 }

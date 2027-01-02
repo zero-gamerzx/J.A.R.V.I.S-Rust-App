@@ -1,0 +1,7 @@
+JARVIS Desktop | DASHBOARD | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+JARVIS Desktop | Keyboard help | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+Exception: E:\Projects\J.A.R.V.I.S\J.A.R.V.I.S-Electron-App\apps\desktop-rust\keyboard-check.ps1:24
+Line |
+  24 |  … if(($names -join ' ') -notmatch $expected){throw "Missing $expected"}
+     |                                               ~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Missing F5

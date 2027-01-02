@@ -1237,6 +1237,13 @@ impl State {
                     .center_x(Fill)
                     .padding(if compact { 24 } else { 40 }),
             )
+            .direction(scrollable::Direction::Vertical(
+                scrollable::Scrollbar::new()
+                    .width(6)
+                    .scroller_width(6)
+                    .margin(2),
+            ))
+            .style(ui::scrollbar_style)
             .id("modules-scroll")
             .height(Fill),
         )

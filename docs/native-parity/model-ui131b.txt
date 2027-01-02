@@ -1,0 +1,11 @@
+Verified DASHBOARD after 0 s
+Verified Normal Chat after 0 s
+Verified draft 2 after 0 s
+Verified 2 results after 99 s
+Verified draft 0 after 0 s
+Verified Text-to-Speech after 0 s
+Verified English to Spanish after 0 s
+Verified English to Spanish | 0 chars after 0 s
+Verified English to Spanish | 2 chars after 0 s
+Verified Translation ready after 4 s
+Verified Spanish to English | 4 chars after 0 s

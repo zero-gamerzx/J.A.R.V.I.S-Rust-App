@@ -1,4 +1,4 @@
-. "$PSScriptRoot/probe-window.ps1"
+﻿. "$PSScriptRoot/probe-window.ps1"
 if(!('EditProbe' -as [type])){
  Add-Type -CompilerOptions "/nowarn:1701" -ReferencedAssemblies Accessibility -TypeDefinition @"
 using System;
@@ -19,13 +19,11 @@ public static class EditProbe {
 }
 "@
 }
-$p=Start-Process $exe -PassThru -WindowStyle Hidden -RedirectStandardError "$PSScriptRoot/../../.data/native-errors.txt"
+$p=Start-Process $exe -PassThru -WindowStyle Hidden -Environment @{PROBE_PACED='1'} -RedirectStandardError "$PSScriptRoot/../../.data/native-errors.txt"
 try {
  Start-Sleep -Seconds 3
  $p.Refresh()
  $h=Wait-ProbeWindow $p
- [void][ProbeWindow]::SetForegroundWindow($h)
- Start-Sleep -Milliseconds 400
  [ProbeWindow]::Key($h,115,62)
  Start-Sleep -Seconds 1
  $root=[System.Windows.Automation.AutomationElement]::FromHandle($h)

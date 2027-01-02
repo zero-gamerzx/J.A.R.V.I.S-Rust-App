@@ -1,0 +1,4 @@
+Installed clean release
+Launch 1 JARVIS Desktop | DASHBOARD | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+Launch 2 JARVIS Desktop | DASHBOARD | JARVIS Matrix | 100% | F1 help | IDLE | Widget 0
+Restart and uninstall preserved profile

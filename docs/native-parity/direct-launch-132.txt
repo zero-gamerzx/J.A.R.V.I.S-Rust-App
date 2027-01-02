@@ -1,0 +1,2 @@
+RELEASE-NO-SHELL: 1280x800, hit-test 30/30 HTCLIENT, F6 all 10 tabs x 3 sizes (1280/900/400), all sub-tabs (4+3+8+6), 3 themes, overlay PASSED (0 cursor moves)
+DEBUG-NO-SHELL: 1280x800, hit-test 30/30 HTCLIENT, F6 all 10 tabs PASSED (0 cursor moves)

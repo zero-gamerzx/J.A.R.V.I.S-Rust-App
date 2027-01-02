@@ -1,0 +1,9 @@
+exit=0
+launch 0 actual 900x670 saved 900x670
+launch 1 actual 900x670 saved 900x670
+launch 2 actual 1050x720 saved 1050x720
+launch 3 actual 1050x720 saved 1050x720
+launch 4 actual 1050x720 saved 1050x720
+launch 5 actual 1050x720 saved 1050x720
+launch 6 actual 1050x720 saved 1050x720
+launch 7 actual 1050x720 saved 1050x720

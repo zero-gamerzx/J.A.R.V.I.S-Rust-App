@@ -1,0 +1,10 @@
+Binary SHA256: 63FBB49A282612EBC6BE5C24C8652B2D1570F06CCB1F942AA4494B52F94A2F75
+Prior kept: pixels129-1280-1 (98.978%, 27.013 ms), pixels129-1280-2 (99.622%, 27.001 ms), pixels129-1280-3 (pilot lost foreground)
+Trial pixels129-1280-4 exit=0
+Trial pixels129-1280-5 exit=0
+Trial pixels129-1280-6 exit=0
+pixels129-1280-1 59.988s, 4454/4500 (98.978%), longest 27.013 ms
+pixels129-1280-2 59.992s, 4483/4500 (99.622%), longest 27.001 ms
+pixels129-1280-4 59.991s, 4481/4500 (99.578%), longest 39.889 ms
+pixels129-1280-5 59.993s, 4489/4500 (99.756%), longest 26.240 ms
+pixels129-1280-6 59.993s, 4490/4500 (99.778%), longest 26.618 ms

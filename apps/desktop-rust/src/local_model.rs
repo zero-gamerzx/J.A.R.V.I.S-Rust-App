@@ -9,6 +9,22 @@ use std::{
 
 pub type Reply = Result<String, &'static str>;
 const ERROR: &str = "Local model unavailable. Check Ollama and qwen3:4b.";
+const ERR_MISSING_OLLAMA: &str = "Ollama not found. Install Ollama for Windows.";
+const ERR_MISSING_MODEL: &str = "Model qwen3:4b not found in local Ollama.";
+const ERR_SERVER_START: &str = "Local Ollama server failed to start.";
+const ERR_HTTP: &str = "Local Ollama returned an HTTP error.";
+const ERR_TOO_LONG: &str = "Response too long. Try a shorter request.";
+
+fn exit_error(code: Option<i32>) -> &'static str {
+    match code {
+        Some(3) => ERR_MISSING_OLLAMA,
+        Some(4) => ERR_MISSING_MODEL,
+        Some(5) => ERR_SERVER_START,
+        Some(6) => ERR_HTTP,
+        _ => ERROR,
+    }
+}
+
 struct Worker {
     child: Child,
     output: BufReader<ChildStdout>,
@@ -41,11 +57,18 @@ impl Worker {
         let output = BufReader::new(child.stdout.take().unwrap());
         Ok(Self { child, output })
     }
+    fn wait_error(&mut self) -> &'static str {
+        exit_error(self.child.wait().ok().and_then(|s| s.code()))
+    }
     fn ask(&mut self, body: &str) -> Reply {
-        writeln!(self.child.stdin.as_mut().unwrap(), "{body}").map_err(|_| ERROR)?;
+        if writeln!(self.child.stdin.as_mut().unwrap(), "{body}").is_err() {
+            return Err(self.wait_error());
+        }
         let mut line = String::new();
-        self.output.read_line(&mut line).map_err(|_| ERROR)?;
-        parse(&line)
+        match self.output.read_line(&mut line) {
+            Ok(0) | Err(_) => Err(self.wait_error()),
+            Ok(_) => parse(&line),
+        }
     }
 }
 
@@ -59,7 +82,7 @@ impl Drop for Worker {
 fn parse(line: &str) -> Reply {
     let reply: serde_json::Value = serde_json::from_str(line).map_err(|_| ERROR)?;
     if reply["done_reason"] == "length" {
-        return Err("Response too long. Try a shorter request.");
+        return Err(ERR_TOO_LONG);
     }
     let raw = reply["response"].as_str().ok_or(ERROR)?;
     let payload: serde_json::Value = serde_json::from_str(raw).map_err(|_| ERROR)?;
@@ -92,7 +115,7 @@ fn request(system: &str, input: &str) -> Reply {
         "format":{"type":"object","properties":{"answer":{"type":"string"}},"required":["answer"],"additionalProperties":false},
         "options":{"stop":["<|im_end|>","<|im_start|>"],"num_ctx":4096,"num_predict":512,"temperature":0.3,"seed":42,"repeat_penalty":1.1,"num_thread":3}});
     let result = worker.as_mut().unwrap().ask(&body.to_string());
-    if result == Err(ERROR) {
+    if matches!(result, Err(err) if err != ERR_TOO_LONG) {
         *worker = None
     }
     result
@@ -124,6 +147,12 @@ mod tests {
             Ok("Hello".into())
         );
         assert!(request("", "   ").is_err());
+        assert_eq!(exit_error(Some(3)), ERR_MISSING_OLLAMA);
+        assert_eq!(exit_error(Some(4)), ERR_MISSING_MODEL);
+        assert_eq!(exit_error(Some(5)), ERR_SERVER_START);
+        assert_eq!(exit_error(Some(6)), ERR_HTTP);
+        assert_eq!(exit_error(Some(99)), ERROR);
+        assert_eq!(exit_error(None), ERROR);
     }
     #[test]
     fn installed_model() {

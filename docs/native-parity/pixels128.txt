@@ -1,0 +1,10 @@
+Binary SHA256: 4935B850EAB27BB5CF129DFAE4F6B5CBB8BE2EF564D8DD8DDBC2236581A86E4D
+Date: 2026-12-31T14:21:07.5882858+05:30
+GPU3D [before]: Antigravity=2.2%(max 2.89%), dwm=1.69%(max 2.78%)
+Trial pixels128-1 exit=0 | GPU3D during: Antigravity=1.51%(max 2.08%), jarvis-probe=39.91%(max 40.73%), dwm=27.41%(max 29.55%)
+Trial pixels128-2 exit=0 | GPU3D during: Antigravity=1.55%(max 2.18%), dwm=27.41%(max 29.61%), jarvis-probe=39.95%(max 40.8%)
+Trial pixels128-3 exit=0 | GPU3D during: Antigravity=1.53%(max 2.18%), jarvis-probe=39.9%(max 40.45%), dwm=27.49%(max 30.55%)
+GPU3D [after]: Antigravity=2.7%(max 4.27%), dwm=2.4%(max 3.31%)
+pixels128-1 59.978s, 4478/4499 (99.533%), longest 26.874 ms
+pixels128-2 59.978s, 4481/4499 (99.600%), longest 26.922 ms
+pixels128-3 59.992s, 4481/4500 (99.578%), longest 39.761 ms

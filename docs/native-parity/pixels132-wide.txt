@@ -1,0 +1,8 @@
+Binary SHA256: A0A46EEF417C5CEB99BD43F66EE055BD0C3E1515F51366F50DD07E36D3EF5B87
+Date: 2027-01-02T12:55:27.7942365+05:30
+Trial pixels132-w1 exit=0
+Trial pixels132-w2 exit=0
+Trial pixels132-w3 exit=0
+pixels132-w1 59.991s, 4493/4500 (99.844%), longest 16.366 ms
+pixels132-w2 59.991s, 4493/4500 (99.844%), longest 16.570 ms
+pixels132-w3 59.992s, 4490/4500 (99.778%), longest 26.807 ms

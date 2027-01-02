@@ -1,0 +1,3 @@
+timing132-1: 4670 callbacks, 4648/4669 (99.550%) <= 14.67 ms, worst 17.054 ms
+timing132-2: 4685 callbacks, 4668/4684 (99.658%) <= 14.67 ms, worst 22.379 ms
+timing132-3: 4661 callbacks, 4641/4660 (99.592%) <= 14.67 ms, worst 19.410 ms

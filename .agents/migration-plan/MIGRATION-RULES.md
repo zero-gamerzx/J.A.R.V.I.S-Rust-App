@@ -14,7 +14,7 @@ These rules apply **only** inside the J.A.R.V.I.S. Electron-to-native-Rust migra
 1. Never delete, modify, or overwrite `.data/phase-6b/electron-original/electron.zip` or `.data/phase-6c/source.zip`.
 2. Never read or mutate live Electron profiles or live `%LOCALAPPDATA%\JarvisNative\data\profile.json` during automated checks; use synthetic isolated profiles only.
 3. Re-verify archive SHA-256 checksums against `docs/native-parity/SHA256SUMS.txt` whenever updating the release package.
-4. Preserve previous rollback evidence (`docs/native-parity/recovery5.txt`, `recovery126.txt`).
+4. Preserve previous rollback evidence (`docs/native-parity/recovery5.txt`, `recovery126.txt`, `recovery128.txt`, `recovery131b.txt`).
 
 ## Parity, Performance & Evidence Discipline
 
@@ -22,7 +22,7 @@ These rules apply **only** inside the J.A.R.V.I.S. Electron-to-native-Rust migra
 2. Keep authoritative visual parity references intact; never substitute generic UI redesigns.
 3. Use Rust Anything (`docs/phase-6a/perf/behavior37/`, 3,699 cases across nine helper bridges) record/replay/diff evidence only for unchanged deterministic migrated helpers. Verify new Windows, model, speech, and shader/presentation behavior independently.
 4. Preserve every failed trial and log honestly. **Never weaken thresholds, skip checks, or modify audit scripts** to turn a failing run into a pass.
-5. Never close the user's running apps during cadence trials; record background GPU engine utilization instead.
+5. Never move the user's physical cursor or close running apps during tests; record background GPU engine utilization instead.
 6. Never claim full parity, full offline functionality, or passing cadence/endurance validation without fresh matching evidence for the current build.
 7. Never pull Ollama models, enable cloud APIs, add telemetry, or grant Ollama PC/shell control unless explicitly authorized.
 

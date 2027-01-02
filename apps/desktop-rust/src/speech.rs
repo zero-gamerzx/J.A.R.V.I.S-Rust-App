@@ -128,26 +128,57 @@ pub fn start(id: u64, request: serde_json::Value) -> (Session, UnboundedReceiver
 }
 
 #[cfg(all(test, windows))]
-#[test]
-fn local_speech_round_trip_without_microphone_or_playback() {
-    if std::env::var_os("JARVIS_TEST_SPEECH").is_none() {
-        return;
-    }
+mod tests {
+    use super::*;
     use iced::futures::{StreamExt, executor::block_on};
-    let (_session, mut stream) = start(
-        1,
-        serde_json::json!({
+
+    fn run_test(request: serde_json::Value) -> (bool, &'static str) {
+        let (_session, mut stream) = start(1, request);
+        let mut recognized = false;
+        let mut done = "";
+        while let Some(event) = block_on(stream.next()) {
+            match event {
+                Event::Text(s) => recognized |= !s.is_empty(),
+                Event::Done(message) => done = message,
+                Event::Ready => (),
+            }
+        }
+        (recognized, done)
+    }
+
+    #[test]
+    fn local_speech_round_trip_without_microphone_or_playback() {
+        if std::env::var_os("JARVIS_TEST_SPEECH").is_none() {
+            return;
+        }
+        let (recognized, done) = run_test(serde_json::json!({
             "mode":"test","text":"Good morning. How are you today?", "voice":"Microsoft David",
             "volume":100,"pitch":"+0","rate":0,"dialect":"en-US"
-        }),
-    );
-    let mut recognized = false;
-    while let Some(event) = block_on(stream.next()) {
-        match event {
-            Event::Text(s) => recognized |= !s.is_empty(),
-            Event::Done(message) => assert_eq!(message, ""),
-            Event::Ready => (),
-        }
+        }));
+        assert_eq!(done, "");
+        assert!(recognized);
     }
-    assert!(recognized);
+
+    #[test]
+    fn missing_voice_and_language_report_clear_errors() {
+        if std::env::var_os("JARVIS_TEST_SPEECH").is_none() {
+            return;
+        }
+        let (_, missing_voice) = run_test(serde_json::json!({
+            "mode":"test","text":"Hello", "voice":"__JarvisMissingVoice__", "language":"",
+            "volume":100,"pitch":"+0","rate":0,"dialect":"en-US"
+        }));
+        assert_eq!(
+            missing_voice,
+            "Voice unavailable · Select an installed Windows voice"
+        );
+        let (_, missing_lang) = run_test(serde_json::json!({
+            "mode":"test","text":"Hello", "voice":"Microsoft David", "language":"en",
+            "volume":100,"pitch":"+0","rate":0,"dialect":"zz-ZZ"
+        }));
+        assert_eq!(
+            missing_lang,
+            "Install the selected Windows speech recognition language"
+        );
+    }
 }

@@ -1,0 +1,13 @@
+Binary SHA256: 63FBB49A282612EBC6BE5C24C8652B2D1570F06CCB1F942AA4494B52F94A2F75
+status=FAILED (Restore failed after cycle 308; shell-check.ps1:197 after cycle-restore passed)
+cycles=307 seconds=1475.092
+private_bytes first/last 104.121 -> 109.848 | 5-min medians: [106.941, 108.57, 108.242, 108.535, 108.941]
+gpu_committed first/last 94.270 -> 94.738 | 5-min medians: [94.738, 94.742, 94.738, 94.738, 94.742]
+gpu_usage first/last 94.270 -> 94.738 | 5-min medians: [94.738, 94.742, 94.738, 94.738, 94.742]
+gpu_shared first/last 210.941 -> 25066.172 | 5-min medians: [2686.625, 7758.934, 12835.695, 17871.371, 22740.465]
+handles first/last 395.000 -> 388.000 | 5-min medians: [388.0, 388.0, 388.0, 388.0, 388.0]
+cycle-resize 1232
+cycle-restore 308
+cycle-overlay 62
+rapid 558
+burst 62

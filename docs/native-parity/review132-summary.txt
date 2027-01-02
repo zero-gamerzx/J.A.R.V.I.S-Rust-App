@@ -1,0 +1,17 @@
+wide 87 passed
+minimum 87 passed
+fixture 87 passed
+125 87 passed
+150 87 passed
+200 87 passed
+settings-appearance 11.938 9.227 higher 0
+Translator 12.361 8.915 higher 0
+Digital-Documentation 12.621 10.119 higher 0
+device 9.95 9.029 higher 0
+Overall 11.717 9.323 higher 0
+29 screens mean error: pilot128=4.926 pilot132=4.892
+diff device: 7.972 -> 7.561
+diff settings-api-keys: 6.703 -> 6.573
+diff settings-appearance: 8.214 -> 8.004
+diff settings-general: 6.250 -> 6.017
+Total changed RGB PNGs vs pilot128: 168/522

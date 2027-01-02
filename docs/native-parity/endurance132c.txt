@@ -1,0 +1,3 @@
+Binary SHA256: A0A46EEF417C5CEB99BD43F66EE055BD0C3E1515F51366F50DD07E36D3EF5B87
+status=INTERRUPTED (shell-check.ps1:47 Expected SETTINGS 0 x 0 pin -1 during first-launch tab loop; PHONE -> TERMINAL indicates Shift+F6 backward nav while Shift was active on desktop; stderr=0 B)
+first.stderr=0 bytes

@@ -1,9 +1,0 @@
-{
-  "entries": [
-    { "path": "~/.gemini/config/plugins/writing-code-toolkit/skills" },
-    { "path": "~/.gemini/config/plugins/research-toolkit/skills" },
-    { "path": "~/.gemini/config/plugins/context-workflow-toolkit/skills" },
-    { "path": "~/.gemini/config/plugins/design-visual-toolkit/skills" },
-    { "path": "~/.gemini/config/plugins/writing-video-toolkit/skills" }
-  ]
-}

@@ -1,0 +1,8 @@
+Binary SHA256: A0A46EEF417C5CEB99BD43F66EE055BD0C3E1515F51366F50DD07E36D3EF5B87
+status=FAILED (shell-check.ps1:192 Minimize failed after 4 s IsIconic poll on cycle 130; app did not crash, stderr=0 B)
+cycles=129 seconds=611.059
+private_bytes first/last 104.902 -> 112.133 | 5-min medians: [110.105, 109.254, 108.465]
+gpu_committed first/last 94.449 -> 94.676 | 5-min medians: [94.535, 94.539, 94.676]
+gpu_usage first/last 94.449 -> 94.676 | 5-min medians: [94.535, 94.539, 94.676]
+gpu_shared first/last 208.184 -> 10530.457 | 5-min medians: [2696.281, 7770.41, 10453.742]
+handles first/last 395.000 -> 388.000 | 5-min medians: [388.0, 388.0, 388.0]

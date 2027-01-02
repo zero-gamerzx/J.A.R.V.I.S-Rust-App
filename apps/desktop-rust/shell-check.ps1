@@ -186,14 +186,18 @@ try {
        Send-ShellKey 121 68
        Confirm-Shell cycle-back 'DASHBOARD' 1280 800 0
      }
-     [void][WindowCheck]::ShowWindowAsync($h,6)
-     Start-Sleep -Milliseconds 600
-     if(![WindowCheck]::IsIconic($h)){throw 'Minimize failed'}
+     $minOk=[WindowCheck]::ShowWindowAsync($h,6)
+     $minTimer=[Diagnostics.Stopwatch]::StartNew()
+     while(![WindowCheck]::IsIconic($h) -and $minTimer.Elapsed.TotalSeconds -lt 4){Start-Sleep -Milliseconds 100}
+     if(![WindowCheck]::IsIconic($h)){
+       $p.Refresh()
+       throw "Minimize failed minOk=$minOk exited=$($p.HasExited) responding=$($p.Responding) iconic=$([WindowCheck]::IsIconic($h))"
+     }
      [void][WindowCheck]::ShowWindowAsync($h,4)
      Confirm-Shell cycle-restore 'DASHBOARD' 1280 800
      Start-Sleep -Milliseconds 1000
      $p.Refresh()
-     if(!$p.Responding -or [WindowCheck]::IsIconic($h)){throw 'Restore failed'}
+     if(!$p.Responding -or [WindowCheck]::IsIconic($h)){throw "Restore failed responding=$($p.Responding) iconic=$([WindowCheck]::IsIconic($h))"}
      $mem=Get-CimInstance Win32_PerfFormattedData_GPUPerformanceCounters_GPUProcessMemory -Filter "Name LIKE 'pid_$($p.Id)_%'" -ErrorAction SilentlyContinue
      if(!$mem){
        $mem=Get-Counter '\GPU Process Memory(*)\Shared Usage','\GPU Process Memory(*)\Dedicated Usage' -ErrorAction Stop |
